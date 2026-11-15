@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zirpoli Plumbing | Plumber in Buffalo and the Southtowns</title>
+<meta name="description" content="Licensed master plumber serving Buffalo and the southtowns. Drain, sewer, water line and hot water tank service at a fair price. Call (716) 829-7224.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --paper: #FBF5EA; --sand: #F1E7D3; --ink: #17303A; --muted: #4B5F67; --teal: #0F4C5C; --teal2: #1B6A7D; --copper: #C8702A; --copperd: #8F4A14; --line: #E3D6BD; --slab: "Zilla Slab", Georgia, "Times New Roman", serif; --body: "Nunito Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+* { box-sizing: border-box; }
+html { font-size: 112.5%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--paper); }
+a { color: var(--copperd); }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.ic { width: 1.25em; height: 1.25em; flex: none; }
+.draft { background: #17303A; color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
+.hdr { background: var(--paper); border-bottom: 3px solid var(--copper); position: sticky; top: 0; z-index: 20; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 78px; }
+.logo { font-family: var(--slab); font-weight: 700; font-size: 1.55rem; color: var(--teal); text-decoration: none; letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; }
+.logo svg { width: 34px; height: 34px; color: var(--copper); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 14px; font: inherit; font-weight: 800; text-decoration: none; background: var(--copper); color: #fff; border: 3px solid var(--copper); white-space: nowrap; box-shadow: 0 5px 0 var(--copperd); transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--copperd); }
+.btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
+.btn-line { background: transparent; color: var(--teal); border-color: var(--teal); box-shadow: 0 5px 0 rgba(15,76,92,.35); }
+.hero { padding: 64px 0 80px; }
+.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+h1 { font-family: var(--slab); font-weight: 700; font-size: clamp(2.5rem, 5.6vw, 4.1rem); line-height: 1.04; margin: 0 0 20px; color: var(--teal); letter-spacing: -0.02em; }
+.lead { font-size: 1.32rem; color: var(--muted); max-width: 32em; margin: 0 0 24px; }
+.checks { list-style: none; padding: 0; margin: 0 0 32px; font-size: 1.25rem; font-weight: 600; }
+.checks li { display: flex; gap: 12px; align-items: center; margin: 10px 0; }
+.checks .tick { width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; flex: none; }
+.checks .tick .ic { width: 17px; height: 17px; }
+.actions { display: flex; flex-wrap: wrap; gap: 16px; }
+.arch { position: relative; width: 100%; }
+.arch-img { aspect-ratio: 4 / 5; border-radius: 999px 999px 26px 26px; border: 6px solid var(--copper); background: url("images/hero.jpg") center 40% / cover no-repeat; box-shadow: 14px 14px 0 var(--sand), 14px 14px 0 3px var(--line); }
+.stamp { position: absolute; right: -10px; bottom: 36px; width: 124px; height: 124px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; text-align: center; transform: rotate(-9deg); border: 4px dashed #fff; outline: 4px solid var(--teal); }
+.stamp b { font-family: var(--slab); font-size: 2.1rem; line-height: 1; display: block; }
+.stamp span { font-size: 1rem; font-weight: 600; line-height: 1.15; }
+.pipe { display: block; width: 100%; height: 46px; color: var(--copper); }
+section.block { padding: 72px 0; }
+h2 { font-family: var(--slab); font-weight: 700; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.08; margin: 0 0 14px; color: var(--teal); letter-spacing: -0.015em; }
+.sub { font-size: 1.25rem; color: var(--muted); max-width: 36em; margin: 0 0 38px; }
+.fix { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.fixcard { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 30px 28px 28px 92px; }
+.fixcard::before { content: ""; position: absolute; left: 0; top: 26px; bottom: 26px; width: 7px; border-radius: 0 6px 6px 0; background: var(--copper); }
+.fixcard .ico { position: absolute; left: 24px; top: 28px; width: 50px; height: 50px; border-radius: 14px; background: var(--sand); color: var(--copperd); display: grid; place-items: center; }
+.fixcard .ico .ic { width: 26px; height: 26px; }
+.fixcard h3 { font-family: var(--slab); font-size: 1.55rem; margin: 0 0 6px; color: var(--ink); line-height: 1.15; }
+.fixcard p { margin: 0; color: var(--muted); font-size: 1.15rem; }
+.neighbors { background: var(--sand); }
+.notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.note { background: #fffdf7; border: 2px solid var(--line); border-radius: 6px 20px 6px 20px; padding: 26px 24px; box-shadow: 6px 6px 0 rgba(200,112,42,.25); }
+.note:nth-child(1) { transform: rotate(-1.2deg); } .note:nth-child(3) { transform: rotate(1.2deg); }
+.note p { margin: 0 0 16px; font-size: 1.15rem; }
+.note b { color: var(--teal); font-family: var(--slab); font-size: 1.15rem; }
+.cred { background: var(--teal); color: #fff; }
+.cred-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; text-align: center; }
+.cred-grid b { display: block; font-family: var(--slab); font-size: 2.4rem; line-height: 1.1; }
+.cred-grid span { font-size: 1.15rem; color: #D6E7EA; }
+details { background: #fff; border: 2px solid var(--line); border-radius: 14px; margin-bottom: 14px; }
+details[open] { border-color: var(--copper); }
+summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-family: var(--slab); font-size: 1.35rem; font-weight: 600; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 2rem; line-height: 1; color: var(--copper); }
+details[open] summary::after { content: "\2212"; }
+.ans { padding: 0 24px 20px; color: var(--muted); font-size: 1.15rem; }
+.ans p { margin: 0; }
+.contact { background: var(--ink); color: #fff; }
+.contact-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.contact h2 { color: #fff; }
+.contact p { font-size: 1.25rem; color: #D3E0E4; margin: 0 0 18px; }
+.phone { display: inline-block; font-family: var(--slab); font-weight: 700; font-size: clamp(2.3rem, 5.4vw, 3.4rem); color: #fff; text-decoration: none; margin: 0 0 22px; }
+.info { background: #fffdf7; color: var(--ink); border-radius: 20px; padding: 28px; border: 3px solid var(--copper); }
+.info h3 { font-family: var(--slab); margin: 0 0 10px; font-size: 1.5rem; color: var(--teal); }
+.info ul { list-style: none; margin: 0; padding: 0; font-size: 1.15rem; }
+.info li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.info li:last-child { border-bottom: 0; }
+footer { background: #0F1F25; color: #BFD0D5; padding: 26px 0 30px; text-align: center; font-size: 1.05rem; }
+.callbar { display: none; }
+@media (max-width: 920px) { .hero-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; } .arch { max-width: 420px; margin: 0 auto; } .fix, .notes, .cred-grid { grid-template-columns: 1fr; } .note:nth-child(n) { transform: none; } }
+@media (max-width: 640px) { section.block { padding: 52px 0; } .hero { padding: 40px 0 56px; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.25rem; } .fixcard { padding: 26px 22px 24px 84px; }
+  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-top: 3px solid var(--copper); } .callbar .btn { width: 164px; padding: 0 12px; font-size: 1.1rem; } body { padding-bottom: 84px; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+</style>
+</head>
+<body>
+<div class="draft">Draft design made for Zirpoli Plumbing. Not published.</div>
+<header class="hdr"><div class="wrap bar">
+  <a class="logo" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10a4 4 0 0 1 4 4v9M13 21h8M8 8V4M5 4h6"/></svg>Zirpoli Plumbing</a>
+  <a class="btn" href="tel:+17168297224"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call <span class="hide-m">(716) 829-7224</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1>Honest plumbing from a licensed master plumber.</h1>
+    <p class="lead">Zirpoli Plumbing keeps Buffalo and the southtowns running, at a fair price and on a schedule that works for you.</p>
+    <ul class="checks">
+      <li><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span>Licensed master plumber</li>
+      <li><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span>Fully insured</li>
+      <li><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span>Homes and businesses</li>
+    </ul>
+    <div class="actions"><a class="btn btn-big" href="tel:+17168297224">Call (716) 829-7224</a><a class="btn btn-big btn-line" href="#fix">See what we fix</a></div>
+  </div>
+  <div class="arch"><div class="arch-img" role="img" aria-label="Pipes and fittings on a brick wall"></div><div class="stamp"><div><b>4.8</b><span>on Google</span></div></div></div>
+</div></section>
+<svg class="pipe" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23h300q23 0 23 23M323 23V0M323 23h120a12 12 0 0 1 12 12v0M455 23h330M785 23q-23 0-23-23M785 23h415" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" opacity=".9"/><circle cx="600" cy="23" r="15" fill="#FBF5EA" stroke="currentColor" stroke-width="6"/><path d="M600 8v30M585 23h30" stroke="currentColor" stroke-width="5"/></svg>
+<section class="block" id="fix"><div class="wrap">
+  <h2>What we fix</h2>
+  <p class="sub">Clogged drains to new water lines, done right the first time.</p>
+  <div class="fix">
+    <article class="fixcard"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div><h3>Drain unclogging and repair</h3><p>Slow or blocked drains cleared, and damaged drain lines repaired.</p></article>
+    <article class="fixcard"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0 5 5L10 21a2.1 2.1 0 0 1-3-3z"/></svg></div><h3>Water lines installed</h3><p>New water lines for homes and businesses, priced clearly before work starts.</p></article>
+    <article class="fixcard"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10a4 4 0 0 1 4 4v9M13 21h8M8 8V4M5 4h6"/></svg></div><h3>Sewer cleaning and repair</h3><p>Backups cleared and sewer lines repaired, residential and commercial.</p></article>
+    <article class="fixcard"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/></svg></div><h3>Hot water tank replacement</h3><p>Old tank out, new tank in, and hot water back on.</p></article>
+  </div>
+</div></section>
+<section class="block neighbors"><div class="wrap">
+  <h2>What the neighbors say</h2>
+  <p class="sub">Real Google reviews from Zirpoli Plumbing customers.</p>
+  <div class="notes">
+    <div class="note"><p>Gino and the guys from Zirpoli plumbing are absolutely amazing!</p><b>Amanda S.</b></div>
+    <div class="note"><p>Great work, reasonably priced, and schedules the work quickly. On top of that, Geno is very professional and pleasant towards his customers.</p><b>Jonathan A.</b></div>
+    <div class="note"><p>Was very professional. Did excellent work. Very happy with the service we got.</p><b>Hunter W.</b></div>
+  </div>
+</div></section>
+<section class="block cred"><div class="wrap cred-grid">
+  <div><b>Fair price</b><span>Rates negotiable for custom work</span></div>
+  <div><b>Quick scheduling</b><span>Mentioned by customers</span></div>
+  <div><b>Friendly and clean</b><span>Customers say so on Google</span></div>
+</div></section>
+<section class="block"><div class="wrap" style="max-width:860px">
+  <h2>Questions</h2>
+  <details><summary>Are you licensed and insured?</summary><div class="ans"><p>Yes. Zirpoli Plumbing is a licensed master plumber and is fully insured.</p></div></details>
+  <details><summary>Do you work on homes and businesses?</summary><div class="ans"><p>Yes. We do residential and commercial plumbing in Buffalo and the surrounding southtowns.</p></div></details>
+  <details><summary>How do I get a quote?</summary><div class="ans"><p>Call (716) 829-7224 to schedule an appointment or get a quote. Rates are negotiable for custom work.</p></div></details>
+</div></section>
+<section class="block contact"><div class="wrap contact-grid">
+  <div>
+    <h2>Need a plumber?</h2>
+    <p>Call to schedule an appointment or get a quote.</p>
+    <a class="phone" href="tel:+17168297224">(716) 829-7224</a>
+    <div class="actions"><a class="btn btn-big" href="tel:+17168297224">Call now</a></div>
+  </div>
+  <div class="info"><h3>Zirpoli Plumbing</h3><ul>
+    <li><span>Phone</span><strong>(716) 829-7224</strong></li>
+    <li><span>Address</span><strong>99 Mariemont Ave</strong></li>
+    <li><span>City</span><strong>Buffalo, NY 14220</strong></li>
+    <li><span>Serving</span><strong>Buffalo and the southtowns</strong></li>
+  </ul></div>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; 2026 Zirpoli Plumbing. 99 Mariemont Ave, Buffalo, NY 14220. (716) 829-7224</div></footer>
+<div class="callbar"><a class="btn btn-big" href="tel:+17168297224">Call now</a></div>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Techmen Electrical Services | Electricians in Western New York</title>
+<meta name="description" content="Licensed and insured master electricians with over 25 years of service. Residential, commercial and industrial electrical work across Western New York.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #0E131A; --bg2: #141B24; --panel: #18212C; --line: #2A3747; --ink: #EEF2F6; --muted: #AAB6C4; --yel: #FFD21F; --yel2: #FFB800; --dark: #0E131A; --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace; --body: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+* { box-sizing: border-box; }
+html { font-size: 112.5%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--bg); background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 44px 44px; }
+a { color: var(--yel); }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.ic { width: 1.25em; height: 1.25em; flex: none; }
+.draft { background: var(--yel); color: var(--dark); text-align: center; padding: 9px 16px; font-size: 1rem; font-weight: 600; }
+.hdr { position: sticky; top: 0; z-index: 20; background: rgba(14,19,26,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 76px; }
+.logo { font-family: var(--display); font-weight: 700; font-size: 1.7rem; letter-spacing: .02em; text-transform: uppercase; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.logo svg { width: 30px; height: 30px; color: var(--yel); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 6px; font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: var(--yel); color: var(--dark); border: 2px solid var(--yel); white-space: nowrap; transition: transform .12s ease, box-shadow .12s ease; clip-path: polygon(0 0, 100% 0, 100% 70%, 94% 100%, 0 100%); }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(255,210,31,.3); }
+.btn-big { min-height: 62px; padding: 0 32px; font-size: 1.45rem; }
+.btn-ghost { background: transparent; color: #fff; border-color: #fff; }
+.hero { position: relative; padding: 80px 0 96px; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,19,26,.96) 0%, rgba(14,19,26,.86) 46%, rgba(14,19,26,.45) 100%), url("images/hero.jpg") center 35% / cover no-repeat; }
+.hero .wrap { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.tag { display: inline-block; font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--yel); border: 1px solid var(--yel); padding: 6px 14px; margin: 0 0 22px; letter-spacing: .06em; }
+h1 { font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: clamp(3rem, 7.4vw, 5.6rem); line-height: .94; margin: 0 0 22px; letter-spacing: .005em; }
+h1 em { font-style: normal; color: var(--yel); }
+.lead { font-size: 1.3rem; color: #D3DCE6; max-width: 32em; margin: 0 0 30px; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.panel { background: rgba(24,33,44,.9); border: 1px solid var(--line); border-radius: 14px; padding: 22px; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
+.panel h3 { font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--muted); margin: 0 0 14px; letter-spacing: .06em; text-transform: uppercase; }
+.breakers { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.sw { aspect-ratio: 1 / 1.7; border-radius: 6px; background: #0B1017; border: 1px solid var(--line); position: relative; }
+.sw::after { content: ""; position: absolute; left: 22%; right: 22%; top: 12%; bottom: 52%; border-radius: 4px; background: #3A4757; transition: all .25s ease; }
+.sw.on::after { top: 52%; bottom: 12%; background: var(--yel); box-shadow: 0 0 14px rgba(255,210,31,.7); }
+.sw:hover::after { background: #fff; }
+.readout { display: flex; justify-content: space-between; margin-top: 16px; font-family: var(--mono); font-size: 1.05rem; color: var(--muted); }
+.readout b { color: var(--yel); font-weight: 600; }
+.hazard { height: 18px; background: repeating-linear-gradient(-45deg, var(--yel) 0 22px, #111 22px 44px); }
+section.block { padding: 84px 0; }
+h2 { font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1; margin: 0 0 14px; letter-spacing: .005em; }
+h2 em { font-style: normal; color: var(--yel); }
+.sub { font-size: 1.25rem; color: var(--muted); max-width: 36em; margin: 0 0 40px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--yel); border-radius: 10px; padding: 28px 26px; }
+.step .n { color: var(--yel); margin-right: .15em; }
+.step h3 { font-family: var(--display); text-transform: uppercase; font-size: 2.3rem; line-height: 1; margin: 0 0 10px; }
+.step p { margin: 0; color: var(--muted); font-size: 1.15rem; }
+.cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cat { background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 26px; transition: border-color .2s ease, transform .2s ease; }
+.cat:hover { border-color: var(--yel); transform: translateY(-4px); }
+.cat h3 { font-family: var(--display); text-transform: uppercase; font-size: 2rem; margin: 0 0 8px; color: var(--yel); line-height: 1; }
+.cat p { margin: 0 0 14px; color: var(--muted); font-size: 1.12rem; }
+.cat ul { margin: 0; padding-left: 1.2em; font-size: 1.12rem; }
+.cat li { margin: 6px 0; }
+.rev { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items: stretch; }
+.quote { background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--yel); border-radius: 10px; padding: 32px 30px; }
+.quote p { margin: 0 0 16px; font-size: 1.35rem; line-height: 1.45; }
+.quote b { font-family: var(--mono); font-weight: 600; color: var(--yel); font-size: 1.05rem; }
+.score { background: var(--yel); color: var(--dark); border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.score b { font-family: var(--display); font-size: 6rem; line-height: .9; }
+.score span { font-size: 1.2rem; font-weight: 600; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; }
+details[open] { border-color: var(--yel); }
+summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-family: var(--display); font-size: 1.6rem; font-weight: 600; text-transform: uppercase; letter-spacing: .01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 2rem; color: var(--yel); font-family: var(--mono); }
+details[open] summary::after { content: "\2212"; }
+.ans { padding: 0 24px 20px; color: var(--muted); font-size: 1.15rem; }
+.ans p { margin: 0; }
+.contact { background: var(--bg2); border-top: 1px solid var(--line); }
+.cg { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.cg p { font-size: 1.25rem; color: var(--muted); margin: 0 0 18px; }
+.phone { display: inline-block; font-family: var(--display); font-weight: 700; font-size: clamp(3rem, 7vw, 5rem); line-height: 1; color: var(--yel); text-decoration: none; margin: 0 0 24px; letter-spacing: .01em; }
+.info { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 26px; }
+.info ul { list-style: none; margin: 0; padding: 0; font-size: 1.15rem; }
+.info li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.info li:last-child { border-bottom: 0; }
+.info li span { font-family: var(--mono); color: var(--muted); font-size: 1rem; text-transform: uppercase; }
+footer { padding: 26px 0 30px; text-align: center; color: var(--muted); font-size: 1.05rem; border-top: 1px solid var(--line); }
+.callbar { display: none; }
+@media (max-width: 920px) { .hero .wrap, .cg, .rev { grid-template-columns: 1fr; } .steps, .cats { grid-template-columns: 1fr; } .panel { max-width: 460px; } }
+@media (max-width: 640px) { section.block { padding: 56px 0; } .hero { padding: 48px 0 64px; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.35rem; }
+  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--bg); border-top: 2px solid var(--yel); } .callbar .btn { width: 164px; padding: 0 12px; font-size: 1.1rem; } body { padding-bottom: 84px; } }
+@media (prefers-reduced-motion: reduce) { .sw::after, .btn, .cat { transition: none; } }
+</style>
+</head>
+<body>
+<div class="draft">Draft design made for Techmen Electrical Services. Not published.</div>
+<header class="hdr"><div class="wrap bar">
+  <a class="logo" href="#top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>Techmen Electrical</a>
+  <a class="btn" href="tel:+17168643049">Call <span class="hide-m">(716) 864-3049</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>We find the problem. <em>Then we explain it.</em></h1>
+    <p class="lead">Over 25 years of residential, commercial and industrial electrical work across Western New York, with customers who say they learned something every visit.</p>
+    <div class="actions"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a><a class="btn btn-big btn-ghost" href="#how">How it works</a></div>
+  </div>
+  <div class="panel" aria-hidden="true">
+    <h3>Panel check</h3>
+    <div class="breakers"><i class="sw on"></i><i class="sw on"></i><i class="sw"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i><i class="sw"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i></div>
+    <div class="readout"><span>Service</span><b>Western New York</b></div>
+    <div class="readout"><span>Experience</span><b>25+ years</b></div>
+  </div>
+</div></section>
+<div class="hazard" aria-hidden="true"></div>
+<section class="block" id="how"><div class="wrap">
+  <h2>Diagnose. <em>Explain.</em> Fix.</h2>
+  <p class="sub">The way customers describe a Techmen visit on Google.</p>
+  <div class="steps">
+    <div class="step"><h3><span class="n">1</span> Diagnose</h3><p>We track down the real cause fast, not just the symptom.</p></div>
+    <div class="step"><h3><span class="n">2</span> Explain</h3><p>You get a plain explanation of what went wrong and why.</p></div>
+    <div class="step"><h3><span class="n">3</span> Fix</h3><p>The repair gets done and priced the way we quoted it.</p></div>
+  </div>
+</div></section>
+<section class="block" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <h2>Who we <em>work for</em></h2>
+  <p class="sub">Outlets and lighting at home, wiring for businesses, and power for industry.</p>
+  <div class="cats">
+    <div class="cat"><h3>Residential</h3><p>Electrical work for your home.</p><ul><li>Outlets, plugs and wiring</li><li>Lighting</li><li>Generators, pools and hot tubs</li></ul></div>
+    <div class="cat"><h3>Commercial</h3><p>Service for local businesses.</p><ul><li>Wiring and lighting</li><li>Service calls and upgrades</li></ul></div>
+    <div class="cat"><h3>Industrial</h3><p>Electrical service for industrial clients.</p><ul><li>Industrial electrical work across Western New York</li></ul></div>
+  </div>
+</div></section>
+<section class="block"><div class="wrap">
+  <h2>What customers <em>say</em></h2>
+  <p class="sub">Real Google reviews of Techmen Electrical.</p>
+  <div class="rev">
+    <div class="quote"><p>Called midday Friday with a small emergency and he was here within a couple hours, exactly on time to what he quoted. Larry immediately diagnosed the issue, explained all the science behind the problem...</p><b>ELIZABETH D., GOOGLE REVIEW</b></div>
+    <div class="score"><b>4.6</b><span>stars from 28 Google reviews</span></div>
+  </div>
+  <div class="quote" style="margin-top:24px"><p>They were at my house in less than an hour and the price was super reasonable.</p><b>GOOGLE REVIEW</b></div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap" style="max-width:860px">
+  <h2>Questions</h2>
+  <details><summary>Are you licensed and insured?</summary><div class="ans"><p>Yes. Techmen Electrical is run by licensed and insured master electricians.</p></div></details>
+  <details><summary>Who do you work for?</summary><div class="ans"><p>We serve residential, commercial and industrial clients all over Western New York.</p></div></details>
+  <details><summary>What jobs do you take?</summary><div class="ans"><p>Outlets, plugs, wiring, lighting, generators, pools, hot tubs and more. Call us to talk through yours.</p></div></details>
+</div></section>
+<section class="block contact"><div class="wrap cg">
+  <div>
+    <h2>Need an <em>electrician?</em></h2>
+    <p>Call and tell us about the job. Our Google listing shows the business open 24 hours.</p>
+    <a class="phone" href="tel:+17168643049">(716) 864-3049</a>
+    <div class="actions"><a class="btn btn-big" href="tel:+17168643049">Call now</a></div>
+  </div>
+  <div class="info"><ul>
+    <li><span>Phone</span><strong>(716) 864-3049</strong></li>
+    <li><span>Address</span><strong>35 Meadowlawn Rd</strong></li>
+    <li><span>City</span><strong>Orchard Park, NY 14127</strong></li>
+    <li><span>Serving</span><strong>Western New York</strong></li>
+    <li><span>Google</span><strong>4.6 (28 reviews)</strong></li>
+  </ul></div>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; 2026 Techmen Electrical Services. 35 Meadowlawn Rd, Orchard Park, NY 14127. (716) 864-3049</div></footer>
+<div class="callbar"><a class="btn btn-big" href="tel:+17168643049">Call now</a></div>
+</body>
+</html>
