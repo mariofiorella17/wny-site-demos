@@ -179,7 +179,7 @@ footer { background: #0E3220; color: #BBD6BE; padding: 26px 0 30px; text-align: 
   var cv = document.getElementById('fx'), ctx = cv.getContext('2d');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var idx = 0, mode = 'fall', W = 0, H = 0, parts = [];
-  var HOLD = 7000;
+  var HOLD = 30000;
   function size() { var r = cv.parentNode.getBoundingClientRect(); var d = Math.min(window.devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); }
   function make(m, anywhere) {
     var p = { m: m, x: Math.random() * W, r: Math.random(), a: Math.random() * 6.28, spin: (Math.random() - .5) * .08 };
