@@ -27,9 +27,23 @@ a { color: var(--forest); }
 .btn:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(255,201,60,.55); }
 .btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 34px; }
 .btn-out { background: transparent; color: #fff; border-color: #fff; box-shadow: none; }
-.hero { position: relative; color: #fff; padding: 90px 0 120px; overflow: hidden; background: #123D25 url("images/hero.jpg") center 55% / cover no-repeat; }
-.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(95deg, rgba(10,50,28,.92) 0%, rgba(14,70,38,.78) 50%, rgba(14,70,38,.25) 100%); }
-.hero .wrap { position: relative; }
+.hero { position: relative; color: #fff; padding: 90px 0 120px; overflow: hidden; background: #123D25; isolation: isolate; }
+.hero .wrap { position: relative; z-index: 2; }
+.scenes { position: absolute; inset: 0; }
+.sc { position: absolute; inset: 0; z-index: 0; opacity: 0; transition: opacity 1.6s ease; overflow: hidden; }
+.sc.on { opacity: 1; }
+.sc::before, .sc::after { content: ""; position: absolute; left: -15%; right: -15%; border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+.sc::before { bottom: -14%; height: 46%; background: var(--h1); }
+.sc::after { bottom: -26%; height: 46%; left: 20%; right: -40%; background: var(--h2); }
+.sc-fall { --h1: #A3501B; --h2: #7C3B14; background: radial-gradient(circle at 78% 24%, rgba(255,236,170,.9) 0 5%, rgba(255,200,110,.45) 6% 13%, transparent 30%), linear-gradient(180deg, #F2B36B 0%, #F6D29A 60%, #F7E2B8 100%); }
+.sc-winter { --h1: #F4F9FD; --h2: #DCEAF5; background: radial-gradient(circle at 78% 24%, rgba(255,255,255,.85) 0 4%, rgba(255,255,255,.35) 5% 11%, transparent 26%), linear-gradient(180deg, #A9C6DD 0%, #D4E5F2 60%, #EAF3F9 100%); }
+.sc-spring { --h1: #5DBB63; --h2: #3E9A4C; background: radial-gradient(circle at 78% 24%, rgba(255,250,210,.9) 0 5%, rgba(255,240,170,.4) 6% 13%, transparent 30%), linear-gradient(180deg, #A8DDF0 0%, #D6F0E2 65%, #EAF8DC 100%); }
+.sc-summer { --h1: #2E9A44; --h2: #1F7A34; background: radial-gradient(circle at 78% 22%, #FFF8C4 0 6%, rgba(255,226,110,.7) 7% 15%, rgba(255,226,110,.25) 16% 32%, transparent 48%), linear-gradient(180deg, #3FA9EC 0%, #8FD1F5 62%, #CBEBFB 100%); }
+.sh { position: absolute; inset: 0; z-index: 2; background: linear-gradient(95deg, rgba(var(--t),.86) 0%, rgba(var(--t),.62) 48%, rgba(var(--t),.06) 100%); }
+.sc-fall { --t: 58,24,8; } .sc-winter { --t: 14,40,70; } .sc-spring { --t: 12,66,36; } .sc-summer { --t: 8,62,112; }
+#fx { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+.now { position: absolute; right: 24px; bottom: 96px; z-index: 2; display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.9); color: var(--forest2); border-radius: 999px; padding: 10px 22px; font-family: var(--display); font-weight: 800; font-size: 1.15rem; box-shadow: 0 10px 26px rgba(0,0,0,.2); }
+.now .ic { width: 1.3em; height: 1.3em; }
 h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 6.4vw, 4.8rem); line-height: 1.02; margin: 0 0 22px; max-width: 14em; letter-spacing: -0.03em; }
 h1 span { color: var(--sun); }
 .lead { font-size: 1.35rem; max-width: 30em; margin: 0 0 32px; color: #EAF6E8; }
@@ -86,7 +100,7 @@ footer { background: #0E3220; color: #BBD6BE; padding: 26px 0 30px; text-align: 
 @media (max-width: 980px) { .seasons { grid-template-columns: repeat(2, 1fr); } .near-grid, .cg { grid-template-columns: 1fr; gap: 38px; } .photo { max-width: 520px; } }
 @media (max-width: 640px) { section.block { padding: 56px 0; } .hero { padding: 56px 0 96px; } .hide-m { display: none; } .seasons { grid-template-columns: 1fr; } .s { min-height: 270px; } .actions .btn { width: 100%; } .logo { font-size: 1.2rem; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(247,250,241,.97); border-top: 1px solid var(--line); } .callbar .btn { width: 100%; } body { padding-bottom: 84px; } }
-@media (prefers-reduced-motion: reduce) { .btn, .s { transition: none; } }
+@media (max-width: 640px) { @media (prefers-reduced-motion: reduce) { .btn, .s, .sc { transition: none; } }
 </style>
 </head>
 <body>
@@ -97,7 +111,13 @@ footer { background: #0E3220; color: #BBD6BE; padding: 26px 0 30px; text-align: 
   <a class="btn" href="tel:+17163931833">Call <span class="hide-m">(716) 393-1833</span></a>
 </div></header>
 <main id="top">
-<section class="hero"><div class="wrap">
+<section class="hero">
+  <div class="scenes" aria-hidden="true">
+    <div class="sc sc-fall on"><i class="sh"></i></div><div class="sc sc-winter"><i class="sh"></i></div><div class="sc sc-spring"><i class="sh"></i></div><div class="sc sc-summer"><i class="sh"></i></div>
+    <canvas id="fx"></canvas>
+  </div>
+  <div class="now" id="now" aria-hidden="true">Fall leaf cleanup</div>
+<div class="wrap">
   <p class="rating"><i>5.0</i> stars on Google</p>
   <h1>Your yard, ready for <span>every season.</span></h1>
   <p class="lead">Choice Seasonal Services is a West Seneca crew that keeps lawns, beds and driveways looking sharp from the first thaw to the first snow.</p>
@@ -150,5 +170,56 @@ footer { background: #0E3220; color: #BBD6BE; padding: 26px 0 30px; text-align: 
 </main>
 <footer><div class="wrap">&copy; 2026 Choice Seasonal Services. 1585 E and West Rd, West Seneca, NY. (716) 393-1833</div></footer>
 <div class="callbar"><a class="btn btn-big" href="tel:+17163931833">Call (716) 393-1833</a></div>
+<script>
+(function () {
+  var order = ['fall', 'winter', 'spring', 'summer'];
+  var labels = { fall: 'Fall leaf cleanup', winter: 'Winter snow removal', spring: 'Spring cleanups', summer: 'Summer lawn care' };
+  var scenes = {}; order.forEach(function (k) { scenes[k] = document.querySelector('.sc-' + k); });
+  var now = document.getElementById('now');
+  var cv = document.getElementById('fx'), ctx = cv.getContext('2d');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var idx = 0, mode = 'fall', W = 0, H = 0, parts = [];
+  var HOLD = 7000;
+  function size() { var r = cv.parentNode.getBoundingClientRect(); var d = Math.min(window.devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); }
+  function make(m, anywhere) {
+    var p = { m: m, x: Math.random() * W, r: Math.random(), a: Math.random() * 6.28, spin: (Math.random() - .5) * .08 };
+    if (m === 'fall') { p.s = 9 + p.r * 10; p.vy = .9 + p.r * 1.1; p.vx = .5 + Math.random() * .8; p.c = ['#D9541E', '#E8892B', '#F2B134', '#A8321C'][Math.floor(Math.random() * 4)]; }
+    if (m === 'winter') { p.s = 2 + p.r * 4; p.vy = .7 + p.r * 1.4; p.vx = (Math.random() - .5) * .6; }
+    if (m === 'spring') { p.s = 6 + p.r * 6; p.vy = .5 + p.r * .8; p.vx = (Math.random() - .5) * .9; p.c = ['#FFC1D6', '#FFD9E6', '#FFFFFF'][Math.floor(Math.random() * 3)]; }
+    if (m === 'summer') { p.s = 2 + p.r * 3; p.vy = -(.2 + p.r * .5); p.vx = (Math.random() - .5) * .4; }
+    p.y = anywhere ? Math.random() * H : (m === 'summer' ? H + 10 : -20);
+    return p;
+  }
+  function fill(m, count) { for (var i = 0; i < count; i++) parts.push(make(m, true)); }
+  function draw(p) {
+    ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a);
+    if (p.m === 'fall') { ctx.fillStyle = p.c; ctx.beginPath(); ctx.moveTo(0, -p.s); ctx.quadraticCurveTo(p.s * .9, -p.s * .2, 0, p.s); ctx.quadraticCurveTo(-p.s * .9, -p.s * .2, 0, -p.s); ctx.fill(); ctx.strokeStyle = 'rgba(80,30,10,.5)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, -p.s); ctx.lineTo(0, p.s); ctx.stroke(); }
+    else if (p.m === 'winter') { ctx.fillStyle = 'rgba(255,255,255,.92)'; ctx.beginPath(); ctx.arc(0, 0, p.s, 0, 6.28); ctx.fill(); }
+    else if (p.m === 'spring') { ctx.fillStyle = p.c; ctx.beginPath(); ctx.ellipse(0, 0, p.s, p.s * .55, 0, 0, 6.28); ctx.fill(); }
+    else { ctx.fillStyle = 'rgba(255,250,200,.85)'; ctx.beginPath(); ctx.arc(0, 0, p.s, 0, 6.28); ctx.fill(); }
+    ctx.restore();
+  }
+  function frame() {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i]; p.y += p.vy; p.x += p.vx + Math.sin((p.y + i * 17) / 60) * (p.m === 'winter' ? .35 : .6); p.a += p.spin;
+      if (p.y > H + 24 || p.y < -30 || p.x > W + 30 || p.x < -30) { if (p.m === mode) { parts[i] = make(mode, false); } else { parts.splice(i, 1); i--; continue; } }
+      draw(p);
+    }
+    requestAnimationFrame(frame);
+  }
+  function show(k) {
+    order.forEach(function (n) { scenes[n].classList.toggle('on', n === k); });
+    now.textContent = labels[k]; mode = k;
+    var n = window.innerWidth < 640 ? 22 : 38;
+    for (var i = 0; i < n; i++) { var q = make(k, false); q.y = k === 'summer' ? H + Math.random() * H * .6 : -Math.random() * H * .6; parts.push(q); }
+  }
+  size(); window.addEventListener('resize', size);
+  if (reduce) { show('fall'); return; }
+  fill('fall', window.innerWidth < 640 ? 22 : 38);
+  requestAnimationFrame(frame);
+  setInterval(function () { idx = (idx + 1) % order.length; show(order[idx]); }, HOLD);
+})();
+</script>
 </body>
 </html>
