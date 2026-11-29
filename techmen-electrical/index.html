@@ -90,7 +90,45 @@ footer { padding: 26px 0 30px; text-align: center; color: var(--muted); font-siz
 @media (max-width: 640px) { section.block { padding: 56px 0; } .hero { padding: 48px 0 64px; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.35rem; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--bg); border-top: 2px solid var(--yel); } .callbar .btn { width: 100%; } body { padding-bottom: 84px; } }
 @media (prefers-reduced-motion: reduce) { .sw::after, .btn, .cat { transition: none; } }
-</style>
+/*rp-start*/
+#rpdlg { --bg: #0E131A; --card: #18212C; --ink: #EEF2F6; --muted: #AAB6C4; --line: #2A3747; --ac: #FFD21F; --acink: #0E131A; --star: #FFD21F; --rbg: #141B24; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg[open] { display: flex; flex-direction: column; }
+#rpdlg::backdrop { background: rgba(8,10,14,.68); }
+body.rp-lock { overflow: hidden; }
+#rpdlg .rp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 24px; border-bottom: 2px solid var(--line); background: var(--card); }
+#rpdlg .rp-head h2 { margin: 0; font-family: var(--display); font-size: 1.8rem; line-height: 1.1; color: var(--ink); letter-spacing: 0; }
+#rpdlg .rp-x { font: inherit; font-size: 1.8rem; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 3px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+#rpdlg .rp-x:hover { border-color: var(--ac); }
+#rpdlg .rp-body { overflow-y: auto; padding: 22px 24px 28px; }
+#rpdlg .rp-sum { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; margin: 0 0 22px; }
+#rpdlg .rp-big { text-align: center; }
+#rpdlg .rp-big b { display: block; font-family: var(--display); font-size: 4rem; line-height: 1; }
+#rpdlg .rp-st { color: var(--star); letter-spacing: 1px; font-size: 1.2rem; }
+#rpdlg .rp-big span.n { display: block; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-bars { display: grid; gap: 6px; }
+#rpdlg .rp-row { display: grid; grid-template-columns: 1.4em 1fr 2.2em; gap: 10px; align-items: center; font-size: 1.05rem; font-weight: 800; }
+#rpdlg .rp-row .tr { height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+#rpdlg .rp-row .tr i { display: block; height: 100%; background: var(--ac); border-radius: 99px; }
+#rpdlg .rv { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 18px 20px; margin: 0 0 14px; }
+#rpdlg .rv-top { display: flex; align-items: center; gap: 14px; margin: 0 0 8px; }
+#rpdlg .av { width: 48px; height: 48px; border-radius: 50%; background: var(--ac); color: var(--acink); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.3rem; flex: none; }
+#rpdlg .rv-name { font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
+#rpdlg .rv-time { color: var(--muted); font-size: 1rem; }
+#rpdlg .rv .rp-st { display: block; margin: 0 0 6px; }
+#rpdlg .rv p { margin: 0; font-size: 1.1rem; white-space: pre-line; color: var(--ink); }
+#rpdlg .rv .none { color: var(--muted); font-style: italic; }
+#rpdlg .reply { margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--ac); background: var(--rbg); border-radius: 0 14px 14px 0; }
+#rpdlg .reply b { display: block; font-size: 1.05rem; margin: 0 0 4px; }
+#rpdlg .reply p { font-size: 1.05rem; }
+#rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-foot a { color: var(--ac); }
+[data-rp] { cursor: pointer; }
+[data-rp]:focus-visible { outline: 3px solid #FFD21F; outline-offset: 3px; }
+.rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #FFD21F; background: #FFD21F; color: #0E131A; cursor: pointer; }
+.rp-btn:hover { filter: brightness(1.1); }
+@media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
+/*rp-end*/</style>
 </head>
 <body>
 <div class="draft">Draft design made for Techmen Electrical Services. Not published.</div>
@@ -164,5 +202,50 @@ footer { padding: 26px 0 30px; text-align: center; color: var(--muted); font-siz
 </main>
 <footer><div class="wrap">&copy; 2026 Techmen Electrical Services. 35 Meadowlawn Rd, Orchard Park, NY 14127. (716) 864-3049</div></footer>
 <div class="callbar"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a></div>
+<!--rp-start-->
+<dialog id="rpdlg" aria-labelledby="rph">
+  <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
+  <div class="rp-body">
+    <div class="rp-sum">
+      <div class="rp-big"><b>4.6</b><span class="rp-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">28 Google reviews</span></div>
+      <div class="rp-bars" id="rpbars"></div>
+    </div>
+    <div id="rplist"></div>
+    <p class="rp-foot" id="rpfoot"></p>
+  </div>
+</dialog>
+<script>
+(function () {
+  var D = [["Arcadea S.","5 years ago",5,"I called Larry about our above ground pool pump. The pump had a pinched wire and would not start up. The weekend heat was coming up quickly, so I called Larry. He said he was swamped with calls and projects, but maybe he could squeeze me in. 2 days later (Thurs) someone came out and patched everything up very quickly. I was treated like a customer, not just a tiny job. I appreciate his integrity and willingness to make sure ordinary folks are being taken care of. The pool was up and running by the weekend and the kids were happy to have a pool for the hot weekend. Life saver",""],["Elizabeth D.","4 years ago",5,"Called midday Friday with a small emergency and he was here within a couple hours, exactly on time to what he quoted. Larry immediately diagnosed the issue, explained all the science behind the problem, and taught me how to spot it in other outlets. He reviewed the electrical panel with me and advised to a big oversight from our home inspector (we just closed on this house 6/1/22). He was friendly, professional, and went above and beyond to assist. He even made a recommendation for another specialist we need for a separate issue.",""],["Dave S.","5 years ago",5,"Larry was kind and extremely knowledgeable, exactly what you want in an electrician. Larry planned it out and quoted us on the work to put a plug in our garage for our EV. Justin came by to do the work and had the same professionalism. Work turned out great and will always call them for any future projects.",""],["Mike R.","9 years ago",5,"Just moved into and older home and I was experiencing some strange issues. The Techmen name and number was on the electrical panel so I gave Larry a call. Despite being on another call he was extremely helpful over the phone and guided me in the right direction - - problem solved. On top of that Larry called to follow up and make sure everything worked out OK. Excellent customer service!",""],["Sherry B.","5 years ago",5,"Best experience I ever had dealing with any type of contractor. Friendly, profession and super helpful. Had a breaker in my -Abel box go that was the dedicated line for my AC and it was 80 degrees out. It was almost 7pm and I called to see if they could come out. They were at my house in less than an hour and the price was super reasonable. Highly recommend.",""],["Michael B.","5 years ago",5,"Techmen Electrical was amazing! Larry answer all my questions and concern about the project my wife and I wanted him to do. His crew was also outstanding (Justin and Tom). Thank you guys we will differently use you again and recommend you to our family and friends. Renee and Mike from West Seneca",""],["Jess I.","4 years ago",5,"My apartment had a small electrical fire when an breaker didn\u0027t trip. The owner came out on a saturday to help us. He checked the breakers, all of the appliances, and all of the outlets to make sure everything was in working order. He had to replace the outlet after my landlord did a shotty job of replacing it herself. He was on time, super polite, respectful. He explained to us why it happend, what he was doing and why he fixed the outlet and what to do in the future to avoid such issues. He also gave us a lesson in electrical and appliances. He was super helpful. I will use again in the future if I have an electrical needs.",""],["Barbra L.","9 years ago",5,"Larry and his crew are truly awesome. They came to bail me out of an electrical nightmare (generator incorrectly installed by Home Depot--lost close to all of my appliances) at 5pm on a Friday. I\u0027ve used them ever since. It\u0027s been about 10 years.",""],["Emily B.","7 years ago",5,"Larry was so kind. Even though he was out of town, he talked with me on the phone for 10 minutes about my problem and helped me understand it was a NYSEG issue and I didn’t need an electrician after all. NYSEG responded and all is fixed. Will definitely call him when I actually need an electrician.",""],["Janet","6 years ago",5,"I highly recommend Larry and Justin for any of your electrical work. They put a whole new service in for me and they did such a beautiful job. They also cleaned up the site every time they left. I found them very knowledgeable and they explained the job to me so I could understand what was going on! Fast and efficient.",""],["Max E.","7 years ago",5,"Larry was extremely helpful. He took the time to talk to me about the electrical issues I was having and suggested a couple different solutions. He was looking out for us, and that\u0027s a quality that can be hard to find!",""],["Dan L.","7 years ago",5,"I called early this morning with a generator failure issue, Mr Techmen called back within the hour. He fixed me up over the phone no charge!!.. He really made my day. He is obviously a old fashioned proud American with honest, honorable and moral ethics.. Thank you Sir!! ..",""],["Joeg","6 years ago",5,"I called Techman Electrical tody for a quote to have track lighting removed and canned lights installed in my townhome. The gentleman who answered offered a clear, candid and honest explanation on the practicality of this job and simply stated, he talked me out of doing this joib due to the high cost involved (there is not attic/crawl space above the existing lights). This company will be the first one I call for future electrical needs!",""],["Wesley M.","4 years ago",5,"Used them about a month ago for new line install so I could add a dishwasher to my rental apt. Job well done, friendly and responsive, better experience than most when dealing with contractors.",""],["Tracy K.","3 years ago",5,"OmG I\u0027m so grateful for larry.he came out during the snow to replace my main circuit breaker. And restore my power. The price was reasonable",""],["Aaliyah S.","5 years ago",5,"Larry is awesome he not only saved my life but he gave me some awesome pointers in becoming an electrician! GO LARRY!",""],["Berney F.","8 years ago",5,"Very knowledgeable, excellent service, fair price.",""],["Linda J.","7 years ago",5,"They are fast correct respectful and most importantly Knowledgeable",""],["Athena C.","8 years ago",5,"Work done on time, excellent service.",""],["Jack M.","3 years ago",5,"Very informative and helpful.",""],["Charles D.","4 years ago",5,"",""],["Tom B.","3 years ago",5,"",""],["Sylvia S.","5 years ago",5,"",""],["H31xy","7 years ago",5,"",""],["Scott H.","8 years ago",5,"",""]];
+  var M = { total: 28, counts: {"5":25,"4":0,"3":0,"2":1,"1":2}, url: 'https://www.google.com/maps/place/Techmen+Electrical+Services,+Inc./@42.7602081,-78.7900602,17z', asof: 'November 29, 2026' };
+  var dlg = document.getElementById('rpdlg'), list = document.getElementById('rplist'), bars = document.getElementById('rpbars'), last = null;
+  function stars(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return s; }
+  D.forEach(function (r, i) {
+    var d = document.createElement('div'); d.className = 'rv';
+    var top = document.createElement('div'); top.className = 'rv-top';
+    var av = document.createElement('div'); av.className = 'av'; av.textContent = r[0].charAt(0).toUpperCase();
+    var who = document.createElement('div'), nm = document.createElement('div'), tm = document.createElement('div'); nm.className = 'rv-name'; nm.textContent = r[0]; tm.className = 'rv-time'; tm.textContent = r[1];
+    who.appendChild(nm); who.appendChild(tm); top.appendChild(av); top.appendChild(who); d.appendChild(top);
+    var st = document.createElement('span'); st.className = 'rp-st'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); d.appendChild(st);
+    var p = document.createElement('p'); if (r[3]) { p.textContent = r[3]; } else { p.className = 'none'; p.textContent = 'Rated without a written review.'; } d.appendChild(p);
+    if (r[4]) { var rp = document.createElement('div'); rp.className = 'reply'; var b = document.createElement('b'); b.textContent = 'Response from the owner'; var q = document.createElement('p'); q.textContent = r[4]; rp.appendChild(b); rp.appendChild(q); d.appendChild(rp); }
+    list.appendChild(d);
+  });
+  [5, 4, 3, 2, 1].forEach(function (n) { var c = M.counts[n] || 0, row = document.createElement('div'); row.className = 'rp-row'; row.innerHTML = '<span>' + n + '</span><span class="tr"><i style="width:' + (c / M.total * 100) + '%"></i></span><span>' + c + '</span>'; bars.appendChild(row); });
+  var foot = document.getElementById('rpfoot');
+  foot.appendChild(document.createTextNode('Showing ' + D.length + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. '));
+  var a = document.createElement('a'); a.href = M.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
+  function open(e) { if (e && e.preventDefault) e.preventDefault(); last = e && e.currentTarget; if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rp-lock'); dlg.querySelector('.rp-body').scrollTop = 0; }
+  function close() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
+  var sels = ['.score'];
+  sels.forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { if (el.getAttribute('data-rp')) return; el.setAttribute('data-rp', '1'); el.setAttribute('aria-haspopup', 'dialog'); if (!/^(A|BUTTON)$/.test(el.tagName)) { el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); } el.addEventListener('click', open); el.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !/^(A|BUTTON)$/.test(el.tagName)) { open(e); } }); }); });
+  var hint = document.querySelector('.score'); if (hint) { var h = document.createElement('span'); h.className = 'rp-hint'; h.textContent = 'See them'; hint.appendChild(h); }
+  var after = document.querySelector('.rev'); if (after) { var bt = document.createElement('button'); bt.type = 'button'; bt.className = 'rp-btn'; bt.setAttribute('data-rp', '1'); bt.setAttribute('aria-haspopup', 'dialog'); bt.textContent = 'Read all 28 reviews'; bt.addEventListener('click', open); after.parentNode.insertBefore(bt, after.nextSibling); }
+  document.getElementById('rpx').addEventListener('click', close);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', function () { document.body.classList.remove('rp-lock'); if (last && last.focus) last.focus(); });
+})();
+</script>
+<!--rp-end-->
 </body>
 </html>

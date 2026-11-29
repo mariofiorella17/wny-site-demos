@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>April's Cleaning Service | Home and office cleaning in Lackawanna</title>
-<meta name="description" content="Home and commercial cleaning in Lackawanna and Buffalo. Rated 5.0 stars from 41 Google reviews. Call (716) 430-7814 for a free estimate.">
+<meta name="description" content="Home and commercial cleaning in Lackawanna and Buffalo. Rated 5.0 stars from 42 Google reviews. Call (716) 430-7814 for a free estimate.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -94,7 +94,45 @@ footer { background: var(--teald); color: #CBEAE6; padding: 26px 0 30px; text-al
 @media (max-width: 640px) { section.block { padding: 56px 0; } .hero { padding: 36px 0 64px; } .hide-m { display: none; } .rooms { grid-template-columns: 1fr; } .actions .btn { width: 100%; } .logo { font-size: 1.3rem; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 12px 14px calc(14px + env(safe-area-inset-bottom, 0px)); background: rgba(255,251,244,.97); border-top: 2px solid var(--mint2); } .callbar .btn { width: 100%; } body { padding-bottom: 92px; } }
 @media (prefers-reduced-motion: reduce) { .spark { animation: none; } .btn, .room { transition: none; } }
-</style>
+/*rp-start*/
+#rpdlg { --bg: #FFFBF4; --card: #FFFFFF; --ink: #1F3436; --muted: #536C6E; --line: #E4EDE9; --ac: #0E7C86; --acink: #FFFFFF; --star: #D99A00; --rbg: #DDF3EE; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg[open] { display: flex; flex-direction: column; }
+#rpdlg::backdrop { background: rgba(8,10,14,.68); }
+body.rp-lock { overflow: hidden; }
+#rpdlg .rp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 24px; border-bottom: 2px solid var(--line); background: var(--card); }
+#rpdlg .rp-head h2 { margin: 0; font-family: var(--head); font-size: 1.8rem; line-height: 1.1; color: var(--ink); letter-spacing: 0; }
+#rpdlg .rp-x { font: inherit; font-size: 1.8rem; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 3px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+#rpdlg .rp-x:hover { border-color: var(--ac); }
+#rpdlg .rp-body { overflow-y: auto; padding: 22px 24px 28px; }
+#rpdlg .rp-sum { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; margin: 0 0 22px; }
+#rpdlg .rp-big { text-align: center; }
+#rpdlg .rp-big b { display: block; font-family: var(--head); font-size: 4rem; line-height: 1; }
+#rpdlg .rp-st { color: var(--star); letter-spacing: 1px; font-size: 1.2rem; }
+#rpdlg .rp-big span.n { display: block; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-bars { display: grid; gap: 6px; }
+#rpdlg .rp-row { display: grid; grid-template-columns: 1.4em 1fr 2.2em; gap: 10px; align-items: center; font-size: 1.05rem; font-weight: 800; }
+#rpdlg .rp-row .tr { height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+#rpdlg .rp-row .tr i { display: block; height: 100%; background: var(--ac); border-radius: 99px; }
+#rpdlg .rv { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 18px 20px; margin: 0 0 14px; }
+#rpdlg .rv-top { display: flex; align-items: center; gap: 14px; margin: 0 0 8px; }
+#rpdlg .av { width: 48px; height: 48px; border-radius: 50%; background: var(--ac); color: var(--acink); display: grid; place-items: center; font-family: var(--head); font-weight: 800; font-size: 1.3rem; flex: none; }
+#rpdlg .rv-name { font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
+#rpdlg .rv-time { color: var(--muted); font-size: 1rem; }
+#rpdlg .rv .rp-st { display: block; margin: 0 0 6px; }
+#rpdlg .rv p { margin: 0; font-size: 1.1rem; white-space: pre-line; color: var(--ink); }
+#rpdlg .rv .none { color: var(--muted); font-style: italic; }
+#rpdlg .reply { margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--ac); background: var(--rbg); border-radius: 0 14px 14px 0; }
+#rpdlg .reply b { display: block; font-size: 1.05rem; margin: 0 0 4px; }
+#rpdlg .reply p { font-size: 1.05rem; }
+#rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-foot a { color: var(--ac); }
+[data-rp] { cursor: pointer; }
+[data-rp]:focus-visible { outline: 3px solid #0E7C86; outline-offset: 3px; }
+.rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--head); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #0E7C86; background: #0E7C86; color: #FFFFFF; cursor: pointer; }
+.rp-btn:hover { filter: brightness(1.1); }
+@media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
+/*rp-end*/</style>
 </head>
 <body>
 <div class="draft">Draft design made for April's Cleaning Service. Not published.</div>
@@ -105,7 +143,7 @@ footer { background: var(--teald); color: #CBEAE6; padding: 26px 0 30px; text-al
 <main id="top">
 <section class="hero"><span class="blob1" aria-hidden="true"></span><span class="blob2" aria-hidden="true"></span><div class="wrap hero-grid">
   <div>
-    <p class="stars"><i>5.0</i> from 41 Google reviews</p>
+    <p class="stars"><i>5.0</i> from 42 Google reviews</p>
     <h1>A cleaner space, <span>without the work.</span></h1>
     <p class="lead">April's Cleaning Service cleans homes and workplaces in Lackawanna and Buffalo, and customers have given it a perfect 5.0 rating.</p>
     <div class="actions"><a class="btn btn-big" href="#book">Book a cleaning</a><a class="btn btn-big btn-line" href="tel:+17164307814">Call (716) 430-7814</a></div>
@@ -186,5 +224,50 @@ footer { background: var(--teald); color: #CBEAE6; padding: 26px 0 30px; text-al
 <footer><div class="wrap">&copy; 2026 April's Cleaning Service. 60 Grant Blvd, Lackawanna, NY. (716) 430-7814</div></footer>
 <div class="callbar"><a class="btn btn-big" href="tel:+17164307814">Call (716) 430-7814</a></div>
 <script>document.getElementById('bookform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('formmsg').hidden = false; });</script>
+<!--rp-start-->
+<dialog id="rpdlg" aria-labelledby="rph">
+  <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
+  <div class="rp-body">
+    <div class="rp-sum">
+      <div class="rp-big"><b>5.0</b><span class="rp-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">42 Google reviews</span></div>
+      <div class="rp-bars" id="rpbars"></div>
+    </div>
+    <div id="rplist"></div>
+    <p class="rp-foot" id="rpfoot"></p>
+  </div>
+</dialog>
+<script>
+(function () {
+  var D = [["Edward R.","a month ago",5,"April was great to work with. I had several different things I needed done, and she was able to take care of all of them. She was friendly, hardworking, dependable, and very thorough with everything she did. She took her time, paid attention to the little details, and made sure I was happy with everything before she was finished. I was very impressed with her work and would definitely recommend her to anyone looking for someone reliable and trustworthy. I’ll absolutely be using her services again.",""],["Kritika D.","a month ago",5,"Great experience! April was punctual, professional, and did a nice job. The house was spotless and she paid great attention to detail. Very happy with the service and would definitely recommend",""],["Rathi Y.","a month ago",5,"April is easy to contact and schedule with. She\u0027s done an excellent job everytime we\u0027ve had her here to clean our home and is always mindful of what we need done. I highly recommend you give her a call if you\u0027re looking for trustworthy and professional help with keeping your home looking great!",""],["Dean P.","a month ago",5,"April did an amazing job cleaning our home! She was so nice, punctual and has a keen eye for detail. We will definitely be having her back and I would recommend her to anyone",""],["Roland R.","a month ago",5,"April is very professional and responsive. Price is also very competitive. She’s the first I think of for any cleaning needs. Whether it’s a deep clean after a tenant moves out or just a little help around the house. She can do it all!",""],["Gregory G.","a month ago",5,"April is punctual and dependable. She works quickly and efficiently and does a nice job checking her own work before completing the job. I ask her each time to focus on specific items and she is always more than happy to accommodate.","Thank you so much"],["Kelley A.","a month ago",5,"April made herself available when I needed her to clean an entire house before selling it. She did a wonderful job. I would recommend April",""],["Sarena G.","2 months ago",5,"April is like our family. She’s very thorough and makes our home beautiful every time! She’s also very affordable and brings all her own supplies!",""],["Kayla B.","2 months ago",5,"She is amazing! Reliable and always squeezes us in when we need her. Exceptional cleaning skills. I love coming home to my sparkling house after April cleans.",""],["Mona J.","a month ago",5,"April was great. She was very particular on every detail\nVery professional and kind\nEven did extra. Highly recommended",""],["Angela","a month ago",5,"April did a solid job cleaning our home. She was reliable, showed up as scheduled, and covered everything I asked for. The house was clean and tidy when she finished. A dependable option if you\u0027re looking for regular cleaning help.",""],["Patricia Q.","a month ago",5,"April is always prompt, brings her own supplies and works very hard with attention to detail. She does a great job!","Thanks so much !!"],["Rosanne R.","3 weeks ago",4,"She did an excellent job of cleaning. Only suggestion, please use paper towels and mirrors so they don\u0027t streak. Otherwise everything was beautiful.",""],["Heidi K.","2 months ago",5,"April has cleaned our house bi-weekly for the past several months. She is hard-working, reliable, and trustworthy. She is willing to adapt her methods to meet our particular requests. We love coming home to a clean house!",""],["David R.","a month ago",5,"Called April on a Saturday and she was able to accommodate me for the very next day. She did a really great job and left my new apartment in great shape!",""],["Lynda P.","a month ago",5,"April is fantastic!! She’s thorough and fast and leaves my house looking great everytime.",""],["Asif K.","a month ago",5,"April did a fantastic job with a deep clean of my house, which had been vacant for several months and sorely needed this. She came with her own equipment and got right to work.",""],["Janell L.","a month ago",5,"Prompt with perfect attention to detail! Wish I could have her come more often! My home was sparkling, she’s absolutely amazing!",""],["Deborah P.","3 weeks ago",5,"First time having April but not the last! She did a great job \u0026 went above \u0026 beyond! Thank you April!!",""],["Ann C.","a month ago",5,"April is dependable, efficient, friendly and respectful. I recommend her for cleaning services.","Thanks so much"],["Julie C.","a month ago",5,"Glad to book April again. On short notice she agreed to clean my parents’ house again. She was also super helpful when I had a broken foot and couldn’t clean my own house earlier this year.",""],["Monica A.","a month ago",5,"Reliable and punctual . April cleaned the house as asked to do . Was confident of its cleanliness with the open house the next day ! She did an awesome job in the kitchen with the tiles . Would recommend her work","Thanks so much"],["Lauren D.","a month ago",5,"April was great! She cleaned my home so well!",""],["Dee N.","a month ago",5,"Very thouroghtook her time dis a great job deff have her again for bi weekly cleaning",""],["Brooklyn M.","a month ago",5,"April is my favorite for all my cleaning needs! She is responsive and has an amazing staff.",""],["Bob P.","a month ago",5,"April is very nice and friendly. Does a very thorough cleaning .",""],["Amanda R.","a month ago",5,"She did a great job! Very happy! Will reach out again :)",""],["Linda L.","a month ago",5,"Honest /on time /Excellent results....would recommend her anytime ...very reasonable !!",""],["Dawn","a month ago",5,"This service was on time and professional. Cleaning was done well at a reasonable rate Very pleased",""],["Kathleen P.","a month ago",5,"Does a great job very thorough she\u0027s a great person to","Thank you so much"],["Gail G.","2 months ago",5,"April does a great job and always comes on time!",""],["Randy W.","a week ago",5,"Great job!! Highly recommend.",""],["Yolanda M.","2 months ago",5,"Very reliable and great service! Highly recommend!",""],["Leibert C.","3 weeks ago",5,"April was phenomenal, efficient, industrious and thorough.",""],["Tundra T.","a month ago",5,"Great service",""],["Amanda H.","a month ago",5,"Thanks April!",""],["Elyse R.","2 weeks ago",5,"",""],["Brent S.","a month ago",5,"",""],["Zachary B.","2 months ago",5,"",""],["Gena Y.","2 months ago",5,"",""],["Nathan S.","2 months ago",5,"",""],["Jose C.","2 months ago",5,"",""]];
+  var M = { total: 42, counts: {"5":41,"4":1,"3":0,"2":0,"1":0}, url: 'https://www.google.com/maps/place/Aprils+Cleaning+Service/@42.8084621,-78.7961515,17z', asof: 'November 29, 2026' };
+  var dlg = document.getElementById('rpdlg'), list = document.getElementById('rplist'), bars = document.getElementById('rpbars'), last = null;
+  function stars(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return s; }
+  D.forEach(function (r, i) {
+    var d = document.createElement('div'); d.className = 'rv';
+    var top = document.createElement('div'); top.className = 'rv-top';
+    var av = document.createElement('div'); av.className = 'av'; av.textContent = r[0].charAt(0).toUpperCase();
+    var who = document.createElement('div'), nm = document.createElement('div'), tm = document.createElement('div'); nm.className = 'rv-name'; nm.textContent = r[0]; tm.className = 'rv-time'; tm.textContent = r[1];
+    who.appendChild(nm); who.appendChild(tm); top.appendChild(av); top.appendChild(who); d.appendChild(top);
+    var st = document.createElement('span'); st.className = 'rp-st'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); d.appendChild(st);
+    var p = document.createElement('p'); if (r[3]) { p.textContent = r[3]; } else { p.className = 'none'; p.textContent = 'Rated without a written review.'; } d.appendChild(p);
+    if (r[4]) { var rp = document.createElement('div'); rp.className = 'reply'; var b = document.createElement('b'); b.textContent = 'Response from the owner'; var q = document.createElement('p'); q.textContent = r[4]; rp.appendChild(b); rp.appendChild(q); d.appendChild(rp); }
+    list.appendChild(d);
+  });
+  [5, 4, 3, 2, 1].forEach(function (n) { var c = M.counts[n] || 0, row = document.createElement('div'); row.className = 'rp-row'; row.innerHTML = '<span>' + n + '</span><span class="tr"><i style="width:' + (c / M.total * 100) + '%"></i></span><span>' + c + '</span>'; bars.appendChild(row); });
+  var foot = document.getElementById('rpfoot');
+  foot.appendChild(document.createTextNode('Showing ' + D.length + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. '));
+  var a = document.createElement('a'); a.href = M.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
+  function open(e) { if (e && e.preventDefault) e.preventDefault(); last = e && e.currentTarget; if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rp-lock'); dlg.querySelector('.rp-body').scrollTop = 0; }
+  function close() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
+  var sels = ['.stars','.sticker'];
+  sels.forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { if (el.getAttribute('data-rp')) return; el.setAttribute('data-rp', '1'); el.setAttribute('aria-haspopup', 'dialog'); if (!/^(A|BUTTON)$/.test(el.tagName)) { el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); } el.addEventListener('click', open); el.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !/^(A|BUTTON)$/.test(el.tagName)) { open(e); } }); }); });
+  var hint = document.querySelector('.stars'); if (hint) { var h = document.createElement('span'); h.className = 'rp-hint'; h.textContent = 'See them'; hint.appendChild(h); }
+  var after = document.querySelector('#rp-none'); if (after) { var bt = document.createElement('button'); bt.type = 'button'; bt.className = 'rp-btn'; bt.setAttribute('data-rp', '1'); bt.setAttribute('aria-haspopup', 'dialog'); bt.textContent = 'Read all 42 reviews'; bt.addEventListener('click', open); after.parentNode.insertBefore(bt, after.nextSibling); }
+  document.getElementById('rpx').addEventListener('click', close);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', function () { document.body.classList.remove('rp-lock'); if (last && last.focus) last.focus(); });
+})();
+</script>
+<!--rp-end-->
 </body>
 </html>

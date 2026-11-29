@@ -85,7 +85,45 @@ footer { background: #0F1F25; color: #BFD0D5; padding: 26px 0 30px; text-align: 
 @media (max-width: 640px) { section.block { padding: 52px 0; } .hero { padding: 40px 0 56px; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.25rem; } .fixcard { padding: 26px 22px 24px 84px; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-top: 3px solid var(--copper); } .callbar .btn { width: 100%; } body { padding-bottom: 84px; } }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
-</style>
+/*rp-start*/
+#rpdlg { --bg: #FBF5EA; --card: #FFFFFF; --ink: #17303A; --muted: #4B5F67; --line: #E3D6BD; --ac: #0F4C5C; --acink: #FFFFFF; --star: #C8702A; --rbg: #F1E7D3; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg[open] { display: flex; flex-direction: column; }
+#rpdlg::backdrop { background: rgba(8,10,14,.68); }
+body.rp-lock { overflow: hidden; }
+#rpdlg .rp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 24px; border-bottom: 2px solid var(--line); background: var(--card); }
+#rpdlg .rp-head h2 { margin: 0; font-family: var(--slab); font-size: 1.8rem; line-height: 1.1; color: var(--ink); letter-spacing: 0; }
+#rpdlg .rp-x { font: inherit; font-size: 1.8rem; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 3px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+#rpdlg .rp-x:hover { border-color: var(--ac); }
+#rpdlg .rp-body { overflow-y: auto; padding: 22px 24px 28px; }
+#rpdlg .rp-sum { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; margin: 0 0 22px; }
+#rpdlg .rp-big { text-align: center; }
+#rpdlg .rp-big b { display: block; font-family: var(--slab); font-size: 4rem; line-height: 1; }
+#rpdlg .rp-st { color: var(--star); letter-spacing: 1px; font-size: 1.2rem; }
+#rpdlg .rp-big span.n { display: block; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-bars { display: grid; gap: 6px; }
+#rpdlg .rp-row { display: grid; grid-template-columns: 1.4em 1fr 2.2em; gap: 10px; align-items: center; font-size: 1.05rem; font-weight: 800; }
+#rpdlg .rp-row .tr { height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+#rpdlg .rp-row .tr i { display: block; height: 100%; background: var(--ac); border-radius: 99px; }
+#rpdlg .rv { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 18px 20px; margin: 0 0 14px; }
+#rpdlg .rv-top { display: flex; align-items: center; gap: 14px; margin: 0 0 8px; }
+#rpdlg .av { width: 48px; height: 48px; border-radius: 50%; background: var(--ac); color: var(--acink); display: grid; place-items: center; font-family: var(--slab); font-weight: 800; font-size: 1.3rem; flex: none; }
+#rpdlg .rv-name { font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
+#rpdlg .rv-time { color: var(--muted); font-size: 1rem; }
+#rpdlg .rv .rp-st { display: block; margin: 0 0 6px; }
+#rpdlg .rv p { margin: 0; font-size: 1.1rem; white-space: pre-line; color: var(--ink); }
+#rpdlg .rv .none { color: var(--muted); font-style: italic; }
+#rpdlg .reply { margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--ac); background: var(--rbg); border-radius: 0 14px 14px 0; }
+#rpdlg .reply b { display: block; font-size: 1.05rem; margin: 0 0 4px; }
+#rpdlg .reply p { font-size: 1.05rem; }
+#rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-foot a { color: var(--ac); }
+[data-rp] { cursor: pointer; }
+[data-rp]:focus-visible { outline: 3px solid #0F4C5C; outline-offset: 3px; }
+.rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--slab); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #0F4C5C; background: #0F4C5C; color: #FFFFFF; cursor: pointer; }
+.rp-btn:hover { filter: brightness(1.1); }
+@media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
+/*rp-end*/</style>
 </head>
 <body>
 <div class="draft">Draft design made for Zirpoli Plumbing. Not published.</div>
@@ -155,5 +193,50 @@ footer { background: #0F1F25; color: #BFD0D5; padding: 26px 0 30px; text-align: 
 </main>
 <footer><div class="wrap">&copy; 2026 Zirpoli Plumbing. 99 Mariemont Ave, Buffalo, NY 14220. (716) 829-7224</div></footer>
 <div class="callbar"><a class="btn btn-big" href="tel:+17168297224">Call (716) 829-7224</a></div>
+<!--rp-start-->
+<dialog id="rpdlg" aria-labelledby="rph">
+  <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
+  <div class="rp-body">
+    <div class="rp-sum">
+      <div class="rp-big"><b>4.8</b><span class="rp-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">13 Google reviews</span></div>
+      <div class="rp-bars" id="rpbars"></div>
+    </div>
+    <div id="rplist"></div>
+    <p class="rp-foot" id="rpfoot"></p>
+  </div>
+</dialog>
+<script>
+(function () {
+  var D = [["Amanda S.","2 years ago",5,"Gino and the guys from Zirpoli plumbing are absolutely amazing! We had a gas leak and another company came out (twice), charging us an outrageous amount of money for cutting into our walls and not doing a single other thing then never calling back to schedule the next visit Gino’s crew came out and found the issues right away. They kept in contact with us until national fuel was able to turn the gas back on which was very comforting. I def give them five stars and would highly recommend you call Zirpoli with all your plumbing needs!! Thank you so much guys!",""],["Hunter W.","3 months ago",5,"Was very professional. did excellent work. Very happy with the service we got.",""],["Jonathan A.","6 years ago",5,"Great work, reasonably priced, and schedules the work quickly. On top of that, Geno is very professional and pleasant towards his customers. I’ve used Zirpoli Plumbing twice in the last year and will continue to use them in the future. If you’re looking to support a small local business who does top notch work without paying top dollar, do yourself a favor and give Zirpoli Plumbing a call.",""],["James","7 years ago",5,"I\u0027ve used Zirpoli plumbing when I gutted my house. They took out the old galvanized steel waterlines, ran new waterlines and drains. That was a couple years ago but I\u0027ve had them periodically come in when I need work done(twice this year). Very satisfied with the work and the pricing. Would recommend.",""],["Rob J.","5 years ago",5,"We had an issue with a clogged main line. After trying to clear it unsuccessfully, we called Zirpoli. They came within a couple of hours, diagnosed the issue, explained the problem and went to work. Within an hour they were finished and our plumbing was back to normal. Can\u0027t say enough about the timeliness and professionalism that was offered.",""],["Mark J.","8 years ago",5,"I needed a gas line run from the middle of my house to the outside \u0026 they did it with ease and you can\u0027t even tell by looking where they ran it. Top notch work by some great people. I highly recommend them 👍🏼",""],["Sade G.","2 years ago",5,"Great customer service, friendly, knowledgeable, polite. I\u0027ve used them twice both times was a positive experience, will use again and definitely recommend them.",""],["Stephen P.","7 years ago",5,"The folks in this company are friendly, responsive, knowledgeable and clean. They price their work fairly and their results are spot on. Highly recommended!",""],["Anthony O.","2 years ago",5,"They came when they said they would got the job done fast and didn’t overcharge me.. Very happy I called them",""],["Randy R.","a year ago",5,"Man of his word and one of the best plumbing companies around.",""],["Queen S.","7 years ago",5,"Grwat work,reasonable prices",""],["Chris B.","6 years ago",5,"",""],["John J.","7 years ago",3,"",""]];
+  var M = { total: 13, counts: {"5":12,"4":0,"3":1,"2":0,"1":0}, url: 'https://www.google.com/maps/place/Zirpoli+Plumbing/@42.8409857,-78.8196915,17z', asof: 'November 29, 2026' };
+  var dlg = document.getElementById('rpdlg'), list = document.getElementById('rplist'), bars = document.getElementById('rpbars'), last = null;
+  function stars(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return s; }
+  D.forEach(function (r, i) {
+    var d = document.createElement('div'); d.className = 'rv';
+    var top = document.createElement('div'); top.className = 'rv-top';
+    var av = document.createElement('div'); av.className = 'av'; av.textContent = r[0].charAt(0).toUpperCase();
+    var who = document.createElement('div'), nm = document.createElement('div'), tm = document.createElement('div'); nm.className = 'rv-name'; nm.textContent = r[0]; tm.className = 'rv-time'; tm.textContent = r[1];
+    who.appendChild(nm); who.appendChild(tm); top.appendChild(av); top.appendChild(who); d.appendChild(top);
+    var st = document.createElement('span'); st.className = 'rp-st'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); d.appendChild(st);
+    var p = document.createElement('p'); if (r[3]) { p.textContent = r[3]; } else { p.className = 'none'; p.textContent = 'Rated without a written review.'; } d.appendChild(p);
+    if (r[4]) { var rp = document.createElement('div'); rp.className = 'reply'; var b = document.createElement('b'); b.textContent = 'Response from the owner'; var q = document.createElement('p'); q.textContent = r[4]; rp.appendChild(b); rp.appendChild(q); d.appendChild(rp); }
+    list.appendChild(d);
+  });
+  [5, 4, 3, 2, 1].forEach(function (n) { var c = M.counts[n] || 0, row = document.createElement('div'); row.className = 'rp-row'; row.innerHTML = '<span>' + n + '</span><span class="tr"><i style="width:' + (c / M.total * 100) + '%"></i></span><span>' + c + '</span>'; bars.appendChild(row); });
+  var foot = document.getElementById('rpfoot');
+  foot.appendChild(document.createTextNode('Showing ' + D.length + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. '));
+  var a = document.createElement('a'); a.href = M.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
+  function open(e) { if (e && e.preventDefault) e.preventDefault(); last = e && e.currentTarget; if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rp-lock'); dlg.querySelector('.rp-body').scrollTop = 0; }
+  function close() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
+  var sels = ['.stamp'];
+  sels.forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { if (el.getAttribute('data-rp')) return; el.setAttribute('data-rp', '1'); el.setAttribute('aria-haspopup', 'dialog'); if (!/^(A|BUTTON)$/.test(el.tagName)) { el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); } el.addEventListener('click', open); el.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !/^(A|BUTTON)$/.test(el.tagName)) { open(e); } }); }); });
+  var hint = document.querySelector('#rp-none'); if (hint) { var h = document.createElement('span'); h.className = 'rp-hint'; h.textContent = 'See them'; hint.appendChild(h); }
+  var after = document.querySelector('.neighbors .notes'); if (after) { var bt = document.createElement('button'); bt.type = 'button'; bt.className = 'rp-btn'; bt.setAttribute('data-rp', '1'); bt.setAttribute('aria-haspopup', 'dialog'); bt.textContent = 'Read all 13 reviews'; bt.addEventListener('click', open); after.parentNode.insertBefore(bt, after.nextSibling); }
+  document.getElementById('rpx').addEventListener('click', close);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', function () { document.body.classList.remove('rp-lock'); if (last && last.focus) last.focus(); });
+})();
+</script>
+<!--rp-end-->
 </body>
 </html>

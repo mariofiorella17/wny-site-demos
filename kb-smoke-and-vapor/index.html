@@ -153,7 +153,45 @@ html.gate-open body { overflow: hidden; }
   .callbar { left: 50%; right: auto; transform: translateX(-50%); width: auto; background: none; border: 0; backdrop-filter: none; padding: 0 0 calc(14px + env(safe-area-inset-bottom, 0px)); }
   .callbar .btn { width: auto; min-height: 48px; padding: 0 26px; font-size: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.5), 0 0 24px rgba(77,240,210,.4); }
   body { padding-bottom: 80px; }
-}</style>
+}/*rp-start*/
+#rpdlg { --bg: #150D22; --card: #21152F; --ink: #F4F0FA; --muted: #C9BFDC; --line: rgba(255,255,255,.16); --ac: #4DF0D2; --acink: #0C1414; --star: #4DF0D2; --rbg: #1B1128; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg[open] { display: flex; flex-direction: column; }
+#rpdlg::backdrop { background: rgba(8,10,14,.68); }
+body.rp-lock { overflow: hidden; }
+#rpdlg .rp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 24px; border-bottom: 2px solid var(--line); background: var(--card); }
+#rpdlg .rp-head h2 { margin: 0; font-family: var(--display); font-size: 1.8rem; line-height: 1.1; color: var(--ink); letter-spacing: 0; }
+#rpdlg .rp-x { font: inherit; font-size: 1.8rem; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 3px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+#rpdlg .rp-x:hover { border-color: var(--ac); }
+#rpdlg .rp-body { overflow-y: auto; padding: 22px 24px 28px; }
+#rpdlg .rp-sum { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; margin: 0 0 22px; }
+#rpdlg .rp-big { text-align: center; }
+#rpdlg .rp-big b { display: block; font-family: var(--display); font-size: 4rem; line-height: 1; }
+#rpdlg .rp-st { color: var(--star); letter-spacing: 1px; font-size: 1.2rem; }
+#rpdlg .rp-big span.n { display: block; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-bars { display: grid; gap: 6px; }
+#rpdlg .rp-row { display: grid; grid-template-columns: 1.4em 1fr 2.2em; gap: 10px; align-items: center; font-size: 1.05rem; font-weight: 800; }
+#rpdlg .rp-row .tr { height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+#rpdlg .rp-row .tr i { display: block; height: 100%; background: var(--ac); border-radius: 99px; }
+#rpdlg .rv { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 18px 20px; margin: 0 0 14px; }
+#rpdlg .rv-top { display: flex; align-items: center; gap: 14px; margin: 0 0 8px; }
+#rpdlg .av { width: 48px; height: 48px; border-radius: 50%; background: var(--ac); color: var(--acink); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.3rem; flex: none; }
+#rpdlg .rv-name { font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
+#rpdlg .rv-time { color: var(--muted); font-size: 1rem; }
+#rpdlg .rv .rp-st { display: block; margin: 0 0 6px; }
+#rpdlg .rv p { margin: 0; font-size: 1.1rem; white-space: pre-line; color: var(--ink); }
+#rpdlg .rv .none { color: var(--muted); font-style: italic; }
+#rpdlg .reply { margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--ac); background: var(--rbg); border-radius: 0 14px 14px 0; }
+#rpdlg .reply b { display: block; font-size: 1.05rem; margin: 0 0 4px; }
+#rpdlg .reply p { font-size: 1.05rem; }
+#rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
+#rpdlg .rp-foot a { color: var(--ac); }
+[data-rp] { cursor: pointer; }
+[data-rp]:focus-visible { outline: 3px solid #4DF0D2; outline-offset: 3px; }
+.rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #4DF0D2; background: #4DF0D2; color: #0C1414; cursor: pointer; }
+.rp-btn:hover { filter: brightness(1.1); }
+@media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
+/*rp-end*/</style>
 </head>
 <body>
 <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-desc">
@@ -298,5 +336,50 @@ document.getElementById('orderform').addEventListener('submit', function (e) {
   });
 })();
 </script>
+<!--rp-start-->
+<dialog id="rpdlg" aria-labelledby="rph">
+  <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
+  <div class="rp-body">
+    <div class="rp-sum">
+      <div class="rp-big"><b>4.8</b><span class="rp-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">47 Google reviews</span></div>
+      <div class="rp-bars" id="rpbars"></div>
+    </div>
+    <div id="rplist"></div>
+    <p class="rp-foot" id="rpfoot"></p>
+  </div>
+</dialog>
+<script>
+(function () {
+  var D = [["Jennifer F.","a year ago",5,"Adam is absolutly wonderful !!! They have a wide variety of itrms and their prices fit any ones budget. A 1 customer service. Keep up the great work that you are doing Adam. 😘",""],["Jack M.","a year ago",5,"Bought a few items today including a lower end vape. Also created a customer account at the same time.\nWell the vape crapped out after around 200 or so hits, less than 4hrs. later.\nSo I call and the gentleman says it\u0027s not a problem product\u0027s are Warrenteed bring it back! Great service and great people. I highly recommend this location to everyone. Merry Christmas",""],["James H.","3 years ago",5,"Best smoke and vapor shop I\u0027ve been to. Great knowledgeable staff and great prices on Everything you could possibly want. So glad I found this place ❤️‍🔥💯. They are open late. Bring your business here, you will not be disappointed. I will not be shopping anywhere else. Thanks guys.",""],["Josh F.","a year ago",5,"Very friendly staff. They\u0027ve got all the necessities covered. This is quickly becoming my new go to shop.",""],["Amber H.","2 years ago",5,"Full disclosure I don\u0027t smoke or vape but my Nana switched from cigarettes to some kind of vape and asked me to pick her up more. All I had was a picture on my phone but the worker was able to help me. Very friendly especially since I was completely out of my element.",""],["Richard B.","2 years ago",5,"Great customer service. The guy at the counter was really knowledgeable and started a account for me. I highly recommend this place.",""],["Laurie H.","3 years ago",5,"Love this store. Top notch. Anyone with a negative comment just doesn\u0027t know what they\u0027re looking for. BEST place around.",""],["Ashley N.","3 years ago",5,"Great location, lots of options. Helpful staff educating you on new products. Always something different for you to check out along with the normal vape shop products. Everything you need in one place",""],["Matthew S.","2 years ago",5,"This is by far the best smoke and vape shop I\u0027ve ever been to the worker Adam was extremely knowledgeable and helpful this is my go to shop from here on out.Great job KB Smoke \u0026 Vapor👽👾👽",""],["David W.","3 years ago",5,"Very clean and owner is a great guy. He definitely knows his stuff and has a great selection.",""],["David A.","2 years ago",5,"Adam gives you the best deals hands down they have the best options around I think it\u0027s the best smoke shop in Western New York outside of the res...",""],["Indira S.","3 years ago",5,"Very impressed. One of the best smoke shops I’ve been to. Tons of options for\nEveryone’s needs.",""],["Matthew C.","3 years ago",5,"The guy was very helpful with picking things out with my limited knowledge of vapes. He also told me they deliver",""],["Shawn G.","3 years ago",5,"Probably the FRIENDLIEST shop. Knowledgeable owner was was able to direct me to exactly what I was looking for. Absolutely would recommend.",""],["Michael B.","a year ago",5,"Great service, large variety of smoke items.",""],["Seth L.","2 years ago",5,"Place is great, prices are fair, they even had pizza, cookies, and cupcakes for 420.",""],["Debbi F.","3 years ago",5,"Very friendly and helpful Awesome products and prices.",""],["Michael E.","3 years ago",5,"Friendly staff and took care of an issue with a vape I had. Definitely check them out.",""],["Robert L.","3 years ago",5,"Very pleasant experience very knowledgeable personnel reasonably priced.",""],["Maha W.","a year ago",5,"I like this place a lot:) A very nice local place.",""],["Stacey K.","2 years ago",5,"I absolutely LOVE this store and those that work there!!",""],["Mike D.","2 years ago",5,"Great place, great products, an awesome customer service!!!!",""],["Nichole R.","2 years ago",5,"10 stars I\u0027d give . Love it here!",""],["Illia L.","2 years ago",5,"Great guys working there, hospitality is on point",""],["Fredo H.","2 years ago",5,"Amazing customer service and amazing merch!!",""],["Sam A.","3 years ago",5,"Great variety and knowledgeable staff!",""],["Vanesa G.","a year ago",5,"Good service\nGood product",""],["Jonathan H.","a year ago",5,"Very friendly and helpful",""],["Jacob W.","a year ago",5,"👍",""],["Alex L.","2 years ago",5,"You guys are the best!",""],["Greg M.","a year ago",5,"Adam\u0027s the Dude!",""],["Mitch D.","3 years ago",5,"Awesome !!!!",""],["Josh V.","3 weeks ago",5,"",""],["Merry M.","a year ago",5,"",""],["Melanie K.","a year ago",5,"",""],["Justin F.","a year ago",5,"",""],["Denise T.","a year ago",5,"",""],["Chrissy S.","a year ago",4,"",""],["Grace G.","2 years ago",5,"",""],["Peyton S.","2 years ago",5,"",""],["Ian M.","2 years ago",5,"",""],["GrayC","3 years ago",5,"",""],["Karam B.","3 years ago",5,"",""]];
+  var M = { total: 47, counts: {"5":44,"4":1,"3":0,"2":1,"1":1}, url: 'https://www.google.com/maps/place/KB+Smoke+%26+Vapor/@42.7970225,-78.8473528,17z', asof: 'November 29, 2026' };
+  var dlg = document.getElementById('rpdlg'), list = document.getElementById('rplist'), bars = document.getElementById('rpbars'), last = null;
+  function stars(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return s; }
+  D.forEach(function (r, i) {
+    var d = document.createElement('div'); d.className = 'rv';
+    var top = document.createElement('div'); top.className = 'rv-top';
+    var av = document.createElement('div'); av.className = 'av'; av.textContent = r[0].charAt(0).toUpperCase();
+    var who = document.createElement('div'), nm = document.createElement('div'), tm = document.createElement('div'); nm.className = 'rv-name'; nm.textContent = r[0]; tm.className = 'rv-time'; tm.textContent = r[1];
+    who.appendChild(nm); who.appendChild(tm); top.appendChild(av); top.appendChild(who); d.appendChild(top);
+    var st = document.createElement('span'); st.className = 'rp-st'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); d.appendChild(st);
+    var p = document.createElement('p'); if (r[3]) { p.textContent = r[3]; } else { p.className = 'none'; p.textContent = 'Rated without a written review.'; } d.appendChild(p);
+    if (r[4]) { var rp = document.createElement('div'); rp.className = 'reply'; var b = document.createElement('b'); b.textContent = 'Response from the owner'; var q = document.createElement('p'); q.textContent = r[4]; rp.appendChild(b); rp.appendChild(q); d.appendChild(rp); }
+    list.appendChild(d);
+  });
+  [5, 4, 3, 2, 1].forEach(function (n) { var c = M.counts[n] || 0, row = document.createElement('div'); row.className = 'rp-row'; row.innerHTML = '<span>' + n + '</span><span class="tr"><i style="width:' + (c / M.total * 100) + '%"></i></span><span>' + c + '</span>'; bars.appendChild(row); });
+  var foot = document.getElementById('rpfoot');
+  foot.appendChild(document.createTextNode('Showing ' + D.length + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. '));
+  var a = document.createElement('a'); a.href = M.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
+  function open(e) { if (e && e.preventDefault) e.preventDefault(); last = e && e.currentTarget; if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rp-lock'); dlg.querySelector('.rp-body').scrollTop = 0; }
+  function close() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
+  var sels = ['.pill','.sticker','.review .btn-ghost'];
+  sels.forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { if (el.getAttribute('data-rp')) return; el.setAttribute('data-rp', '1'); el.setAttribute('aria-haspopup', 'dialog'); if (!/^(A|BUTTON)$/.test(el.tagName)) { el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); } el.addEventListener('click', open); el.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !/^(A|BUTTON)$/.test(el.tagName)) { open(e); } }); }); });
+  var hint = document.querySelector('.pill'); if (hint) { var h = document.createElement('span'); h.className = 'rp-hint'; h.textContent = 'See them'; hint.appendChild(h); }
+  var after = document.querySelector('#rp-none'); if (after) { var bt = document.createElement('button'); bt.type = 'button'; bt.className = 'rp-btn'; bt.setAttribute('data-rp', '1'); bt.setAttribute('aria-haspopup', 'dialog'); bt.textContent = 'Read all 47 reviews'; bt.addEventListener('click', open); after.parentNode.insertBefore(bt, after.nextSibling); }
+  document.getElementById('rpx').addEventListener('click', close);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', function () { document.body.classList.remove('rp-lock'); if (last && last.focus) last.focus(); });
+})();
+</script>
+<!--rp-end-->
 </body>
 </html>
