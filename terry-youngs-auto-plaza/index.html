@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12355B">
+<title>Terry Young's Auto Plaza | Auto Repair and Towing in Orchard Park, NY</title>
+<meta name="description" content="Family owned auto repair in Orchard Park, NY. Routine maintenance and repairs for all makes and models, state inspections, brakes, tires and towing. Call (716) 662-3160.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className += " js";</script>
+<style>
+:root { --blue: #12355B; --blue2: #0B2440; --bluelt: #2B5C91; --paper: #F4F6F8; --paper2: #E4E9EF; --card: #FFFFFF; --ink: #142233; --muted: #536173; --line: #D2DAE3; --orange: #F26B1D; --orange2: #B84A0B; --amber: #FFB000; --display: "Oswald", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "Rubik", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+* { box-sizing: border-box; }
+html { font-size: 112.5%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--paper); overflow-x: hidden; }
+a { color: var(--bluelt); }
+h1, h2, h3 { font-family: var(--display); text-transform: uppercase; font-weight: 700; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.ic { width: 1.25em; height: 1.25em; flex: none; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--blue); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 99; }
+.skip:focus { left: 12px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.draft { background: var(--blue2); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
+
+.hdr { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); border-bottom: 4px solid var(--orange); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--blue); }
+.logo svg { width: 46px; height: 46px; flex: none; }
+.logo b { display: block; font-family: var(--display); font-weight: 700; font-size: 1.5rem; line-height: 1; text-transform: uppercase; }
+.logo small { display: block; font-weight: 600; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--orange2); margin-top: 3px; }
+nav.links { display: flex; gap: 26px; font-weight: 600; font-size: 1.05rem; margin-left: auto; }
+nav.links a { color: var(--ink); text-decoration: none; white-space: nowrap; }
+nav.links a:hover { color: var(--orange2); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 10px; font: inherit; font-weight: 700; font-size: 1.1rem; text-decoration: none; background: var(--orange); color: #fff; border: 3px solid var(--orange); white-space: nowrap; cursor: pointer; box-shadow: 0 5px 0 var(--orange2); transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--orange2); }
+.btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
+.btn-line { background: transparent; color: #fff; border-color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.3); }
+.btn-line:hover { background: #fff; color: var(--blue); }
+.btn-blue { background: var(--blue); border-color: var(--blue); box-shadow: 0 5px 0 var(--blue2); }
+
+.hero { background: linear-gradient(160deg, var(--blue) 0%, var(--blue2) 100%); color: #fff; padding: 56px 0 0; overflow: hidden; position: relative; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
+.hero-grid > * { min-width: 0; }
+.fam { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.1); border: 2px solid rgba(255,255,255,.2); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 600; margin: 0 0 22px; }
+.fam i { width: 12px; height: 12px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px rgba(255,176,0,.25); }
+h1 { font-size: clamp(3rem, 6.8vw, 5.3rem); line-height: .95; margin: 0 0 22px; }
+h1 span { color: var(--amber); }
+.lead { font-size: 1.28rem; color: #C9D6E6; max-width: 30em; margin: 0 0 30px; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.where { display: flex; align-items: flex-start; gap: 10px; margin: 24px 0 56px; font-size: 1.08rem; color: #C9D6E6; }
+.where .ic { color: var(--amber); margin-top: 3px; }
+.truck { position: relative; align-self: end; padding-top: 20px; width: 100%; max-width: 640px; justify-self: center; }
+.truck svg { display: block; width: 100%; height: auto; }
+.truck .wheel { transform-box: fill-box; transform-origin: center; animation: spin 1s linear infinite; }
+.truck .road { animation: road .8s linear infinite; }
+.truck .beacon { animation: beacon 1s steps(2) infinite; }
+.truck .bob { animation: bob .5s ease-in-out infinite alternate; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes road { to { transform: translateX(-80px); } }
+@keyframes beacon { 0% { opacity: 1; } 100% { opacity: .2; } }
+@keyframes bob { to { transform: translateY(-2px); } }
+.note { position: relative; margin: 0 0 18px auto; background: #fff; color: var(--ink); border-radius: 14px; padding: 14px 18px; max-width: 250px; box-shadow: 0 16px 34px rgba(0,0,0,.3); border-left: 6px solid var(--orange); transform: rotate(2deg); }
+.note p { margin: 0 0 4px; font-family: var(--display); font-weight: 700; font-size: 1.35rem; line-height: 1.1; text-transform: uppercase; }
+.note span { font-size: .88rem; color: var(--muted); font-weight: 500; }
+
+.strip { overflow: hidden; background: var(--orange); padding: 14px 0; }
+.track { display: flex; gap: 40px; width: max-content; animation: slide 32s linear infinite; font-family: var(--display); font-weight: 700; font-size: 1.4rem; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #fff; }
+.track span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--blue2); margin-right: 40px; vertical-align: middle; }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+section.block { padding: 78px 0; }
+h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; color: var(--blue); }
+.sub { font-size: 1.22rem; color: var(--muted); max-width: 36em; margin: 0 0 40px; }
+.center { text-align: center; } .center .sub { margin-left: auto; margin-right: auto; }
+
+/* dash picker */
+.dash { background: #fff; border-block: 2px solid var(--line); }
+.dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: stretch; }
+.panel { background: #0F1B2A; border-radius: 26px; padding: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; box-shadow: inset 0 0 0 3px #22344A, 0 20px 40px rgba(18,53,91,.2); }
+.lamp { font: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 120px; border-radius: 16px; border: 2px solid #22344A; background: #14243A; color: #6E8299; cursor: pointer; font-weight: 600; font-size: 1rem; transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.lamp svg { width: 56px; height: 56px; }
+.lamp:hover { color: #C9D6E6; border-color: #3A5574; }
+.lamp[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); background: #1C2C42; box-shadow: 0 0 24px rgba(255,176,0,.35); }
+.lamp[aria-pressed="true"] svg { filter: drop-shadow(0 0 6px rgba(255,176,0,.7)); }
+.readout { background: var(--paper); border: 2px solid var(--line); border-radius: 26px; padding: 30px; display: flex; flex-direction: column; justify-content: center; }
+.readout small { font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--orange2); font-size: .82rem; }
+.readout h3 { margin: 6px 0 10px; font-size: 2.2rem; line-height: 1; color: var(--blue); }
+.readout p { margin: 0 0 22px; font-size: 1.15rem; color: var(--muted); }
+
+.svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 28px 26px; position: relative; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
+.card::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--c, var(--orange)); }
+.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(18,53,91,.14); }
+.card .ico { width: 56px; height: 56px; border-radius: 14px; background: var(--paper2); color: var(--blue); display: grid; place-items: center; margin: 0 0 16px; }
+.card .ico .ic { width: 30px; height: 30px; }
+.card h3 { margin: 0 0 6px; font-size: 1.7rem; line-height: 1.05; color: var(--blue); }
+.card p { margin: 0; color: var(--muted); font-size: 1.06rem; }
+.cb { --c: var(--bluelt); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
+.stat { background: var(--blue); color: #fff; border-radius: 20px; padding: 24px 26px; }
+.stat b { display: block; font-family: var(--display); font-weight: 700; font-size: 3rem; line-height: 1; color: var(--amber); text-transform: uppercase; }
+.stat span { font-size: 1.08rem; color: #C9D6E6; }
+
+.reviews { background: var(--blue); color: #fff; }
+.reviews h2 { color: #fff; } .reviews .sub { color: #C9D6E6; }
+.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.q { background: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.16); border-radius: 22px; padding: 28px 26px; }
+.q h3 { margin: 0 0 10px; font-size: 1.5rem; color: var(--amber); }
+.q p { margin: 0 0 14px; font-size: 1.12rem; line-height: 1.55; }
+.q span { color: #A9BBD0; font-size: .98rem; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 14px; }
+.step { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 34px 26px 26px; }
+.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 12px; background: var(--orange); color: #fff; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 1.6rem; box-shadow: 0 5px 0 var(--orange2); }
+.step h3 { margin: 0 0 6px; font-size: 1.55rem; color: var(--blue); }
+.step p { margin: 0; color: var(--muted); font-size: 1.1rem; }
+.step a { color: var(--ink); font-weight: 700; }
+
+.faq { max-width: 860px; }
+details { background: #fff; border: 2px solid var(--line); border-radius: 16px; margin-bottom: 12px; }
+details[open] { border-color: var(--orange); }
+summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-weight: 600; font-size: 1.18rem; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 1.9rem; line-height: 1; color: var(--orange); }
+details[open] summary::after { content: "\2212"; }
+.ans { padding: 0 24px 20px; color: var(--muted); font-size: 1.12rem; }
+.ans p { margin: 0; }
+
+.contact { background: linear-gradient(180deg, var(--paper), var(--paper2)); }
+.cgrid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 48px; align-items: start; }
+.contact p.lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 8px; }
+.phone { display: inline-block; font-family: var(--display); font-weight: 700; font-size: clamp(2.8rem, 6vw, 4rem); color: var(--blue); text-decoration: none; margin: 0 0 18px; }
+.tow { display: flex; gap: 14px; align-items: center; background: var(--orange); color: #fff; border-radius: 18px; padding: 18px 20px; margin: 0 0 14px; font-weight: 600; font-size: 1.1rem; }
+.tow svg { width: 44px; height: 44px; flex: none; }
+.loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+.loc h3 { margin: 0 0 2px; font-size: 1.4rem; color: var(--blue); }
+.loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
+.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
+.form { background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: 0 22px 50px rgba(18,53,91,.12); border-top: 8px solid var(--orange); }
+.form h3 { margin: 0 0 4px; font-size: 2rem; color: var(--blue); }
+.form > p { margin: 0; color: var(--muted); }
+.form label { display: block; font-weight: 600; margin: 16px 0 6px; }
+.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 10px; }
+.form textarea { min-height: 110px; resize: vertical; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--orange); background: #fff; }
+.form .btn { width: 100%; margin-top: 22px; }
+.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 10px; background: #FFF0E6; border: 2px solid #F7C6A6; font-size: 1.05rem; }
+
+footer { background: var(--blue2); color: #A9BBD0; padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
+footer a { color: #fff; }
+.callbar { display: none; }
+.js .rev { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.js .rev.in { opacity: 1; transform: none; }
+
+@media (max-width: 1080px) { nav.links { display: none; } }
+@media (max-width: 1020px) {
+  .hero-grid, .dgrid, .cgrid { grid-template-columns: 1fr; gap: 36px; }
+  .where { margin-bottom: 10px; }
+  .svc, .quotes { grid-template-columns: 1fr 1fr; }
+  .steps, .stats { grid-template-columns: 1fr; gap: 34px 18px; } .stats { gap: 14px; }
+}
+@media (max-width: 640px) {
+  html { font-size: 106.25%; }
+  section.block { padding: 56px 0; }
+  .hero { padding-top: 30px; }
+  .hide-m { display: none; }
+  .logo b { font-size: 1.25rem; } .logo svg { width: 40px; height: 40px; }
+  .actions .btn { width: 100%; }
+  .svc, .quotes { grid-template-columns: 1fr; }
+  .panel { padding: 16px; gap: 8px; } .lamp { min-height: 100px; font-size: .92rem; } .lamp svg { width: 36px; height: 36px; }
+  .readout { padding: 22px; } .readout .btn { width: 100%; }
+  .note { position: relative; transform: none; margin: 0 auto 14px; }
+  .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
+  .form { padding: 24px 20px; }
+  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.97); border-top: 2px solid var(--line); }
+  .callbar .btn { width: 100%; }
+  body { padding-bottom: 86px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .track, .truck .wheel, .truck .road, .truck .beacon, .truck .bob { animation: none; }
+  .js .rev { opacity: 1; transform: none; transition: none; }
+  .btn, .lamp, .card { transition: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#dash">Skip to what your car needs</a>
+<div class="draft">Draft design made for Terry Young&rsquo;s Auto Plaza. Not published.</div>
+
+<header class="hdr"><div class="wrap bar">
+  <a class="logo" href="#top">
+    <svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="10" fill="#12355B"/><text x="23" y="30" text-anchor="middle" font-family="Oswald, Arial Narrow, sans-serif" font-weight="700" font-size="20" fill="#fff">TY</text><path d="M8 37h30" stroke="#F26B1D" stroke-width="4" stroke-linecap="round"/></svg>
+    <span><b>Terry Young&rsquo;s</b><small>Auto Plaza</small></span>
+  </a>
+  <nav class="links" aria-label="Page sections"><a href="#dash">What do you need?</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+17166623160"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 662-3160</span></a>
+</div></header>
+
+<main id="top">
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="fam"><i aria-hidden="true"></i>Family owned and operated &middot; Orchard Park</p>
+    <h1>Honest repairs. <span>All makes and models.</span></h1>
+    <p class="lead">Routine maintenance and repairs, New York State inspections, brakes, tires and towing, from a family owned shop on North Buffalo Road.</p>
+    <div class="actions">
+      <a class="btn btn-big" href="tel:+17166623160">Call (716) 662-3160</a>
+      <a class="btn btn-big btn-line" href="#dash">What does my car need?</a>
+    </div>
+    <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>4144 N Buffalo Rd, Orchard Park, NY 14127</span></p>
+  </div>
+  <div class="truck">
+    <div class="note"><p>&ldquo;Honest and thorough.&rdquo;</p><span>Customer review on Citysearch</span></div>
+    <svg viewBox="0 92 560 238" role="img" aria-label="A tow truck towing a car down the road">
+      <g class="road"><rect x="0" y="292" width="700" height="38" fill="#0A1C31"/><g fill="#FFB000"><rect x="0" y="308" width="40" height="6" rx="3"/><rect x="80" y="308" width="40" height="6" rx="3"/><rect x="160" y="308" width="40" height="6" rx="3"/><rect x="240" y="308" width="40" height="6" rx="3"/><rect x="320" y="308" width="40" height="6" rx="3"/><rect x="400" y="308" width="40" height="6" rx="3"/><rect x="480" y="308" width="40" height="6" rx="3"/><rect x="560" y="308" width="40" height="6" rx="3"/><rect x="640" y="308" width="40" height="6" rx="3"/></g></g>
+      <g class="bob">
+        <path d="M18 250l10-30c3-8 9-12 17-12h70c8 0 14 3 19 9l26 30v18H18z" fill="#D2DAE3"/>
+        <path d="M58 214h44l20 26H48z" fill="#8FB8DE"/>
+        <path d="M160 248l70-40" stroke="#536173" stroke-width="6" stroke-linecap="round"/>
+        <path d="M230 120h160v140H230z" fill="#F26B1D"/>
+        <path d="M230 150h160" stroke="#B84A0B" stroke-width="4"/>
+        <path d="M200 208l40-90h10l-30 90z" fill="#536173"/>
+        <path d="M390 120h70c16 0 26 8 32 22l26 58v60H390z" fill="#F26B1D"/>
+        <path d="M406 136h50c8 0 14 4 17 11l20 46h-87z" fill="#8FB8DE"/>
+        <rect x="420" y="104" width="44" height="14" rx="5" fill="#FFB000" class="beacon"/>
+        <rect x="270" y="176" width="90" height="34" rx="6" fill="#fff"/>
+        <text x="315" y="200" text-anchor="middle" font-family="Oswald, Arial Narrow, sans-serif" font-weight="700" font-size="18" fill="#12355B">TOWING</text>
+        <rect x="500" y="226" width="22" height="12" rx="3" fill="#FFE58A"/>
+      </g>
+      <g><circle class="wheel" cx="60" cy="268" r="24" fill="#142233"/><circle cx="60" cy="268" r="10" fill="#A9BBD0"/><path class="wheel" d="M60 248v40M40 268h40" stroke="#536173" stroke-width="3"/></g>
+      <g><circle class="wheel" cx="300" cy="268" r="26" fill="#142233"/><circle cx="300" cy="268" r="11" fill="#A9BBD0"/><path class="wheel" d="M300 246v44M278 268h44" stroke="#536173" stroke-width="3"/></g>
+      <g><circle class="wheel" cx="462" cy="268" r="26" fill="#142233"/><circle cx="462" cy="268" r="11" fill="#A9BBD0"/><path class="wheel" d="M462 246v44M440 268h44" stroke="#536173" stroke-width="3"/></g>
+    </svg>
+  </div>
+</div></section>
+
+<div class="strip" aria-hidden="true"><div class="track"><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span></div></div>
+
+<section class="block dash" id="dash"><div class="wrap">
+  <div class="rev"><h2>What does your car need?</h2>
+  <p class="sub">Tap a light on the dash. Then call the shop or send the form.</p></div>
+  <div class="dgrid">
+    <div class="panel rev" role="group" aria-label="What your car needs">
+      <button class="lamp" type="button" data-k="insp" aria-pressed="true"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="28" height="26" rx="3"/><path d="M14 22l5 5 11-11"/><path d="M14 6v6M30 6v6"/></svg>Inspection</button>
+      <button class="lamp" type="button" data-k="brake" aria-pressed="false"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="22" cy="22" r="10"/><path d="M9 12a17 17 0 0 0 0 20M35 12a17 17 0 0 1 0 20"/><path d="M22 16v7M22 27v1"/></svg>Brakes</button>
+      <button class="lamp" type="button" data-k="tire" aria-pressed="false"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12c-4 6-4 14 0 20h20c4-6 4-14 0-20"/><path d="M8 36h28"/><path d="M22 16v8M22 28v1"/></svg>Tires</button>
+      <button class="lamp" type="button" data-k="maint" aria-pressed="false"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 26h20l6-6h4v10H8z"/><path d="M12 26v-6h10l4 6"/><path d="M38 14c-2 3-2 4 0 6"/></svg>Maintenance</button>
+      <button class="lamp" type="button" data-k="repair" aria-pressed="false"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 10a7 7 0 0 0-9 9L8 28l6 6 9-9a7 7 0 0 0 9-9l-4 4-4-1-1-4z"/></svg>Repair</button>
+      <button class="lamp" type="button" data-k="tow" aria-pressed="false"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30V20h14v10M18 24h10l6 6"/><path d="M28 14l8 10"/><circle cx="10" cy="32" r="3"/><circle cx="34" cy="32" r="3"/></svg>Need a tow</button>
+    </div>
+    <div class="readout rev" aria-live="polite">
+      <small>The shop can help with</small>
+      <h3 id="rt">NYS state inspection</h3>
+      <p id="rp">Inspection sticker due? The shop does New York State inspections. Call to set a time.</p>
+      <a class="btn btn-big btn-blue" href="tel:+17166623160">Call (716) 662-3160</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="services"><div class="wrap">
+  <div class="rev"><h2>Services</h2>
+  <p class="sub">Routine maintenance and repairs for all makes and models.</p></div>
+  <div class="svc">
+    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 12l3 3 5-6"/></svg></div><h3>State inspections</h3><p>New York State inspections for your car.</p></article>
+    <article class="card cb rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M4 7a10 10 0 0 0 0 10M20 7a10 10 0 0 1 0 10"/></svg></div><h3>Brakes</h3><p>Brake service and repair.</p></article>
+    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></div><h3>Tires</h3><p>Tire replacement. You can even have tires you bought delivered to the shop for mounting.</p></article>
+    <article class="card cb rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h11l3-3h2v6H4z"/><path d="M6 14v-3h6l2 3"/></svg></div><h3>Maintenance</h3><p>Routine maintenance like oil changes and tire rotations.</p></article>
+    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Repairs</h3><p>Repairs for all makes and models, newer and older.</p></article>
+    <article class="card cb rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V11h8v5M10 13h5l3 3"/><path d="M15 8l4 5"/><circle cx="5.5" cy="17" r="1.8"/><circle cx="18" cy="17" r="1.8"/></svg></div><h3>Towing</h3><p>Towing to the shop on North Buffalo Road.</p></article>
+  </div>
+  <div class="stats rev">
+    <div class="stat"><b>4.5&#9733;</b><span>from 67 reviews on Google and other sites</span></div>
+    <div class="stat"><b>Family</b><span>owned and operated</span></div>
+    <div class="stat"><b>All makes</b><span>and models</span></div>
+  </div>
+</div></section>
+
+<section class="block reviews" id="reviews"><div class="wrap">
+  <div class="rev"><h2>What customers say</h2>
+  <p class="sub">From customer reviews on Citysearch.</p></div>
+  <div class="quotes">
+    <div class="q rev"><h3>Honest and thorough</h3><p>I&rsquo;ve been a customer for years!! &hellip; polite and explain what needs to be done. Their work is excellent and my car runs great.</p><span>Roberta S., Citysearch</span></div>
+    <div class="q rev"><h3>Reliable</h3><p>I have never had to take my car back for them to repair their own work. &hellip; If it is an issue that is of an immediate nature they will get me in right away.</p><span>Rhonda B., Citysearch</span></div>
+    <div class="q rev"><h3>Do now, do later</h3><p>He is honest about what needs to be done, approaches things in a logistical manner (do now, can be done later), which is worth it to us.</p><span>Citysearch reviewer from 14127</span></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="rev center"><h2>How it works</h2>
+  <p class="sub">Three steps, and you know what needs doing now and what can wait.</p></div>
+  <div class="steps">
+    <div class="step rev"><h3>Call or send the form</h3><p><a href="tel:+17166623160">(716) 662-3160</a>, or tell us what the car is doing.</p></div>
+    <div class="step rev"><h3>Bring it in, or get a tow</h3><p>4144 N Buffalo Rd in Orchard Park.</p></div>
+    <div class="step rev"><h3>Hear what it needs</h3><p>What needs doing now and what can wait.</p></div>
+  </div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap faq">
+  <h2 class="rev">Questions</h2>
+  <details><summary>Do you work on my make and model?</summary><div class="ans"><p>The shop does routine maintenance and repairs for all makes and models.</p></div></details>
+  <details><summary>Do you do state inspections?</summary><div class="ans"><p>Yes. Call (716) 662-3160 to set one up.</p></div></details>
+  <details><summary>Can you tow my car?</summary><div class="ans"><p>Yes, the shop offers towing. Call (716) 662-3160.</p></div></details>
+  <details><summary>Can I bring my own tires?</summary><div class="ans"><p>One customer bought tires online, had them delivered to the shop and had them mounted there. Call to ask about yours.</p></div></details>
+  <details><summary>Where are you?</summary><div class="ans"><p>4144 N Buffalo Rd, Orchard Park, NY 14127.</p></div></details>
+</div></section>
+
+<section class="block contact" id="contact"><div class="wrap cgrid">
+  <div class="rev">
+    <h2>Call the shop</h2>
+    <p class="lede">Call the number below, or send the form.</p>
+    <a class="phone" href="tel:+17166623160">(716) 662-3160</a>
+    <div class="tow"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30V20h14v10M18 24h10l6 6"/><path d="M28 14l8 10"/><circle cx="10" cy="32" r="3"/><circle cx="34" cy="32" r="3"/></svg>Need a tow? Call the shop and say where the car is.</div>
+    <div class="loc"><div><h3>Terry Young&rsquo;s Auto Plaza</h3><address>4144 N Buffalo Rd<br>Orchard Park, NY 14127</address></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=4144+N+Buffalo+Rd%2C+Orchard+Park%2C+NY+14127" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <form class="form rev" id="eform" novalidate>
+    <h3>Request service</h3>
+    <p>Tell us about the car and what it needs.</p>
+    <label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name">
+    <label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+    <label for="f-car">Year, make and model</label><input id="f-car" name="car" type="text" placeholder="For example: 2015 Chevy Equinox">
+    <label for="f-need">What does it need?</label>
+    <select id="f-need" name="need"><option value="insp">State inspection</option><option value="brake">Brakes</option><option value="tire">Tires</option><option value="maint">Maintenance</option><option value="repair">Repair</option><option value="tow">Towing</option></select>
+    <label for="f-msg">Anything else?</label><textarea id="f-msg" name="message" rows="4"></textarea>
+    <button class="btn btn-big" type="submit">Send request</button>
+    <p class="msg" id="fmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to the shop.</p>
+  </form>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">&copy; 2026 Terry Young&rsquo;s Auto Plaza. 4144 N Buffalo Rd, Orchard Park, NY 14127. <a href="tel:+17166623160">(716) 662-3160</a></div></footer>
+<div class="callbar"><a class="btn btn-big" href="tel:+17166623160">Call (716) 662-3160</a></div>
+
+<script>
+(function () {
+  var P = {
+    insp: ['NYS state inspection', 'Inspection sticker due? The shop does New York State inspections. Call to set a time.'],
+    brake: ['Brake service', 'Squeaking, grinding or a soft pedal? Brake service and repair, for all makes and models.'],
+    tire: ['Tires', 'Tire replacement and mounting. Bought tires online? Ask about having them delivered to the shop.'],
+    maint: ['Routine maintenance', 'Oil changes, tire rotations and the rest of the routine maintenance that keeps the car going.'],
+    repair: ['Repairs', 'Repairs for all makes and models. One customer says the shop tells you what needs doing now and what can be done later.'],
+    tow: ['Towing', 'Car will not move? The shop offers towing. Call and tell us where the car is.']
+  };
+  var rt = document.getElementById('rt'), rp = document.getElementById('rp'), sel = document.getElementById('f-need');
+  document.querySelectorAll('.lamp').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-k'); rt.textContent = P[k][0]; rp.textContent = P[k][1]; sel.value = k;
+      document.querySelectorAll('.lamp').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    });
+  });
+  document.getElementById('eform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('fmsg').hidden = false; });
+  var els = document.querySelectorAll('.rev');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .1 });
+  els.forEach(function (e) { io.observe(e); });
+})();
+</script>
+</body>
+</html>
