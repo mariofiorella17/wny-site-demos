@@ -2,10 +2,10 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Collision Repair and Used Cars in Buffalo and Lackawanna, NY | Skulski Motors &amp; Collision</title>
 <meta name="description" content="Family-owned collision repair, paint matching, dent and bumper repair, deer-hit repairs and used cars in Buffalo and Lackawanna, NY. Call (716) 603-9044 for repairs or (716) 823-8911 for used cars.">
-<meta name="theme-color" content="#0A2A5E">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="robots" content="noindex, nofollow">
 <!-- Before launch: add <link rel="canonical"> and og:url once the domain is chosen, and use absolute URLs for og:image. -->
 <meta property="og:type" content="website">
@@ -18,8 +18,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" href="fonts/kanit-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/skulski-motors-storefront.jpg" as="image" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -278,298 +279,264 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<div style="background:#0D1B2E;color:#fff;text-align:center;padding:9px 16px;font-size:1rem">Draft design made for Skulski Motors &amp; Collision. Not published.</div>
-
-<div class="topstrip">
-  <div class="wrap">
-    <span>Call us today: <a href="tel:+17166039044">(716) 603-9044</a> or <a href="tel:+17168238911">(716) 823-8911</a></span>
-    <span class="hide-t"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=3228+South+Park+Ave+Lackawanna+NY+14218">3228 South Park Ave, Lackawanna, NY 14218</a></span>
-    <span id="open-top">Open Monday through Friday, 9 AM to 5 PM</span>
-  </div>
-</div>
+<div class="draft"><p>Draft design made for Skulski Motors &amp; Collision. Not published.</p></div>
 
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Skulski Motors and Collision, home">
-      <img src="assets/skulski-horizontal-reversed.svg" alt="Skulski Motors &amp; Collision" width="1598" height="512">
+      <img src="assets/skulski-horizontal.svg" alt="Skulski Motors &amp; Collision" width="1598" height="512">
     </a>
     <nav class="nav-desktop" aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#used-cars">Used cars</a>
       <a href="#google-reviews">Reviews</a>
-      <a href="#quote">Get a quote</a>
+      <a href="#used-cars">Used cars</a>
       <a href="#faq">Questions</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-primary" href="tel:+17166039044">Call <span class="hide-m">(716) 603-9044</span></a>
-      <details class="menu-mobile">
-        <summary>Menu</summary>
-        <nav aria-label="Mobile">
-          <a href="#services">Services</a>
-          <a href="#used-cars">Used cars</a>
-          <a href="#google-reviews">Reviews</a>
-          <a href="#quote">Get a quote</a>
-          <a href="#faq">Questions</a>
-          <a href="#contact">Contact</a>
-        </nav>
+      <a class="btn btn-primary head-call" href="tel:+17166039044" aria-label="Call repairs, (716) 603-9044">Call<span class="long"> repairs</span></a>
+      <details class="menu">
+        <summary class="btn btn-secondary" aria-label="Menu">Menu</summary>
+        <div class="menu-sheet">
+          <nav aria-label="Mobile">
+            <a class="row" href="#services">Services</a>
+            <a class="row" href="#google-reviews">Reviews</a>
+            <a class="row" href="#used-cars">Used cars</a>
+            <a class="row" href="#quote">Request a quote</a>
+            <a class="row" href="#faq">Questions</a>
+            <a class="row" href="#contact">Contact and hours</a>
+          </nav>
+          <div class="menu-foot">
+            <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
+            <a class="btn btn-secondary" href="tel:+17168238911">Call used cars <span class="num">(716) 823-8911</span></a>
+            <p>Open Monday through Friday, 9 AM to 5 PM. Closed Saturday and Sunday.</p>
+          </div>
+        </div>
       </details>
     </div>
   </div>
 </header>
 
+<!-- Phone call bar: first after the header in the tab order; shown on phones once the hero's call buttons scroll away -->
+<div class="callbar" role="group" aria-label="Call us">
+  <a class="btn btn-primary" href="tel:+17166039044" aria-label="Call repairs, (716) 603-9044">Call repairs</a>
+  <a class="btn btn-secondary" href="tel:+17168238911" aria-label="Call used cars, (716) 823-8911">Call used cars</a>
+</div>
+
 <main id="main">
 
-<!-- HERO -->
-<section class="hero dark" id="top">
+<!-- HERO: the real storefront, wiped in once on load -->
+<section class="hero" id="top">
   <div class="wrap hero-grid">
-    <div>
-      <button type="button" class="ratechip" data-open-reviews="collision" aria-haspopup="dialog"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>Read our Google reviews</span><span class="more">See them</span></button>
-      <h1>Collision repair and used cars in Buffalo and <span class="hl">Lackawanna, NY</span></h1>
+    <div class="hero-text">
+      <button type="button" class="chip" data-open-reviews="collision" aria-haspopup="dialog"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>5.0 from 7 Google reviews</span></button>
+      <h1>Collision repair and used cars in Buffalo and Lackawanna, NY</h1>
       <p class="lead">Family-owned collision repair, paint matching and used cars on South Park Avenue.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="tel:+17166039044">Repairs: (716) 603-9044</a>
-        <a class="btn btn-primary" href="tel:+17168238911">Used cars: (716) 823-8911</a>
-        <a class="btn btn-secondary" href="#quote">Request a quote</a>
+      <div class="actions hero-actions">
+        <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
+        <a class="btn btn-secondary" href="tel:+17168238911">Call used cars <span class="num">(716) 823-8911</span></a>
       </div>
+      <ul class="hero-facts">
+        <li>Open Monday to Friday, 9 AM to 5 PM</li>
+        <li>Family owned by Dak Skulski</li>
+        <li>Two shops on South Park Avenue</li>
+      </ul>
     </div>
-    <figure class="car">
-      <img src="images/hero-repaired-sedan.jpg" width="1400" height="1281" fetchpriority="high" alt="A freshly repaired dark blue sedan parked on the street in front of the Skulski Motors and Collision shop">
-      <span class="gloss" aria-hidden="true"></span>
-      <figcaption class="badge">Customers tell us the paint match is perfect</figcaption>
+    <figure class="hero-photo">
+      <img src="images/skulski-motors-storefront.jpg" width="960" height="522" fetchpriority="high" alt="The Skulski Motors shop on South Park Avenue: grey siding, red brick and two white garage doors">
     </figure>
   </div>
 </section>
 
-<!-- FACTS -->
-<section class="facts-band">
-  <div class="wrap facts">
-    <div><span class="fact-big">2 shops</span><span class="fact-line">on South Park Avenue</span></div>
-    <div><span class="fact-big">9 AM to 5 PM</span><span class="fact-line">Monday to Friday</span></div>
-    <div><span class="fact-big">Family owned</span><span class="fact-line">by Dak Skulski</span></div>
-  </div>
-</section>
-
-<!-- PICKER -->
-<section class="picker">
-  <div class="wrap center">
-    <div class="rev">
-      <h2>What happened to your car?</h2>
-      <p class="lead mid">Tap what sounds like you.</p>
-    </div>
-    <div class="opts rev" id="opts">
-      <button type="button" class="opt" data-k="dent" aria-pressed="true">A dent or scratch</button>
-      <button type="button" class="opt" data-k="bumper" aria-pressed="false">Bumper damage</button>
-      <button type="button" class="opt" data-k="deer" aria-pressed="false">I hit a deer</button>
-      <button type="button" class="opt" data-k="total" aria-pressed="false">Insurance wants to total it</button>
-      <button type="button" class="opt" data-k="paint" aria-pressed="false">My paint does not match</button>
-      <button type="button" class="opt" data-k="used" aria-pressed="false">I want a used car</button>
-    </div>
-    <div class="result rev" aria-live="polite"><div><h3 id="rt">Dent and bumper repair</h3><p id="rp"></p></div><a class="btn btn-primary" id="rc" href="tel:+17166039044">Call (716) 603-9044</a></div>
-  </div>
-</section>
-
 <!-- SERVICES -->
-<section class="alt" id="services">
+<section class="sec steel" id="services">
   <div class="wrap">
-    <h2 class="center rev">What can we help you with?</h2>
+    <div class="sec-head">
+      <h2>What we repair</h2>
+      <p class="lead">Tap a service to see what is included.</p>
+    </div>
     <div class="tiles">
-      <details class="tile rev" id="collision-repair">
-        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2a2 2 0 0 1 1.9-1.5h5.8a2 2 0 0 1 1.9 1.5L18 17M7 17v2M17 17v2M8.5 14h.01M15.5 14h.01"/></svg></span><span class="tile-title">Collision repair</span><span class="tile-line">Doors, fenders, hoods and bumpers repaired and painted in one shop.</span></summary>
+      <details class="tile" id="collision-repair">
+        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2a2 2 0 0 1 1.9-1.5h5.8a2 2 0 0 1 1.9 1.5L18 17M7 17v2M17 17v2M8.5 14h.01M15.5 14h.01"/></svg></span><h3>Collision repair</h3><span class="plus" aria-hidden="true"></span><span class="tile-line">Doors, fenders, hoods and bumpers repaired and painted in one shop.</span></summary>
         <div class="tile-body">
-          <ul class="big">
-          <li>Fender, door and quarter panel repair</li>
-          <li>Hood and bumper repair</li>
-          <li>Straight answers about whether your car is worth repairing</li>
+          <ul class="ticks">
+            <li>Fender, door and quarter panel repair</li>
+            <li>Hood and bumper repair</li>
+            <li>Straight answers about whether your car is worth repairing</li>
           </ul>
-          <a class="btn btn-primary" href="tel:+17166039044">Call (716) 603-9044</a>
+          <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
         </div>
       </details>
-      <details class="tile rev" id="auto-body-paint">
-        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12v6H4zM16 7h3v6h-8v3M10 16h2v5h-2z"/></svg></span><span class="tile-title">Auto body and paint</span><span class="tile-line">Panels prepared, painted and finished to look right in daylight.</span></summary>
+      <details class="tile" id="auto-body-paint">
+        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12v6H4zM16 7h3v6h-8v3M10 16h2v5h-2z"/></svg></span><h3>Auto body and paint</h3><span class="plus" aria-hidden="true"></span><span class="tile-line">Panels prepared, painted and finished to look right in daylight.</span></summary>
         <div class="tile-body">
-          <ul class="big">
-          <li>Scratch, scuff and chipped paint repair</li>
-          <li>Painted panels that blend with the car</li>
-          <li>Body work and paint in one shop</li>
+          <ul class="ticks">
+            <li>Scratch, scuff and chipped paint repair</li>
+            <li>Painted panels that blend with the car</li>
+            <li>Body work and paint in one shop</li>
           </ul>
-          <a class="btn btn-primary" href="tel:+17166039044">Call (716) 603-9044</a>
+          <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
         </div>
       </details>
-      <details class="tile rev" id="paint-matching">
-        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.6 0 2.1-1.1 1.6-2.1s0-2 1.4-2h2.2a3 3 0 0 0 3-3A9 9 0 0 0 12 3z"/><path d="M7.5 11h.01M10 7.5h.01M14 7.5h.01M16.5 11h.01"/></svg></span><span class="tile-title">Paint matching</span><span class="tile-line">Customers tell us the match is perfect.</span></summary>
+      <details class="tile" id="paint-matching">
+        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.6 0 2.1-1.1 1.6-2.1s0-2 1.4-2h2.2a3 3 0 0 0 3-3A9 9 0 0 0 12 3z"/><path d="M7.5 11h.01M10 7.5h.01M14 7.5h.01M16.5 11h.01"/></svg></span><h3>Paint matching</h3><span class="plus" aria-hidden="true"></span><span class="tile-line">Customers tell us the match is perfect.</span></summary>
         <div class="tile-body">
-          <ul class="big">
-          <li>Color matched to the rest of your car</li>
-          <li>Smooth blending into neighboring panels</li>
-          <li>A finish you can check in daylight</li>
+          <ul class="ticks">
+            <li>Color matched to the rest of your car</li>
+            <li>Smooth blending into neighboring panels</li>
+            <li>A finish you can check in daylight</li>
           </ul>
-          <a class="btn btn-primary" href="tel:+17166039044">Call (716) 603-9044</a>
+          <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
         </div>
       </details>
-      <details class="tile rev" id="dent-bumper-repair">
-        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/></svg></span><span class="tile-title">Dent and bumper repair</span><span class="tile-line">Customers describe our bumper work as flawless.</span></summary>
+      <details class="tile" id="dent-bumper-repair">
+        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/></svg></span><h3>Dent and bumper repair</h3><span class="plus" aria-hidden="true"></span><span class="tile-line">Customers describe our bumper work as flawless.</span></summary>
         <div class="tile-body">
-          <ul class="big">
-          <li>Dents on doors, fenders and hoods</li>
-          <li>Bumper repair after scrapes and cracks</li>
-          <li>Parking lot damage and everyday dings</li>
+          <ul class="ticks">
+            <li>Dents on doors, fenders and hoods</li>
+            <li>Bumper repair after scrapes and cracks</li>
+            <li>Parking lot damage and everyday dings</li>
           </ul>
-          <a class="btn btn-primary" href="tel:+17166039044">Call (716) 603-9044</a>
+          <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
         </div>
       </details>
-      <details class="tile rev" id="deer-hit-repair">
-        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3c0 4 1 6 3.5 8M19 3c0 4-1 6-3.5 8M8.5 11h7l-1 9h-5zM5 7h2M17 7h2"/></svg></span><span class="tile-title">Deer-hit repairs</span><span class="tile-line">Hood, fender and bumper damage repaired and refinished.</span></summary>
+      <details class="tile" id="deer-hit-repair">
+        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3c0 4 1 6 3.5 8M19 3c0 4-1 6-3.5 8M8.5 11h7l-1 9h-5zM5 7h2M17 7h2"/></svg></span><h3>Deer-hit repairs</h3><span class="plus" aria-hidden="true"></span><span class="tile-line">Hood, fender and bumper damage repaired and refinished.</span></summary>
         <div class="tile-body">
-          <ul class="big">
-          <li>Hood, fender and bumper repair</li>
-          <li>Paint refinishing that matches the car</li>
-          <li>Honest advice on repair versus replacement</li>
+          <ul class="ticks">
+            <li>Hood, fender and bumper repair</li>
+            <li>Paint refinishing that matches the car</li>
+            <li>Honest advice on repair versus replacement</li>
           </ul>
-          <a class="btn btn-primary" href="tel:+17166039044">Call (716) 603-9044</a>
+          <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
         </div>
       </details>
-      <details class="tile rev" id="used-cars-tile">
-        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l9-9h8v8l-9 9z"/><path d="M15.5 8.5h.01"/></svg></span><span class="tile-title">Used cars</span><span class="tile-line">From Skulski Motors, owned by the same family.</span></summary>
+      <details class="tile" id="used-cars-tile">
+        <summary><span class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l9-9h8v8l-9 9z"/><path d="M15.5 8.5h.01"/></svg></span><h3>Used cars</h3><span class="plus" aria-hidden="true"></span><span class="tile-line">From Skulski Motors, owned by the same family.</span></summary>
         <div class="tile-body">
-          <ul class="big">
-          <li>Used cars sold by the team that repairs them</li>
-          <li>Recent listings come inspected with a 30 day warranty</li>
-          <li>3244 South Park Avenue, Buffalo and Lackawanna, NY 14218</li>
+          <ul class="ticks">
+            <li>Used cars sold by the team that repairs them</li>
+            <li>Recent listings come inspected with a 30 day warranty</li>
+            <li>3244 South Park Avenue, Buffalo and Lackawanna, NY 14218</li>
           </ul>
-          <a class="btn btn-primary" href="tel:+17168238911">Call (716) 823-8911</a>
+          <a class="btn btn-primary" href="tel:+17168238911">Call used cars <span class="num">(716) 823-8911</span></a>
         </div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- BEFORE AND AFTER -->
-<section class="dark" id="results">
-  <div class="wrap center">
-    <div class="rev">
-      <h2>See the <span class="hl">difference</span></h2>
-      <p class="lead mid">Drag the bar to see a bumper before and after repair.</p>
-    </div>
-    <div class="ba rev" id="ba" role="group" aria-label="Before and after bumper repair">
-      <img src="images/before-damaged-bumper.jpg" width="1400" height="933" loading="lazy" alt="A car bumper with scrapes and dents before repair">
-      <img class="after" src="images/after-repaired-bumper.jpg" width="1400" height="933" loading="lazy" alt="The same bumper after repair, smooth and painted to match">
-      <span class="tag l">Before</span><span class="tag r">After</span>
-      <span class="line" aria-hidden="true"></span><span class="knob" aria-hidden="true">&#8596;</span>
-      <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
-    </div>
-    <p class="ba-note">Example images. Photos of real repairs are coming soon.</p>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how-it-works">
+<!-- HOW IT WORKS + INSURANCE: the one navy band; a real sequence, so numbered -->
+<section class="sec navy" id="how-it-works">
   <div class="wrap">
-    <h2 class="center rev">How a repair works</h2>
-    <div class="steps">
-      <div class="step rev"><h3>Stop by or call</h3><p>We look over the damage with you and explain the repair.</p></div>
-      <div class="step rev"><h3>We plan it</h3><p>We plan the body work and the paint matching.</p></div>
-      <div class="step rev"><h3>We fix it</h3><p>We repair and paint your vehicle in one shop.</p></div>
-      <div class="step rev"><h3>You pick it up</h3><p>You get back a car that looks right again.</p></div>
+    <div class="sec-head"><h2>How a repair works</h2></div>
+    <ol class="steps">
+      <li><span class="stat" aria-hidden="true">1</span><h3>Stop by or call</h3><p>We look over the damage with you and explain the repair.</p></li>
+      <li><span class="stat" aria-hidden="true">2</span><h3>Plan the repair</h3><p>We plan the body work and the paint matching.</p></li>
+      <li><span class="stat" aria-hidden="true">3</span><h3>Repair and paint</h3><p>We repair and paint your vehicle in one shop.</p></li>
+      <li><span class="stat" aria-hidden="true">4</span><h3>Pick up your car</h3><p>You get back a car that looks right again.</p></li>
+    </ol>
+    <div class="insure" id="insurance">
+      <h3>Insurance wants to total your car? Call us first.</h3>
+      <p>We have saved cars that insurance companies wanted to total. Whether yours can be repaired depends on the damage, so we look at it with you.</p>
+      <a class="btn btn-primary" href="tel:+17166039044">Call repairs <span class="num">(716) 603-9044</span></a>
     </div>
-  </div>
-</section>
-
-<!-- INSURANCE -->
-<section class="dark insure" id="insurance">
-  <div class="wrap center">
-    <h2 class="rev">Insurance wants to total your car? <span class="hl">Call us first.</span></h2>
-    <p class="lead mid rev">We have saved cars that insurance companies wanted to total.</p>
-    <div class="actions center-actions rev"><a class="btn btn-primary" href="tel:+17166039044">Call (716) 603-9044</a></div>
   </div>
 </section>
 
 <!-- REVIEWS -->
-<section id="google-reviews">
+<section class="sec" id="google-reviews">
   <div class="wrap">
-    <h2 class="center rev">What customers say</h2>
-    <div class="rate-cards rev">
-      <button type="button" class="rate-card" data-open-reviews="collision" aria-haspopup="dialog"><b>5.0</b><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">7 Google reviews</span><strong>Skulski Motors &amp; Collision</strong></button>
-      <button type="button" class="rate-card" data-open-reviews="motors" aria-haspopup="dialog"><b>4.1</b><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span><span class="n">56 Google reviews</span><strong>Skulski Motors</strong></button>
+    <div class="sec-head"><h2>What customers say</h2></div>
+    <div class="rate-cards">
+      <button type="button" class="rate-card" data-open-reviews="collision" aria-haspopup="dialog"><span class="stat">5.0</span><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="who">Skulski Motors &amp; Collision, 7 Google reviews</span><span class="open">Read the reviews</span></button>
+      <button type="button" class="rate-card" data-open-reviews="motors" aria-haspopup="dialog"><span class="stat">4.1</span><span class="stars" aria-label="4.1 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span><span class="who">Skulski Motors, 56 Google reviews</span><span class="open">Read the reviews</span></button>
     </div>
-    <div class="quote-stage rev" id="qstage">
-      <blockquote class="qslide on"><p>When someone pulled out in front of me, I could not avoid it and ended up hitting the other vehicle. Major damage to the front passenger side. Skulski Motors and Collision did a fantastic job in repairing everything back to new if not better.</p><footer>Clint L., Google review</footer></blockquote>
-      <blockquote class="qslide"><p>Dak and his team saved my vehicle from an insurance claim that may have totaled my vehicle out! My bumper had to be brought back to life, and the paint matches my car perfectly.</p><footer>Khalil T., Google review</footer></blockquote>
-      <blockquote class="qslide"><p>Had collision work done after hitting a deer. Service was great and the process was pretty quick. Very efficient and everyone was nice as well as knowledgeable.</p><footer>TTV Gaming, Google review</footer></blockquote>
-      <blockquote class="qslide"><p>Very reasonable and good fast work done. Dak and his team go above and beyond to make sure their customers are taken care of.</p><footer>Justin T., Google review</footer></blockquote>
-      <blockquote class="qslide"><p>My daughter had a power steering issue. The owner Dak looked over her car, did the work, and had her car back to her within a few hours the same day. Also at a very reasonable price.</p><footer>Marian T., Google review</footer></blockquote>
-      <blockquote class="qslide"><p>Was hit in a parking lot at my job, hit in the fender. Paint match and fender repair was absolutely perfection.</p><footer>Alexis J., Google review</footer></blockquote>
+    <div class="quotes">
+      <blockquote class="quote"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Dak and his team saved my vehicle from an insurance claim that may have totaled my vehicle out! My bumper had to be brought back to life, and the paint matches my car perfectly.</p><footer>Khalil T., Google review</footer></blockquote>
+      <blockquote class="quote"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>When someone pulled out in front of me, I could not avoid it and ended up hitting the other vehicle. Major damage to the front passenger side. Skulski Motors and Collision did a fantastic job in repairing everything back to new if not better.</p><footer>Clint L., Google review</footer></blockquote>
+      <blockquote class="quote"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Had collision work done after hitting a deer. Service was great and the process was pretty quick. Very efficient and everyone was nice as well as knowledgeable.</p><footer>TTV Gaming, Google review</footer></blockquote>
     </div>
-    <div class="qdots" id="qdots" role="tablist" aria-label="Choose a review"></div>
-    <ul class="big says">
-      <li>Customers tell us our paint matches are perfect.</li>
-      <li>Customers describe our bumper work as flawless.</li>
-      <li>We have saved cars that an insurance company wanted to total.</li>
-    </ul>
-    <div class="actions center-actions">
-      <button type="button" class="btn btn-primary" data-open-reviews="collision" aria-haspopup="dialog">Read all the reviews</button>
-      <a class="btn btn-secondary" href="https://search.google.com/local/writereview?placeid=ChIJabvA4q8P04kRVUBYEGRmrho" rel="noopener">Leave a review for our collision shop</a>
-      <a class="btn btn-secondary" href="https://search.google.com/local/writereview?placeid=ChIJ0ZYLe88P04kRD2p_loNeMBk" rel="noopener">Leave a review for Skulski Motors</a>
+    <div class="review-links">
+      <button type="button" class="btn btn-secondary" data-open-reviews="collision" aria-haspopup="dialog">Read all the reviews</button>
+      <ul>
+        <li><a href="https://search.google.com/local/writereview?placeid=ChIJabvA4q8P04kRVUBYEGRmrho" rel="noopener">Leave a review for our collision shop</a></li>
+        <li><a href="https://search.google.com/local/writereview?placeid=ChIJ0ZYLe88P04kRD2p_loNeMBk" rel="noopener">Leave a review for Skulski Motors</a></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- USED CARS -->
-<section class="dark" id="used-cars">
-  <div class="wrap used-grid">
-    <div class="rev">
-      <h2>Looking for a <span class="hl">used car?</span></h2>
+<section class="sec steel" id="used-cars">
+  <div class="wrap split">
+    <div class="l">
+      <h2>Looking for a used car?</h2>
       <p class="lead">Skulski Motors sells used cars, and the same family that sells them repairs them.</p>
-      <ul class="big">
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+17168238911">Call used cars <span class="num">(716) 823-8911</span></a>
+        <a class="btn btn-secondary" href="https://www.facebook.com/SkulskiMotors" rel="noopener">See cars on Facebook</a>
+      </div>
+      <ul class="car-points">
         <li>Used cars sold by the team that repairs them</li>
         <li>Recent listings on our Facebook page come inspected with a 30 day warranty</li>
         <li>3244 South Park Avenue, Buffalo and Lackawanna, NY 14218</li>
       </ul>
-      <div class="actions">
-        <a class="btn btn-primary" href="tel:+17168238911">Call (716) 823-8911</a>
-        <a class="btn btn-secondary" href="https://www.facebook.com/SkulskiMotors" rel="noopener">See cars on Facebook</a>
-      </div>
     </div>
-    <figure class="shop rev">
-      <img src="images/skulski-motors-storefront.jpg" width="960" height="522" loading="lazy" alt="The Skulski Motors and Collision shop front on South Park Avenue">
-    </figure>
+    <div class="r buyer-quotes">
+      <blockquote class="quote"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>We came here looking for something simple for my son as a first vehicle. Not only did the owner go above and beyond with his service, he also set everything up for us. Highly recommend coming here for your used vehicle purchase.</p><footer>Susan G., Google review</footer></blockquote>
+      <blockquote class="quote"><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Very reasonable and good fast work done. Dak and his team go above and beyond to make sure their customers are taken care of. Would definitely buy another car from him.</p><footer>Justin T., Google review</footer></blockquote>
+    </div>
   </div>
 </section>
 
 <!-- QUOTE -->
-<section class="alt" id="quote">
-  <div class="wrap">
-    <h2 class="center rev">Request a quote</h2>
-    <p class="lead mid center rev">Tell us about your car and we will call you back.</p>
-    <form class="quote-form rev" id="qform" novalidate>
-      <div class="field">
-        <label for="q-name">Your name</label>
-        <input id="q-name" name="name" type="text" autocomplete="name" required maxlength="100">
-      </div>
-      <div class="field">
-        <label for="q-phone">Phone number</label>
-        <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30">
+<section class="sec" id="quote">
+  <div class="wrap split">
+    <div class="l">
+      <h2>Request a quote</h2>
+      <p class="lead">Tell us about your car and we will call you back.</p>
+      <p>Prefer to talk? Call <a href="tel:+17166039044">(716) 603-9044</a>.</p>
+    </div>
+    <form class="r form" id="qform" novalidate>
+      <div class="two">
+        <div class="field">
+          <label for="q-name">Your name</label>
+          <input id="q-name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="q-name-msg">
+          <p class="msg" id="q-name-msg" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-phone">Phone number</label>
+          <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30" aria-describedby="q-phone-msg">
+          <p class="msg" id="q-phone-msg" aria-live="polite"></p>
+        </div>
       </div>
       <div class="field">
         <label for="q-email">Email (optional)</label>
-        <input id="q-email" name="email" type="email" autocomplete="email" maxlength="200">
+        <input id="q-email" name="email" type="email" autocomplete="email" maxlength="200" aria-describedby="q-email-msg">
+        <p class="msg" id="q-email-msg" aria-live="polite"></p>
       </div>
-      <div class="field">
-        <label for="q-vehicle">Year, make and model</label>
-        <input id="q-vehicle" name="vehicle" type="text" required maxlength="100">
-      </div>
-      <div class="field">
-        <label for="q-service">What do you need?</label>
-        <select id="q-service" name="service" required>
-          <option value="" disabled selected>Choose one</option>
-          <option>Collision repair</option>
-          <option>Auto body and paint</option>
-          <option>Paint matching</option>
-          <option>Dent or bumper repair</option>
-          <option>Deer-hit repair</option>
-          <option>Mechanical repair</option>
-          <option>Used car question</option>
-          <option>Something else</option>
-        </select>
+      <div class="two">
+        <div class="field">
+          <label for="q-vehicle">Year, make and model</label>
+          <input id="q-vehicle" name="vehicle" type="text" required maxlength="100" aria-describedby="q-vehicle-msg">
+          <p class="msg" id="q-vehicle-msg" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="q-service">What do you need?</label>
+          <select id="q-service" name="service" required aria-describedby="q-service-msg">
+            <option value="" disabled selected>Choose one</option>
+            <option>Collision repair</option>
+            <option>Auto body and paint</option>
+            <option>Paint matching</option>
+            <option>Dent or bumper repair</option>
+            <option>Deer-hit repair</option>
+            <option>Mechanical repair</option>
+            <option>Used car question</option>
+            <option>Something else</option>
+          </select>
+          <p class="msg" id="q-service-msg" aria-live="polite"></p>
+        </div>
       </div>
       <div class="field">
         <label for="q-message">What happened? (optional)</label>
@@ -580,88 +547,63 @@
         <input id="q-web" name="company_website" type="text" tabindex="-1" autocomplete="off">
       </div>
       <button class="btn btn-primary" type="submit">Send my quote request</button>
-      <p class="form-note" id="qmsg" hidden style="background:#FFF0C2;border-radius:14px;padding:14px 16px">This is a draft design, so the request is not sent yet. Please call (716) 603-9044.</p>
-      <p class="form-note">Prefer to talk? Call <a href="tel:+17166039044">(716) 603-9044</a>.</p>
+      <p class="notice" id="qmsg" role="status" hidden>This is a draft design, so the request is not sent yet. Please call (716) 603-9044.</p>
     </form>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq">
+<section class="sec steel" id="faq">
   <div class="wrap">
-    <h2 class="center rev">Questions</h2>
-    <div class="faq rev">
-      <details>
-        <summary>Where are you located and when are you open?</summary>
-        <div class="answer"><p>Our collision shop is at 3228 South Park Avenue, Lackawanna, NY 14218. Skulski Motors, where we sell used cars, is at 3244 South Park Avenue in Buffalo and Lackawanna, NY 14218. We are open Monday through Friday from 9 AM to 5 PM and closed on Saturday and Sunday.</p></div>
-      </details>
-      <details>
-        <summary>What services do you offer?</summary>
-        <div class="answer"><p>We offer collision repair, auto body and paint, paint matching, dent and bumper repair, deer-hit repairs and used car sales.</p></div>
-      </details>
-      <details>
-        <summary>Can you match my car's paint color?</summary>
-        <div class="answer"><p>Yes. Paint matching is one of the things customers mention most, and many tell us the match is perfect. Call (716) 603-9044 or stop by so we can look at your car.</p></div>
-      </details>
-      <details>
-        <summary>Do you repair damage from hitting a deer?</summary>
-        <div class="answer"><p>Yes. We repair deer-hit damage to hoods, fenders and bumpers and refinish the paint so the repair blends with the rest of the car.</p></div>
-      </details>
-      <details id="insurance-faq">
-        <summary>My insurance company wants to total my car. Can you still repair it?</summary>
-        <div class="answer"><p>We have saved cars that insurance companies wanted to total. Whether yours can be repaired depends on the damage, so call (716) 603-9044 or stop by and we will look at it with you.</p></div>
-      </details>
-      <details id="how-it-works-faq">
-        <summary>How does a repair work?</summary>
-        <div class="answer"><p>Call us or stop by the shop on South Park Avenue. We look over the damage with you and explain the repair, plan the body work and the paint matching, repair and paint your vehicle, and you pick up a car that looks right again.</p></div>
-      </details>
-      <details>
-        <summary>Do you do mechanical repairs?</summary>
-        <div class="answer"><p>Customers have reviewed our mechanical work, including a power steering repair, along with our collision work. Call (716) 603-9044 or (716) 823-8911 and tell us what your car needs, and we will let you know if we can help.</p></div>
-      </details>
-      <details>
-        <summary>Do you sell used cars?</summary>
-        <div class="answer"><p>Yes. We sell used cars at Skulski Motors along with our collision work. Call (716) 823-8911 to ask what is available.</p></div>
-      </details>
-      <details id="about">
-        <summary>Who owns Skulski Motors &amp; Collision?</summary>
-        <div class="answer"><p>Dak Skulski owns Skulski Motors &amp; Collision and Skulski Motors, family-owned local businesses on South Park Avenue that serve Buffalo, South Buffalo and Lackawanna.</p></div>
-      </details>
-      <details id="areas">
-        <summary>Which areas do you serve?</summary>
-        <div class="answer"><p>Drivers come to our South Park Avenue shops from Lackawanna, South Buffalo, Buffalo, Blasdell, Hamburg, West Seneca and Orchard Park.</p></div>
-      </details>
+    <div class="sec-head"><h2>Questions</h2></div>
+    <div class="faq">
+      <details><summary><h3>Where are you located and when are you open?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Our collision shop is at 3228 South Park Avenue, Lackawanna, NY 14218. Skulski Motors, where we sell used cars, is at 3244 South Park Avenue in Buffalo and Lackawanna, NY 14218. We are open Monday through Friday from 9 AM to 5 PM and closed on Saturday and Sunday.</p></div></details>
+      <details><summary><h3>What services do you offer?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>We offer collision repair, auto body and paint, paint matching, dent and bumper repair, deer-hit repairs and used car sales.</p></div></details>
+      <details><summary><h3>Can you match my car's paint color?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Yes. Paint matching is one of the things customers mention most, and many tell us the match is perfect. Call (716) 603-9044 or stop by so we can look at your car.</p></div></details>
+      <details><summary><h3>Do you repair damage from hitting a deer?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Yes. We repair deer-hit damage to hoods, fenders and bumpers and refinish the paint so the repair blends with the rest of the car.</p></div></details>
+      <details id="insurance-faq"><summary><h3>My insurance company wants to total my car. Can you still repair it?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>We have saved cars that insurance companies wanted to total. Whether yours can be repaired depends on the damage, so call (716) 603-9044 or stop by and we will look at it with you.</p></div></details>
+      <details id="how-it-works-faq"><summary><h3>How does a repair work?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Call us or stop by the shop on South Park Avenue. We look over the damage with you and explain the repair, plan the body work and the paint matching, repair and paint your vehicle, and you pick up a car that looks right again.</p></div></details>
+      <details><summary><h3>Do you do mechanical repairs?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Customers have reviewed our mechanical work, including a power steering repair, along with our collision work. Call (716) 603-9044 or (716) 823-8911 and tell us what your car needs, and we will let you know if we can help.</p></div></details>
+      <details><summary><h3>Do you sell used cars?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Yes. We sell used cars at Skulski Motors along with our collision work. Call (716) 823-8911 to ask what is available.</p></div></details>
+      <details id="about"><summary><h3>Who owns Skulski Motors &amp; Collision?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Dak Skulski owns Skulski Motors &amp; Collision and Skulski Motors, family-owned local businesses on South Park Avenue that serve Buffalo, South Buffalo and Lackawanna.</p></div></details>
+      <details id="areas"><summary><h3>Which areas do you serve?</h3><span class="plus" aria-hidden="true"></span></summary><div class="answer"><p>Drivers come to our South Park Avenue shops from Lackawanna, South Buffalo, Buffalo, Blasdell, Hamburg, West Seneca and Orchard Park.</p></div></details>
     </div>
   </div>
 </section>
 
-<!-- FINAL CTA + CONTACT -->
-<section class="dark" id="contact">
-  <div class="wrap contact-grid">
-    <div class="rev">
-      <h2>Ready to get your car <span class="hl">looking right again?</span></h2>
-      <p class="lead">Call us or stop by the shop on South Park Avenue, and we will look at the damage with you and talk through your options.</p>
-      <p class="lead open-live" id="open-live"></p>
-      <div class="actions">
-        <a class="btn btn-primary" href="tel:+17166039044">Repairs: (716) 603-9044</a>
-        <a class="btn btn-primary" href="tel:+17168238911">Used cars: (716) 823-8911</a>
-        <a class="btn btn-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=3228+South+Park+Ave+Lackawanna+NY+14218">Get directions</a>
-      </div>
+<!-- CONTACT: the two location plates, numbered like the door post -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Visit or call</h2>
+      <p class="lead">Stop by either shop on South Park Avenue and we will look at the damage with you. <span class="open-now" id="open-live"></span></p>
     </div>
-    <div class="contact-cards rev">
-      <div class="contact-card">
-        <h3>Skulski Motors &amp; Collision</h3>
-        <a class="big-phone" href="tel:+17166039044">(716) 603-9044</a>
-        <p>3228 South Park Avenue<br>Lackawanna, NY 14218</p>
-        <ul class="hours">
-          <li><span>Monday to Friday</span><strong>9 AM to 5 PM</strong></li>
-          <li><span>Saturday and Sunday</span><strong>Closed</strong></li>
-        </ul>
+    <div class="plates">
+      <div class="plate">
+        <div class="door-no" aria-hidden="true"><span>3</span><span>2</span><span>2</span><span>8</span></div>
+        <div class="plate-body">
+          <h3>Skulski Motors &amp; Collision</h3>
+          <p>3228 South Park Avenue<br>Lackawanna, NY 14218</p>
+          <a class="phone stat" href="tel:+17166039044">(716) 603-9044</a>
+          <ul class="hours">
+            <li><span>Monday to Friday</span><b>9 AM to 5 PM</b></li>
+            <li><span>Saturday and Sunday</span><b>Closed</b></li>
+          </ul>
+          <a class="btn btn-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=3228+South+Park+Ave+Lackawanna+NY+14218">Get directions</a>
+        </div>
       </div>
-      <div class="contact-card">
-        <h3>Skulski Motors</h3>
-        <a class="big-phone" href="tel:+17168238911">(716) 823-8911</a>
-        <p>3244 South Park Avenue<br>Buffalo / Lackawanna, NY 14218<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=3244+South+Park+Ave+Buffalo+NY+14218">Get directions to Skulski Motors</a></p>
+      <div class="plate">
+        <div class="door-no" aria-hidden="true"><span>3</span><span>2</span><span>4</span><span>4</span></div>
+        <div class="plate-body">
+          <h3>Skulski Motors</h3>
+          <p>3244 South Park Avenue<br>Buffalo / Lackawanna, NY 14218</p>
+          <a class="phone stat" href="tel:+17168238911">(716) 823-8911</a>
+          <ul class="hours">
+            <li><span>Monday to Friday</span><b>9 AM to 5 PM</b></li>
+            <li><span>Saturday and Sunday</span><b>Closed</b></li>
+          </ul>
+          <a class="btn btn-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=3244+South+Park+Ave+Buffalo+NY+14218">Get directions</a>
+        </div>
       </div>
     </div>
   </div>
@@ -671,7 +613,8 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <h2 class="vh">About Skulski Motors &amp; Collision</h2>
+    <div class="foot-grid">
       <div>
         <a class="footer-logo" href="#top" aria-label="Skulski Motors and Collision, back to top"><img src="assets/skulski-horizontal-reversed.svg" alt="Skulski Motors &amp; Collision" width="1598" height="512"></a>
         <address>
@@ -689,84 +632,55 @@
         </address>
       </div>
       <nav aria-label="Services">
-        <h2>Our services</h2>
+        <h3>Our services</h3>
         <ul>
           <li><a href="#collision-repair">Collision repair</a></li>
           <li><a href="#auto-body-paint">Auto body and paint</a></li>
           <li><a href="#paint-matching">Paint matching</a></li>
-          <li><a href="#dent-bumper-repair">Dent repair</a></li>
-          <li><a href="#dent-bumper-repair">Bumper repair</a></li>
+          <li><a href="#dent-bumper-repair">Dent and bumper repair</a></li>
           <li><a href="#deer-hit-repair">Deer-hit repairs</a></li>
           <li><a href="#used-cars">Used car sales</a></li>
         </ul>
       </nav>
-      <nav aria-label="Areas we serve">
-        <h2>Areas we serve</h2>
+      <div>
+        <h3>Areas we serve</h3>
         <ul>
-          <li><a href="#areas">Lackawanna, NY</a></li>
-          <li><a href="#areas">South Buffalo</a></li>
-          <li><a href="#areas">Buffalo</a></li>
-          <li><a href="#areas">Blasdell</a></li>
-          <li><a href="#areas">Hamburg</a></li>
-          <li><a href="#areas">West Seneca</a></li>
-          <li><a href="#areas">Orchard Park</a></li>
+          <li>Lackawanna, NY</li>
+          <li>South Buffalo</li>
+          <li>Buffalo</li>
+          <li>Blasdell</li>
+          <li>Hamburg</li>
+          <li>West Seneca</li>
+          <li>Orchard Park</li>
         </ul>
-      </nav>
+      </div>
       <nav aria-label="Quick links">
-        <h2>Quick links</h2>
+        <h3>Quick links</h3>
         <ul>
-          <li><a href="#top">Home</a></li>
           <li><a href="#google-reviews">Google reviews</a></li>
-          <li><a href="#google-reviews">Leave a review</a></li>
           <li><a href="#insurance">Insurance and total loss</a></li>
           <li><a href="#how-it-works">How a repair works</a></li>
-          <li><a href="#about">About Dak and our team</a></li>
-          <li><a href="#faq">Frequently asked questions</a></li>
+          <li><a href="#about">Who owns Skulski Motors</a></li>
           <li><a href="#quote">Request a quote</a></li>
           <li><a href="#contact">Contact and hours</a></li>
-          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=3228+South+Park+Ave+Lackawanna+NY+14218">Directions</a></li>
           <li><a href="https://www.facebook.com/100086889823254/" rel="noopener">Skulski Motors &amp; Collision on Facebook</a></li>
           <li><a href="https://www.facebook.com/SkulskiMotors" rel="noopener">Skulski Motors on Facebook</a></li>
         </ul>
       </nav>
     </div>
-
-    <nav class="footer-wide" aria-label="Popular searches">
-      <h2>Popular searches in our area</h2>
-      <ul>
-        <li><a href="#collision-repair">Collision repair in Lackawanna, NY</a></li>
-        <li><a href="#collision-repair">Auto body shop in South Buffalo</a></li>
-        <li><a href="#paint-matching">Paint matching near me</a></li>
-        <li><a href="#dent-bumper-repair">Bumper repair in Lackawanna</a></li>
-        <li><a href="#dent-bumper-repair">Dent repair near South Buffalo</a></li>
-        <li><a href="#deer-hit-repair">Deer damage repair near me</a></li>
-        <li><a href="#insurance">Car repair when insurance says total loss</a></li>
-        <li><a href="#auto-body-paint">Auto paint shop in Lackawanna</a></li>
-        <li><a href="#areas">Collision repair in West Seneca</a></li>
-        <li><a href="#areas">Auto body repair in Blasdell</a></li>
-        <li><a href="#areas">Body shop in Hamburg, NY</a></li>
-        <li><a href="#used-cars">Used cars in Lackawanna, NY</a></li>
-        <li><a href="#about">Family-owned body shop near Buffalo</a></li>
-        <li><a href="#areas">Collision repair in Orchard Park</a></li>
-        <li><a href="#contact">Auto body shop open Monday through Friday</a></li>
-      </ul>
-    </nav>
-
     <p class="legal">&copy; 2026 Skulski Motors &amp; Collision, 3228 South Park Avenue, Lackawanna, NY 14218. All rights reserved.</p>
   </div>
 </footer>
 
-<div class="callbar"><a class="btn btn-primary" href="tel:+17166039044">Call repairs</a><a class="btn btn-secondary" href="tel:+17168238911">Used cars</a></div>
-
-<dialog id="rvdlg" aria-labelledby="rvh">
+<dialog class="rv" id="rvdlg" aria-labelledby="rvh">
   <div class="rv-head"><h2 id="rvh">Google reviews</h2><button type="button" class="rv-x" id="rvx" aria-label="Close reviews">&times;</button></div>
-  <div class="rv-tabs" role="tablist">
-    <button type="button" class="rv-tab" role="tab" data-t="collision" aria-selected="true">Collision shop</button>
-    <button type="button" class="rv-tab" role="tab" data-t="motors" aria-selected="false">Skulski Motors</button>
+  <div class="rv-tabs" role="tablist" aria-label="Which business">
+    <button type="button" class="rv-tab" role="tab" id="rvtab-collision" data-t="collision" aria-selected="true" aria-controls="rvpanel" tabindex="0">Collision shop</button>
+    <button type="button" class="rv-tab" role="tab" id="rvtab-motors" data-t="motors" aria-selected="false" aria-controls="rvpanel" tabindex="-1">Skulski Motors</button>
   </div>
-  <div class="rv-body">
+  <div class="rv-body" role="tabpanel" id="rvpanel" aria-labelledby="rvtab-collision" tabindex="0">
     <div class="rv-sum">
-      <div class="rv-big"><b id="rvavg">5.0</b><span class="rv-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n" id="rvn"></span></div>
+      <div class="rv-big"><span class="stat" id="rvavg">5.0</span><span class="stars" id="rvst" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="soft" id="rvn"></span></div>
       <div class="rv-bars" id="rvbars"></div>
     </div>
     <div id="rvlist"></div>
@@ -783,86 +697,100 @@ var RVASOF = 'November 29, 2026';
   };
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
+  /* Phone call bar: slides up once the hero's call buttons are off screen */
+  var bar = $('.callbar'), heroActs = $('.hero-actions');
+  if (bar && heroActs && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    new IntersectionObserver(function (en) { var off = !en[0].isIntersecting; if (!off && bar.contains(document.activeElement)) return; bar.classList.toggle('show', off); }).observe(heroActs);
+  }
+
   /* Details opened from a link */
   function openFromHash() { var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id); if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); } }
   window.addEventListener('hashchange', openFromHash); openFromHash();
-  $$('.menu-mobile nav a').forEach(function (a) { a.addEventListener('click', function () { $('.menu-mobile').open = false; }); });
 
-  /* Open now text, Eastern time */
+  /* Mobile menu */
+  var menu = $('.menu');
+  $$('.menu-sheet a').forEach(function (a) { a.addEventListener('click', function () { menu.open = false; }); });
+  menu.addEventListener('toggle', function () { document.body.classList.toggle('lock', menu.open); $('summary', menu).setAttribute('aria-expanded', menu.open ? 'true' : 'false'); });
+  $('summary', menu).setAttribute('aria-expanded', 'false');
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus(); } });
+  window.matchMedia('(min-width: 1024px)').addEventListener('change', function (m) { if (m.matches) menu.open = false; });
+
+  /* Open now, Eastern time, from the real hours */
   function etNow() {
     try { var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return { d: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), m: (+p.hour % 24) * 60 + +p.minute }; }
     catch (e) { var n = new Date(); return { d: n.getDay(), m: n.getHours() * 60 + n.getMinutes() }; }
   }
   function openText() {
     var t = etNow(), weekday = t.d >= 1 && t.d <= 5;
-    if (weekday && t.m >= 540 && t.m < 1020) return 'Open now, until 5 PM today';
-    if (weekday && t.m < 540) return 'Closed now, opens today at 9 AM';
-    if (t.d === 5 || t.d === 6 || t.d === 0) return 'Closed now, opens Monday at 9 AM';
-    return 'Closed now, opens tomorrow at 9 AM';
+    if (weekday && t.m >= 540 && t.m < 1020) return 'Open now, until 5 PM today.';
+    if (weekday && t.m < 540) return 'Closed now, opens today at 9 AM.';
+    if (t.d === 5 || t.d === 6 || t.d === 0) return 'Closed now, opens Monday at 9 AM.';
+    return 'Closed now, opens tomorrow at 9 AM.';
   }
-  var ot = openText(); if ($('#open-top')) $('#open-top').textContent = ot; if ($('#open-live')) $('#open-live').textContent = ot + '.';
+  $('#open-live').textContent = openText();
 
-  /* Picker */
-  var P = {
-    dent: ['Dent and bumper repair', 'Dents on doors, fenders and hoods, plus scratches and scuffs, repaired and painted to match.', 'r'],
-    bumper: ['Bumper repair', 'Customers describe our bumper work as flawless. We repair scrapes, cracks and dents.', 'r'],
-    deer: ['Deer-hit repairs', 'Hood, fender and bumper damage repaired and refinished so the paint blends with the rest of the car.', 'r'],
-    total: ['Call us first', 'We have saved cars that insurance companies wanted to total. Call before you decide.', 'r'],
-    paint: ['Paint matching', 'Customers tell us the match is perfect. We blend the color into neighboring panels.', 'r'],
-    used: ['Used cars at Skulski Motors', 'Used cars sold by the same family that repairs them. Call to ask what is available.', 'u']
-  };
-  function pick(k) {
-    var x = P[k]; $('#rt').textContent = x[0]; $('#rp').textContent = x[1];
-    var a = $('#rc'); if (x[2] === 'u') { a.href = 'tel:+17168238911'; a.textContent = 'Call (716) 823-8911'; } else { a.href = 'tel:+17166039044'; a.textContent = 'Call (716) 603-9044'; }
-    $$('.opt').forEach(function (o) { o.setAttribute('aria-pressed', o.getAttribute('data-k') === k ? 'true' : 'false'); });
-  }
-  $$('.opt').forEach(function (o) { o.addEventListener('click', function () { pick(o.getAttribute('data-k')); }); }); pick('dent');
-
-  /* Before and after slider */
-  var ba = $('#ba'); if (ba) { var rg = $('input', ba); var setPos = function () { ba.style.setProperty('--pos', rg.value + '%'); }; rg.addEventListener('input', setPos); setPos(); }
-
-  /* Quote rotator */
-  var slides = $$('.qslide'), dots = $('#qdots'), qi = 0, timer = null, reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  slides.forEach(function (s, i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Show review ' + (i + 1)); b.addEventListener('click', function () { show(i); play(); }); dots.appendChild(b); });
-  function show(i) { qi = i; slides.forEach(function (s, j) { s.classList.toggle('on', j === i); }); $$('button', dots).forEach(function (b, j) { b.setAttribute('aria-current', j === i ? 'true' : 'false'); }); }
-  function play() { if (reduce) return; clearInterval(timer); timer = setInterval(function () { show((qi + 1) % slides.length); }, 7000); }
-  show(0); play(); var stage = $('#qstage'); if (stage) { stage.addEventListener('mouseenter', function () { clearInterval(timer); }); stage.addEventListener('mouseleave', play); }
-
-  /* Reveal on scroll */
-  var els = $$('.rev');
-  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); }
-  else { var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .12 }); els.forEach(function (e) { io.observe(e); }); }
-
-  /* Google reviews panel */
-  var dlg = $('#rvdlg'), cur = 'collision', lastBtn = null;
+  /* Google reviews panel (1 and 2 star reviews are left off the list) */
+  var dlg = $('#rvdlg'), lastBtn = null;
   function stars(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return s; }
   function render(k) {
-    cur = k; var d = RV[k], list = $('#rvlist'), bars = $('#rvbars'); list.innerHTML = ''; bars.innerHTML = '';
-    $('#rvavg').textContent = d.avg; $('#rvn').textContent = d.total + ' Google reviews';
-    $$('.rv-tab').forEach(function (t) { t.setAttribute('aria-selected', t.getAttribute('data-t') === k ? 'true' : 'false'); });
+    var d = RV[k], list = $('#rvlist'), bars = $('#rvbars'); list.textContent = ''; bars.textContent = '';
+    $('#rvavg').textContent = d.avg; $('#rvst').textContent = stars(Math.round(+d.avg)); $('#rvn').textContent = d.total + ' Google reviews';
+    $$('.rv-tab').forEach(function (t) { var on = t.getAttribute('data-t') === k; t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1; if (on) $('#rvpanel').setAttribute('aria-labelledby', t.id); });
     d.list.forEach(function (r) {
-      var c = document.createElement('div'); c.className = 'rv';
+      var c = document.createElement('div'); c.className = 'rv-item';
       var top = document.createElement('div'); top.className = 'rv-top';
-      var av = document.createElement('div'); av.className = 'av'; av.textContent = r[0].charAt(0).toUpperCase();
+      var av = document.createElement('div'); av.className = 'av'; av.setAttribute('aria-hidden', 'true'); av.textContent = r[0].charAt(0).toUpperCase();
       var who = document.createElement('div'), nm = document.createElement('div'), tm = document.createElement('div'); nm.className = 'rv-name'; nm.textContent = r[0]; tm.className = 'rv-time'; tm.textContent = r[1];
       who.appendChild(nm); who.appendChild(tm); top.appendChild(av); top.appendChild(who); c.appendChild(top);
-      var st = document.createElement('span'); st.className = 'rv-st'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); c.appendChild(st);
+      var st = document.createElement('span'); st.className = 'stars'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); c.appendChild(st);
       var p = document.createElement('p'); if (r[3]) { p.textContent = r[3]; } else { p.className = 'none'; p.textContent = 'Rated without a written review.'; } c.appendChild(p);
       list.appendChild(c);
     });
-    [5, 4, 3, 2, 1].forEach(function (n) { var cnt = d.counts[n] || 0, row = document.createElement('div'); row.className = 'rv-row'; row.innerHTML = '<span>' + n + '</span><span class="tr"><i style="width:' + (cnt / d.total * 100) + '%"></i></span><span>' + cnt + '</span>'; bars.appendChild(row); });
+    [5, 4, 3, 2, 1].forEach(function (n) {
+      var cnt = d.counts[n] || 0, row = document.createElement('div'), a = document.createElement('span'), tr = document.createElement('span'), i = document.createElement('i'), b = document.createElement('span');
+      row.className = 'rv-row'; a.textContent = n; tr.className = 'tr'; i.style.width = (cnt / d.total * 100) + '%'; tr.appendChild(i); b.textContent = cnt;
+      row.appendChild(a); row.appendChild(tr); row.appendChild(b); bars.appendChild(row);
+    });
     var foot = $('#rvfoot'); foot.textContent = 'Showing ' + d.list.length + ' of ' + d.total + ' Google reviews, copied as of ' + RVASOF + '. ';
     var a = document.createElement('a'); a.href = d.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
     $('.rv-body', dlg).scrollTop = 0;
   }
-  function openRv(k, btn) { lastBtn = btn; render(k || 'collision'); if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rv-lock'); }
+  function openRv(k, btn) { lastBtn = btn; render(k || 'collision'); if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('lock'); }
   function closeRv() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
   $$('[data-open-reviews]').forEach(function (b) { b.addEventListener('click', function () { openRv(b.getAttribute('data-open-reviews'), b); }); });
   $$('.rv-tab').forEach(function (t) { t.addEventListener('click', function () { render(t.getAttribute('data-t')); }); });
+  $('.rv-tabs').addEventListener('keydown', function (e) {
+    var tabs = $$('.rv-tab'), i = tabs.indexOf(document.activeElement), j = -1;
+    if (i < 0) return;
+    if (e.key === 'ArrowRight') j = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length; else if (e.key === 'Home') j = 0; else if (e.key === 'End') j = tabs.length - 1;
+    if (j < 0) return; e.preventDefault(); render(tabs[j].getAttribute('data-t')); tabs[j].focus();
+  });
   $('#rvx').addEventListener('click', closeRv);
   dlg.addEventListener('click', function (e) { if (e.target === dlg) closeRv(); });
-  dlg.addEventListener('close', function () { document.body.classList.remove('rv-lock'); if (lastBtn && lastBtn.focus) lastBtn.focus(); });
-  var qf = document.getElementById('qform'); if (qf) { qf.addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('qmsg').hidden = false; }); }
+  dlg.addEventListener('close', function () { document.body.classList.remove('lock'); if (lastBtn && lastBtn.focus) lastBtn.focus(); });
+
+  /* Quote form: errors show on submit, under each field, starting with the field's name */
+  var qf = $('#qform');
+  var rules = [
+    ['q-name', 'Your name is needed so we know who to ask for.', function (v) { return v.trim().length > 0; }],
+    ['q-phone', 'Phone number is needed so we can call you back.', function (v) { return v.replace(/\D/g, '').length >= 10; }],
+    ['q-email', 'Email looks incomplete. Check it, or leave it empty.', function (v) { return !v.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }],
+    ['q-vehicle', 'Year, make and model are needed so we know the car.', function (v) { return v.trim().length > 0; }],
+    ['q-service', 'What do you need: choose the closest one.', function (v) { return !!v; }]
+  ];
+  qf.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var first = null;
+    rules.forEach(function (r) {
+      var el = document.getElementById(r[0]), ok = r[2](el.value), f = el.closest('.field');
+      f.classList.toggle('bad', !ok); el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      document.getElementById(r[0] + '-msg').textContent = ok ? '' : r[1];
+      if (!ok && !first) first = el;
+    });
+    if (first) { $('#qmsg').hidden = true; first.focus(); return; }
+    $('#qmsg').hidden = false;
+  });
 })();
 </script>
 </body>
