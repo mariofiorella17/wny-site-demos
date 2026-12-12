@@ -1,0 +1,79 @@
+---
+name: Masterman Painting
+description: Family run interior and exterior painting by brothers Matt and Justin, Lackawanna and the Southtowns
+colors:
+  charcoal: "#1B1F23"        # text, dark band, footer
+  charcoal-soft: "#4D555B"   # secondary text (7.4:1 on white)
+  wall-white: "#FFFFFF"      # main surface
+  primer: "#F1F2EE"          # alternate sections, the "unpainted" half of the hero wall
+  hairline: "#D7DADB"
+  tape-blue: "#4AA8E8"       # painter's tape: call buttons, tape strips. Text on it is always charcoal (6.3:1)
+  tape-blue-hover: "#6BB9EE"
+  trim-green: "#1F5C4A"      # the "painted" half of the hero wall, links, headings accent (7.8:1 on white)
+  trim-green-dark: "#164436"
+  on-dark: "#F1F2EE"
+  on-dark-soft: "#B8C0C4"
+  star: "#B7791F"
+typography:
+  display: { fontFamily: "Sofia Sans Condensed, Arial Narrow, sans-serif", fontWeight: 800, fontSize: "clamp(2.6rem, 1.6rem + 4.6vw, 5rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }
+  headline: { fontFamily: "Sofia Sans Condensed", fontWeight: 800, fontSize: "clamp(2rem, 1.4rem + 2.6vw, 3.25rem)", lineHeight: 1 }
+  title: { fontFamily: "Sofia Sans Condensed", fontWeight: 700, fontSize: "1.6rem", lineHeight: 1.1 }
+  body: { fontFamily: "Public Sans, Segoe UI, Arial, sans-serif", fontWeight: 400, fontSize: "1.0625rem", lineHeight: 1.6 }
+  lead: { fontFamily: "Public Sans", fontWeight: 400, fontSize: "clamp(1.125rem, 1rem + .4vw, 1.3rem)", lineHeight: 1.5 }
+  button: { fontFamily: "Public Sans", fontWeight: 700, fontSize: "1.125rem" }
+rounded: { none: "0px", sm: "4px", chip: "6px", full: "999px" }
+spacing: { s-1: "4px", s-2: "8px", s-3: "12px", s-4: "16px", s-5: "24px", s-6: "32px", s-7: "48px", s-8: "64px", s-9: "96px" }
+components:
+  button-call: { backgroundColor: "{colors.tape-blue}", textColor: "{colors.charcoal}", rounded: "{rounded.sm}", height: "64px", padding: "0 28px" }
+  button-secondary: { backgroundColor: "transparent", border: "2px solid {colors.charcoal}", textColor: "{colors.charcoal}", rounded: "{rounded.sm}", height: "56px" }
+  paint-chip: { backgroundColor: "{colors.wall-white}", border: "1px solid {colors.hairline}", rounded: "{rounded.chip}", swatchHeight: "88px" }
+  photo-placeholder: { backgroundColor: "{colors.primer}", border: "2px dashed {colors.hairline}", label: "Photo from Matt: <what it shows>" }
+  call-bar-mobile: { backgroundColor: "{colors.charcoal}", button: "{components.button-call}", position: "fixed bottom, under 760px only" }
+---
+
+# Masterman Painting: "The Clean Cut Line"
+
+## The idea
+A painter is judged by one thing a customer can see from across the room: the line where the wall meets the trim. Clean lines come from painter's tape. The whole site is built on that: crisp white walls, one deep painted color, and strips of blue painter's tape doing the jobs a label or highlight would normally do.
+
+Swap test: only a painter would peel tape off a wall, show services as paint chips, or call a color "Trim Green". Another business's name would not fit.
+
+**Reference:** a paint company fan deck and a freshly cut-in room (flat color fields with razor edges, no gradients, no soft blobs). Layout borrows from our own Skulski demo (DESIGN.md format, quick info after the hero, bottom call bar) and TT Concrete (a local trade crew, big type, real facts row), but the look is new.
+
+## Rules
+- Surfaces are flat: white, primer gray, trim green, charcoal. No gradients. One shadow only (the reviews panel).
+- Tape blue is for **calling** and for tape strips. Never put white text on it.
+- Corners are nearly square (4px); paint chips get 6px like real chip cards.
+- Headings: Sofia Sans Condensed 800, sentence case (no ALL CAPS labels above headings).
+- Text never below 16px. Line length about 60 characters.
+- Real copy only. Every claim comes from research.md (Google, Nextdoor). Things to confirm are listed below.
+
+## Sections (and why)
+1. **Header:** wordmark + brush-stroke mark, "Call (716) 464-0532" button. On phones the button stays and the links hide; the call bar takes over.
+2. **Hero (type-led, with the wall):** headline names the service and the place: "Interior and exterior painting in Lackawanna and the Southtowns." One line about the brothers, the big call button, a free quote link, and the 5.0 Google chip that opens the reviews panel. Right side (below on phones): the wall, half primer, half trim green, with a strip of blue tape on the line.
+3. **Facts row:** 5.0 on Google, Nextdoor Neighborhood Favorite 2025, interior and exterior, open 7 days 8 to 5. Real facts only.
+4. **Services as paint chips:** interior, exterior, cabinets/trim/doors, deck and fence staining, wallpaper removal and installation, pressure washing. Each chip has a swatch and a "paint name".
+5. **Recent jobs:** the porch stain and the vinyl-on-gypsum whole house job from their Nextdoor posts. Photo placeholders say "Photo from Matt".
+6. **Reviews:** three real Google quotes, then "Read all 5 reviews" opens the Google style panel (rule: every demo; 1 and 2 star left off; this listing has none).
+7. **Realtors and investors:** short band, because two reviews come from agents and an investor.
+8. **How a job goes:** a real sequence (call, walkthrough and quote, paint and clean up), so numbered steps are allowed here.
+9. **Free quote form:** name, phone, town, type of job, details. Web3Forms key is a placeholder until Mario sets it up.
+10. **Service area and hours:** list of towns, hours. No street address (it is a home address).
+11. **Footer** + **mobile call bar**.
+
+## Motion (one moment)
+- On load, the tape strip on the hero wall peels off to the right (clip-path + slight rotate, 800ms, ease-out, 300ms delay), leaving the clean line. The wall is fully visible without the animation.
+- Buttons press to 0.98 (150ms). Paint chip swatch lifts 4px on hover (200ms, desktop only).
+- Nothing animates on scroll. `prefers-reduced-motion`: the tape is simply not shown peeling; it starts gone.
+
+## SEO
+- Title: "Masterman Painting | House Painters in Lackawanna, NY". Meta description names the services, the area and the phone.
+- Schema: HousePainter with telephone, areaServed towns, opening hours, locality Lackawanna NY 14218 (no street).
+- `noindex` stays on while it is a demo.
+
+## To confirm with Matt
+- Service area towns (taken from where Nextdoor neighbors and reviewers are: Lackawanna, Buffalo, Hamburg, Orchard Park, Kenmore). Ask which towns they cover.
+- Years in business (not stated anywhere; oldest review Feb 2024).
+- Hours 8 to 5 seven days (from Google; may be "by appointment").
+- Insured? Do not claim it until Matt confirms.
+- All photos: see the "Photo from Matt" placeholders.
