@@ -296,6 +296,7 @@ The shop's own door lettering, used as a type moment. Each of the two locations 
 - **Don't** colour a word inside a headline amber or blue, or set it in italics.
 - **Don't** rotate, tilt or skew any photo, badge or card, and don't run looping gloss, stripe or shine animations.
 - **Don't** fade or slide sections in as the page scrolls; only the hero enters once on load.
+- **Exception, added 2026-12-14 at Mario's request (`3d.css`, `3d.js`):** the hero photo turns in space in front of a flat navy panel (mouse, or scroll on phones), service tiles, steps and rating cards flip up once as they arrive, and tiles and rating cards lean toward a mouse. This overrides the two rules above for these effects only. Still square, no shadows, and all of it off under reduced motion.
 - **Don't** use any shadow except the dialog shadow, and no gradients, glows or blurred headers.
 - **Don't** put a 3px border, a dashed border or a radius between 4px and 999px on anything.
 - **Don't** set text under 18px, put a small all-caps label above a heading, or skip a heading level.

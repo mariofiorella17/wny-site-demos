@@ -1,0 +1,21 @@
+/* 3D effects, added 2026-12-14 (see DESIGN.md). Delete this file, 3d.js and their two tags to undo.
+   Square corners and no shadows, to stay inside the design system. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Hero: the storefront turns in space in front of a flat navy panel */
+  .hero-grid { perspective: 1100px; }
+  .hero-photo { position: relative; transform-style: preserve-3d; }
+  .hero-photo::before { content: ""; position: absolute; inset: 32px -32px -32px 32px; background: #0A2A5E; transform: translateZ(-60px); }
+  .hero-photo img { position: relative; transform: translateZ(0); }
+  @media (max-width: 639.98px) { .hero-photo::before { inset: 18px -10px -18px 18px; } }
+
+  /* Cards flip up into place */
+  .fx-wait { opacity: 0; }
+  .fx-rise { animation: fx-rise .6s cubic-bezier(0.23, 1, 0.32, 1) backwards; animation-delay: calc(var(--i, 0) * 60ms); }
+}
+
+@keyframes fx-rise { from { opacity: 0; transform: perspective(900px) translateY(40px) rotateX(-20deg); } }
+
+/* Cards lean toward the mouse */
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .tile.fx-tilt, .rate-card.fx-tilt { transition: transform .12s cubic-bezier(0.23, 1, 0.32, 1), border-color .18s ease; }
+}
