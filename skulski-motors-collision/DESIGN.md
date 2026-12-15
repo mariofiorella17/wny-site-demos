@@ -399,3 +399,8 @@ Container 1200px with 24px gutters (18px on phones). Section padding 76px deskto
 - Patterns pro-design rejects that are present: one italic amber word in most headlines (`.hl`), identical rounded bordered cards, a hover lift on every card, fade-and-slide on every section.
 - Photos: `images/hero-repaired-sedan.jpg` appears to be the AI image from `brand\images\hero-ai-original-higgsfield.webp`. It shows a made-up sign and three men at the bay who are not the crew. PRODUCT.md rules that out ("never people posing as the crew"). The real asset is `skulski-motors-storefront.jpg`: grey siding, dark lettering, red brick, two white roll-up doors, "3244" stacked down the door post.
 
+
+## Hero test (HERO-5): bold first screen
+- Header and hero are now one solid navy (--c-navy #0A2A5E) at about 100svh, with the reversed logo, white nav links and a much larger Archivo headline, "Collision repair in Lackawanna & Buffalo." (matches the page title). Call repairs (amber) and Call used cars (white outline) stay visible at 375px.
+- The 3D storefront is kept as it was (turns with the mouse on desktop, with scroll on phones, still under reduced motion). Its back panel became a 2px amber line, since a navy panel disappears on a navy hero. On phones the photo now sits above the headline so it is clearly visible.
+- The intro line moved under the buttons and now names both towns. The stylesheet links carry ?v=hero5f so browsers fetch the new CSS. Everything below the hero is unchanged.

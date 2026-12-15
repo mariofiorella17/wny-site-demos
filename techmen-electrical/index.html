@@ -13,11 +13,13 @@
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/techmen-electrical/">
 <meta property="og:image" content="https://mariofiorella17.github.io/wny-site-demos/techmen-electrical/images/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Icons in the "Who we work for" cards (house, building, factory) are from Lucide, https://lucide.dev, ISC License, Copyright (c) 2026 Lucide Icons and Contributors. Full license text: LUCIDE-LICENSE.txt -->
 <style>
-:root { --bg: #0E131A; --bg2: #141B24; --panel: #18212C; --line: #2A3747; --ink: #EEF2F6; --muted: #AAB6C4; --yel: #FFD21F; --yel2: #FFB800; --dark: #0E131A; --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace; --body: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --bg: #0E131A; --bg2: #141B24; --panel: #18212C; --line: #2A3747; --ink: #EEF2F6; --muted: #AAB6C4; --yel: #FFD21F; --yel2: #FFB800; --dark: #0E131A; --bg-rgb: 14,19,26; --base-rgb: 16,26,38; --acc-rgb: 255,210,31; --soft: #D3DCE6; --field: #8593A3; --sh-d58: .7; --sh-m0: .45; --sh-m24: .8; --sh-m52: .86; --sh-m74: .82; --tag-a: .75; --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace; --body: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--bg); background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 44px 44px; }
@@ -25,28 +27,23 @@ a { color: var(--yel); }
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
 .draft { background: var(--yel); color: var(--dark); text-align: center; padding: 9px 16px; font-size: 1rem; font-weight: 600; }
-.hdr { position: sticky; top: 0; z-index: 20; background: rgba(14,19,26,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.hdr { position: sticky; top: 0; z-index: 20; background: rgba(var(--bg-rgb),.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 76px; }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.7rem; letter-spacing: .02em; text-transform: uppercase; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 10px; }
 .logo svg { width: 30px; height: 30px; color: var(--yel); }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 6px; font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: var(--yel); color: var(--dark); border: 2px solid var(--yel); white-space: nowrap; transition: transform .12s ease, box-shadow .12s ease; clip-path: polygon(0 0, 100% 0, 100% 70%, 94% 100%, 0 100%); }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(255,210,31,.3); }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(var(--acc-rgb),.3); }
 .btn-big { min-height: 62px; padding: 0 32px; font-size: 1.45rem; }
 .btn-ghost { background: transparent; color: #fff; border-color: #fff; }
-.hero { position: relative; padding: 80px 0 96px; overflow: hidden; }
-.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,19,26,.96) 0%, rgba(14,19,26,.86) 46%, rgba(14,19,26,.45) 100%), url("images/hero.jpg") center 35% / cover no-repeat; }
-.hero .wrap { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
 .tag { display: inline-block; font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--yel); border: 1px solid var(--yel); padding: 6px 14px; margin: 0 0 22px; letter-spacing: .06em; }
-h1 { font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: clamp(3rem, 7.4vw, 5.6rem); line-height: .94; margin: 0 0 22px; letter-spacing: .005em; }
-h1 em { font-style: normal; color: var(--yel); }
-.lead { font-size: 1.3rem; color: #D3DCE6; max-width: 32em; margin: 0 0 30px; }
+.lead { font-size: 1.3rem; color: var(--soft); max-width: 32em; margin: 0 0 30px; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .panel { background: rgba(24,33,44,.9); border: 1px solid var(--line); border-radius: 14px; padding: 22px; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
 .panel .panel-title { font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--muted); margin: 0 0 14px; letter-spacing: .06em; text-transform: uppercase; }
 .breakers { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
 .sw { aspect-ratio: 1 / 1.7; border-radius: 6px; background: #0B1017; border: 1px solid var(--line); position: relative; }
 .sw::after { content: ""; position: absolute; left: 22%; right: 22%; top: 12%; bottom: 52%; border-radius: 4px; background: #3A4757; transition: all .25s ease; }
-.sw.on::after { top: 52%; bottom: 12%; background: var(--yel); box-shadow: 0 0 14px rgba(255,210,31,.7); }
+.sw.on::after { top: 52%; bottom: 12%; background: var(--yel); box-shadow: 0 0 14px rgba(var(--acc-rgb),.7); }
 .sw:hover::after { background: #fff; }
 .readout { display: flex; justify-content: space-between; margin-top: 16px; font-family: var(--mono); font-size: 1.05rem; color: var(--muted); }
 .readout b { color: var(--yel); font-weight: 600; }
@@ -93,12 +90,94 @@ details[open] summary::after { content: "\2212"; }
 .info li span { font-family: var(--mono); color: var(--muted); font-size: 1rem; text-transform: uppercase; }
 footer { padding: 26px 0 30px; text-align: center; color: var(--muted); font-size: 1.05rem; border-top: 1px solid var(--line); }
 .callbar { display: none; }
-@media (max-width: 920px) { .hero .wrap, .cg, .rev { grid-template-columns: 1fr; } .steps, .cats { grid-template-columns: 1fr; } .panel { max-width: 460px; } }
-@media (max-width: 640px) { section.block { padding: 56px 0; } .hero { padding: 48px 0 64px; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.35rem; }
+@media (max-width: 920px) { .cg, .rev { grid-template-columns: 1fr; } .steps, .cats { grid-template-columns: 1fr; } .panel { max-width: 460px; } }
+@media (max-width: 640px) { section.block { padding: 56px 0; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.35rem; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--bg); border-top: 2px solid var(--yel); } .callbar .btn { width: 100%; } body { padding-bottom: 84px; } }
 @media (prefers-reduced-motion: reduce) { .sw::after, .btn, .cat { transition: none; } }
+/* hero: one deep navy base, a huge headline, the panel photo lit by a work lamp that follows the pointer, touch or scroll */
+.hero { --base: rgb(var(--base-rgb)); --px: 0; --py: 0; --zoom: 0; --lx: 72%; --ly: 44%; position: relative; overflow: hidden; isolation: isolate; background: var(--base); min-height: calc(100svh - 120px); display: flex; }
+.hero-photo { position: absolute; inset: -3% -3% -3% 30%; z-index: -3; transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -10px), 0) scale(calc(1.04 + var(--zoom) * .08)); will-change: transform; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; display: block; }
+.hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(100deg, rgba(var(--base-rgb),.98) 0%, rgba(var(--base-rgb),.95) 38%, rgba(var(--base-rgb),var(--sh-d58)) 58%, rgba(var(--base-rgb),.42) 80%, rgba(var(--base-rgb),.55) 100%), linear-gradient(0deg, rgba(var(--base-rgb),.9) 0%, rgba(var(--base-rgb),0) 34%); -webkit-mask-image: radial-gradient(circle 320px at var(--lx) var(--ly), rgba(0,0,0,.45) 0%, #000 100%); mask-image: radial-gradient(circle 320px at var(--lx) var(--ly), rgba(0,0,0,.45) 0%, #000 100%); }
+.hero-lamp { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(circle 360px at var(--lx) var(--ly), rgba(var(--acc-rgb),.16), rgba(var(--acc-rgb),0) 70%); mix-blend-mode: screen; }
+.hero-grid { position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent 62%); mask-image: linear-gradient(90deg, #000 30%, transparent 62%); }
+.hero-in { width: 100%; max-width: 1160px; margin: 0 auto; padding: clamp(28px, 6vh, 64px) 24px 36px; display: flex; flex-direction: column; align-items: flex-start; }
+.hero .tag { background: rgba(var(--base-rgb),var(--tag-a)); margin: 0 0 clamp(16px, 3vh, 26px); }
+.hero h1 { font-family: var(--display); font-weight: 700; text-transform: uppercase; color: #fff; font-size: clamp(4rem, 9.6vw, 9.4rem); line-height: .84; letter-spacing: -.005em; margin: 0 0 clamp(24px, 4.5vh, 42px); text-shadow: 0 2px 30px rgba(var(--base-rgb),.55); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
+.hero h1 .ln { display: block; animation: wire .8s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 90ms); }
+.hero h1 .bolt { color: var(--yel); }
+@keyframes wire { from { clip-path: inset(0 100% 0 0); transform: translateX(-.08em); } to { clip-path: inset(0 0 0 0); transform: none; } }
+.hero .btn-big { min-height: 66px; font-size: 1.55rem; padding: 0 34px; }
+.hero .btn-ghost { background: rgba(var(--base-rgb),.85); }
+.hero-foot { margin-top: auto; padding-top: 36px; width: 100%; max-width: 900px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; }
+.hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(var(--acc-rgb),.45); font-size: 1.1rem; line-height: 1.5; color: var(--soft); }
+.hero-foot .meter { font-family: var(--mono); font-size: 1rem; color: var(--muted); display: grid; gap: 4px; }
+.hero-foot .meter span { display: flex; justify-content: space-between; gap: 14px; }
+.hero-foot .meter b { color: var(--yel); font-weight: 600; }
+@media (max-width: 920px) {
+  .hero-photo { inset: -3%; }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--base-rgb),.45) 0%, rgba(var(--base-rgb),.5) 22%, rgba(var(--base-rgb),.88) 46%, rgba(var(--base-rgb),.95) 100%); }
+  .hero-grid { -webkit-mask-image: linear-gradient(180deg, transparent 30%, #000 60%); mask-image: linear-gradient(180deg, transparent 30%, #000 60%); }
+  .hero-in { justify-content: flex-end; }
+}
+@media (max-width: 640px) {
+  .hero { --lx: 46%; --ly: 10%; min-height: calc(100svh - 146px); }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--base-rgb),var(--sh-m0)) 0%, rgba(var(--base-rgb),var(--sh-m24)) 24%, rgba(var(--base-rgb),var(--sh-m52)) 52%, rgba(var(--base-rgb),var(--sh-m74)) 74%, rgba(var(--base-rgb),.93) 88%, rgba(var(--base-rgb),.96) 100%); }
+  .logo { white-space: nowrap; }
+  .hero-in { padding: 24px 20px 26px; }
+  .hero-photo img { object-position: 22% 40%; }
+  .hero .tag { font-size: .9rem; padding: 5px 12px; }
+  .hero h1 { font-size: min(15.4vw, 5.2rem); line-height: .86; }
+  .hero .btn-big { min-height: 62px; font-size: 1.45rem; }
+  .hero-foot { grid-template-columns: 1fr; gap: 12px; padding-top: 24px; }
+  .hero-foot p { font-size: 1rem; }
+  .hero-foot .lead-m, .hero-foot .what { display: none; }
+}
+@media (max-width: 400px) { .logo { font-size: 1.2rem; gap: 6px; } .logo svg { width: 24px; height: 24px; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 .ln { animation: none; }
+  .hero-photo { transform: scale(1.04); will-change: auto; }
+  .hero h1 { transform: none; }
+}
+/*fx-start*/
+button.btn { cursor: pointer; }
+.btn:focus-visible, summary:focus-visible, .phone:focus-visible, .logo:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; clip-path: none; }
+.cat-ic { display: block; width: 44px; height: 44px; padding: 9px; margin: 0 0 14px; border: 1px solid var(--yel); border-radius: 8px; color: var(--yel); }
+#qdlg { border: 1px solid var(--line); padding: 0; width: min(560px, 94vw); max-height: 92vh; max-height: 92dvh; border-radius: 14px; background: var(--bg2); color: var(--ink); font-family: var(--body); line-height: 1.5; box-shadow: 0 30px 80px rgba(0,0,0,.7); overflow: hidden; }
+#qdlg[open] { display: flex; flex-direction: column; }
+#qdlg::backdrop { background: rgba(4,6,9,.78); }
+body.q-lock { overflow: hidden; }
+#qdlg .q-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--panel); border-top: 4px solid var(--yel); }
+#qdlg .q-head h2 { margin: 0; font-size: 2rem; line-height: 1; }
+#qdlg .q-x { font: inherit; font-size: 1.8rem; line-height: 1; width: 48px; height: 48px; border-radius: 6px; border: 2px solid var(--field); background: transparent; color: var(--ink); cursor: pointer; flex: none; }
+#qdlg .q-x:hover { border-color: var(--yel); }
+#qdlg :is(.q-x, input, select, textarea, button, a):focus-visible { outline: 3px solid var(--yel); outline-offset: 2px; }
+#qdlg .q-body { overflow-y: auto; overscroll-behavior: contain; padding: 18px 20px 22px; }
+#qdlg .q-alt { margin: 0 0 16px; font-size: 1.05rem; color: var(--muted); }
+#qdlg .q-alt a { font-weight: 600; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; }
+#qdlg .f { margin: 0 0 14px; }
+#qdlg label { display: block; font-weight: 600; margin: 0 0 4px; }
+#qdlg .opt { font-weight: 400; color: var(--muted); }
+#qdlg input, #qdlg select, #qdlg textarea { display: block; width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 2px solid var(--field); border-radius: 6px; padding: 10px 14px; min-height: 52px; }
+#qdlg select option, #qdlg select optgroup { background: #fff; color: #0E131A; }
+#qdlg textarea { min-height: 84px; resize: vertical; }
+#qdlg [aria-invalid="true"] { border-color: #FF8A7A; border-width: 3px; }
+#qdlg .err { display: none; margin: 6px 0 0; color: #FF9E90; font-weight: 600; font-size: 1rem; }
+#qdlg .bad .err { display: block; }
+#qdlg .q-send { width: 100%; min-height: 58px; }
+#qdlg .q-send[disabled] { opacity: .7; cursor: wait; }
+#qdlg .q-msg { display: none; margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--yel); background: var(--panel); border-radius: 0 8px 8px 0; font-weight: 600; }
+#qdlg .q-msg.show { display: block; }
+.copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: -10px 0 22px; }
+.copy-row[hidden] { display: none; }
+.copy-btn { font: inherit; font-family: var(--mono); font-weight: 600; font-size: 1rem; min-height: 44px; padding: 0 18px; border-radius: 6px; border: 2px solid var(--field); background: transparent; color: var(--ink); cursor: pointer; }
+.copy-btn:hover { border-color: var(--yel); }
+.copy-btn:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; }
+.copy-msg { font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--yel); }
+@media (max-width: 640px) { #qdlg { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; border-radius: 0; border: 0; } .callbar[data-q] { display: flex; gap: 10px; } .callbar[data-q] .btn:first-child { flex: 1; min-width: 0; padding: 0 12px; } .callbar[data-q] .btn-q { width: auto; flex: none; padding: 0 20px; } }
+/*fx-end*/
 /*rp-start*/
-#rpdlg { --bg: #0E131A; --card: #18212C; --ink: #EEF2F6; --muted: #AAB6C4; --line: #2A3747; --ac: #FFD21F; --acink: #0E131A; --star: #FFD21F; --rbg: #141B24; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg { --bg: #0E131A; --card: var(--panel); --ink: #EEF2F6; --muted: #AAB6C4; --line: #2A3747; --ac: var(--yel); --acink: var(--dark); --star: var(--yel); --rbg: var(--bg2); border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
 #rpdlg[open] { display: flex; flex-direction: column; }
 #rpdlg::backdrop { background: rgba(8,10,14,.68); }
 body.rp-lock { overflow: hidden; }
@@ -130,12 +209,13 @@ body.rp-lock { overflow: hidden; }
 #rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
 #rpdlg .rp-foot a { color: var(--ac); }
 [data-rp] { cursor: pointer; }
-[data-rp]:focus-visible { outline: 3px solid #FFD21F; outline-offset: 3px; }
+[data-rp]:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; }
 .rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
-.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #FFD21F; background: #FFD21F; color: #0E131A; cursor: pointer; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid var(--yel); background: var(--yel); color: var(--dark); cursor: pointer; }
 .rp-btn:hover { filter: brightness(1.1); }
 @media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
-/*rp-end*/</style>
+/*rp-end*/[data-q][hidden] { display: none !important; }
+</style>
 </head>
 <body>
 <div class="draft">Draft design made for Techmen Electrical Services. Not published.</div>
@@ -144,19 +224,21 @@ body.rp-lock { overflow: hidden; }
   <a class="btn" href="tel:+17168643049">Call <span class="hide-m">(716) 864-3049</span></a>
 </div></header>
 <main id="top">
-<section class="hero"><div class="wrap">
-  <div>
-    <h1>We find the problem. <em>Then we explain it.</em></h1>
-    <p class="lead">Over 25 years of residential, commercial and industrial electrical work across Western New York, with customers who say they learned something every visit.</p>
-    <div class="actions"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a><a class="btn btn-big btn-ghost" href="#how">How it works</a></div>
+<section class="hero">
+  <div class="hero-photo" aria-hidden="true"><img src="images/hero.jpg" width="1600" height="1200" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-lamp" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="tag">Licensed &amp; insured</p>
+    <h1><span class="ln" style="--i:0">Master</span> <span class="ln" style="--i:1">electricians,</span> <span class="ln" style="--i:2">Western NY<span class="bolt">.</span></span></h1>
+    <div class="actions"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a><button type="button" class="btn btn-big btn-ghost" data-q hidden>Get a quote</button></div>
+    <div class="hero-foot">
+      <p class="what">Residential, commercial and industrial electrical work. We find the problem, explain it, then fix it.</p>
+      <p class="meter"><span>Experience <b>25+ years</b></span><span>Google <b>4.6 from 28 reviews</b></span><span class="lead-m">Based in <b>Orchard Park</b></span></p>
+    </div>
   </div>
-  <div class="panel" aria-hidden="true">
-    <p class="panel-title">Panel check</p>
-    <div class="breakers"><i class="sw on"></i><i class="sw on"></i><i class="sw"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i><i class="sw"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i><i class="sw on"></i></div>
-    <div class="readout"><span>Service</span><b>Western New York</b></div>
-    <div class="readout"><span>Experience</span><b>25+ years</b></div>
-  </div>
-</div></section>
+</section>
 <div class="hazard" aria-hidden="true"></div>
 <section class="block" id="how"><div class="wrap">
   <h2>Diagnose. <em>Explain.</em> Fix.</h2>
@@ -171,9 +253,9 @@ body.rp-lock { overflow: hidden; }
   <h2>Who we <em>work for</em></h2>
   <p class="sub">Outlets and lighting at home, wiring for businesses, and power for industry.</p>
   <div class="cats">
-    <div class="cat"><h3>Residential</h3><p>Electrical work for your home.</p><ul><li>Outlets, plugs and wiring</li><li>Lighting</li><li>Generators, pools and hot tubs</li></ul></div>
-    <div class="cat"><h3>Commercial</h3><p>Service for local businesses.</p><ul><li>Wiring and lighting</li><li>Service calls and upgrades</li></ul></div>
-    <div class="cat"><h3>Industrial</h3><p>Electrical service for industrial clients.</p><ul><li>Industrial electrical work across Western New York</li></ul></div>
+    <div class="cat"><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><h3>Residential</h3><p>Electrical work for your home.</p><ul><li>Outlets, plugs and wiring</li><li>Lighting</li><li>Generators, pools and hot tubs</li></ul></div>
+    <div class="cat"><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M12 6h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M16 6h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/><path d="M8 6h.01"/><path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><rect x="4" y="2" width="16" height="20" rx="2"/></svg><h3>Commercial</h3><p>Service for local businesses.</p><ul><li>Wiring and lighting</li><li>Service calls and upgrades</li></ul></div>
+    <div class="cat"><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16h.01"/><path d="M16 16h.01"/><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M8 16h.01"/></svg><h3>Industrial</h3><p>Electrical service for industrial clients.</p><ul><li>Industrial electrical work across Western New York</li></ul></div>
   </div>
 </div></section>
 <section class="block"><div class="wrap">
@@ -196,6 +278,7 @@ body.rp-lock { overflow: hidden; }
     <h2>Need an <em>electrician?</em></h2>
     <p>Call and tell us about the job. Our Google listing shows the business open 24 hours.</p>
     <a class="phone" href="tel:+17168643049">(716) 864-3049</a>
+    <div class="copy-row" id="copyrow" hidden><button type="button" class="copy-btn" id="copybtn">Copy number</button><span class="copy-msg" id="copymsg" role="status"></span></div>
     <div class="actions"><a class="btn btn-big" href="tel:+17168643049">Call now</a></div>
   </div>
   <div class="info"><ul>
@@ -208,7 +291,73 @@ body.rp-lock { overflow: hidden; }
 </div></section>
 </main>
 <footer><div class="wrap">&copy; 2026 Techmen Electrical Services. 35 Meadowlawn Rd, Orchard Park, NY 14127. (716) 864-3049</div></footer>
-<div class="callbar"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a></div>
+<div class="callbar"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a><button type="button" class="btn btn-big btn-ghost btn-q" data-q hidden>Quote</button></div>
+<!--fx-start-->
+<dialog id="qdlg" aria-labelledby="qh">
+  <div class="q-head"><h2 id="qh">Get a quote</h2><button type="button" class="q-x" id="qx" aria-label="Close quote form">&times;</button></div>
+  <div class="q-body">
+    <p class="q-alt">Prefer to call? <a href="tel:+17168643049">(716) 864-3049</a></p>
+    <form id="qform" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="5a6672cf-c2f4-45e3-9a10-6afd53822abf">
+      <input type="hidden" name="subject" value="New quote request from the Techmen Electrical website">
+      <div class="f"><label for="qn">Your name</label><input id="qn" name="name" autocomplete="name" required aria-describedby="qne"><p class="err" id="qne">Please add your name.</p></div>
+      <div class="f"><label for="qp">Phone</label><input id="qp" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="qpe"><p class="err" id="qpe">Please add a phone number.</p></div>
+      <div class="f"><label for="qs">What do you need?</label><select id="qs" name="service" required aria-describedby="qse"><option value="">Choose one</option><optgroup label="Residential"><option value="Residential: Outlets, plugs and wiring">Outlets, plugs and wiring</option><option value="Residential: Lighting">Lighting</option><option value="Residential: Generators, pools and hot tubs">Generators, pools and hot tubs</option></optgroup><optgroup label="Commercial"><option value="Commercial: Wiring and lighting">Wiring and lighting</option><option value="Commercial: Service calls and upgrades">Service calls and upgrades</option></optgroup><optgroup label="Industrial"><option value="Industrial electrical work">Industrial electrical work</option></optgroup><option value="Something else">Something else</option></select><p class="err" id="qse">Please choose what you need.</p></div>
+      <div class="f"><label for="qm">Message <span class="opt">(optional)</span></label><textarea id="qm" name="message" autocomplete="off"></textarea></div>
+      <button class="btn q-send" type="submit">Send request</button>
+      <div class="q-msg" id="qmsg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</dialog>
+<script>
+(function () {
+  var dlg = document.getElementById('qdlg'), f = document.getElementById('qform'), msg = document.getElementById('qmsg'), opener = null;
+  var PHONE = '(716) 864-3049';
+  if (dlg && dlg.showModal) {
+    document.querySelectorAll('[data-q]').forEach(function (b) {
+      b.hidden = false;
+      b.addEventListener('click', function () { opener = b; msg.className = 'q-msg'; msg.textContent = ''; dlg.showModal(); document.body.classList.add('q-lock'); dlg.querySelector('.q-body').scrollTop = 0; });
+    });
+    var cb = document.querySelector('.callbar'); if (cb) cb.setAttribute('data-q', '');
+  }
+  document.getElementById('qx').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('close', function () { document.body.classList.remove('q-lock'); if (opener && opener.focus) opener.focus(); });
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ok = true, first = null;
+    f.querySelectorAll('[required]').forEach(function (el) {
+      var box = el.closest('.f'), bad = !el.value.trim();
+      box.classList.toggle('bad', bad);
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      if (bad) { ok = false; if (!first) first = el; }
+    });
+    if (!ok) { first.focus(); return; }
+    var go = f.querySelector('.q-send'); go.disabled = true;
+    function done(t, good) { go.disabled = false; msg.textContent = t; msg.className = 'q-msg show'; if (good) { f.reset(); } }
+    fetch(f.action, { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (d) {
+      done(d.success ? 'Thanks! Your request was sent.' : 'Something went wrong. Please call ' + PHONE + '.', d.success);
+    }).catch(function () { done('Something went wrong. Please call ' + PHONE + '.', false); });
+  });
+  function clearBad(e) { var box = e.target.closest('.f'); if (box && e.target.value.trim()) { box.classList.remove('bad'); e.target.setAttribute('aria-invalid', 'false'); } }
+  f.addEventListener('input', clearBad); f.addEventListener('change', clearBad);
+
+  var row = document.getElementById('copyrow'), cbtn = document.getElementById('copybtn'), cmsg = document.getElementById('copymsg'), t;
+  if (row && window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    row.hidden = false;
+    var say = function (x) { cmsg.textContent = x; clearTimeout(t); t = setTimeout(function () { cmsg.textContent = ''; }, 5000); };
+    var fallback = function () {
+      var ta = document.createElement('textarea'); ta.value = PHONE; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0'; document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (er) {} document.body.removeChild(ta); return ok;
+    };
+    var viaFallback = function () { if (fallback()) { say('Number copied'); } else { say('Select and copy: ' + PHONE); } };
+    cbtn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(PHONE).then(function () { say('Number copied'); }, viaFallback); }
+      else { viaFallback(); }
+    });
+  }
+})();
+</script>
+<!--fx-end-->
 <!--rp-start-->
 <dialog id="rpdlg" aria-labelledby="rph">
   <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
@@ -254,5 +403,47 @@ body.rp-lock { overflow: hidden; }
 })();
 </script>
 <!--rp-end-->
+<script>
+/* Hero: the photo drifts with the mouse and a work lamp follows it; on phones the lamp follows touch and slides down as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cs = getComputedStyle(hero);
+  var hx = parseFloat(cs.getPropertyValue('--lx')) / 100, hy = parseFloat(cs.getPropertyValue('--ly')) / 100;
+  var cur = { x: 0, y: 0, z: 0, lx: hx + .25, ly: hy }, to = { x: 0, y: 0, z: 0, lx: hx, ly: hy }, running = false;
+  function c(n, a, b) { return Math.max(a, Math.min(b, n)); }
+  function frame() {
+    for (var key in to) cur[key] += (to[key] - cur[key]) * .07;
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    hero.style.setProperty('--lx', (cur.lx * 100).toFixed(2) + '%');
+    hero.style.setProperty('--ly', (cur.ly * 100).toFixed(2) + '%');
+    var d = 0; for (var q in to) d += Math.abs(to[q] - cur[q]);
+    running = d > .002;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) {
+    var r = hero.getBoundingClientRect(), u = (x - r.left) / r.width, v = (y - r.top) / r.height;
+    to.x = c(u * 2 - 1, -1, 1); to.y = c(v * 2 - 1, -1, 1);
+    /* on wide screens the lamp stays over the photo side, away from the headline */
+    to.lx = r.width > 920 ? c(u, .5, .95) : c(u, .05, .95); to.ly = c(v, .05, .95); go();
+  }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; to.lx = hx; to.ly = hy; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) { to.y = -to.z; to.ly = hy + to.z * .4; to.lx = hx + to.z * .3; } go();
+  }, { passive: true });
+  go();
+})();
+</script>
 </body>
 </html>

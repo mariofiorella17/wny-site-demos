@@ -13,40 +13,56 @@
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/zirpoli-plumbing/">
 <meta property="og:image" content="https://mariofiorella17.github.io/wny-site-demos/zirpoli-plumbing/images/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1B2A">
+<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root { --paper: #FBF5EA; --sand: #F1E7D3; --ink: #17303A; --muted: #4B5F67; --teal: #0F4C5C; --teal2: #1B6A7D; --copper: #C8702A; --copperd: #8F4A14; --line: #E3D6BD; --slab: "Zilla Slab", Georgia, "Times New Roman", serif; --body: "Nunito Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --paper: #F4F7FA; --sand: #E3EBF3; --ink: #13233A; --muted: #4A5A6C; --teal: #1D4E89; --teal2: #1B6A7D; --copper: #2E8BC0; --copperd: #1B5E8C; --btn: #C62828; --line: #D5DEE8; --base-rgb: 13,27,42; --btn-ink: #fff; --btn-sh: #7F1414; --btn-sh2: #5E0F0F; --copper-l: #8CC8F0; --stamp-star: #B07818; --copper-rgb: 46,139,192; --on-soft: #D2DDEA; --cred-soft: #D9E5F3; --card2: #FFFFFF; --foot-bg: #08121D; --foot: #B9C7D6; --field: #5D6E80; --slab: "Zilla Slab", Georgia, "Times New Roman", serif; --body: "Nunito Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--paper); }
 a { color: var(--copperd); }
 .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
-.draft { background: #17303A; color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
-.hdr { background: var(--paper); border-bottom: 3px solid var(--copper); position: sticky; top: 0; z-index: 20; }
+.draft { background: var(--ink); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
+.hdr { background: rgb(var(--base-rgb)); border-bottom: 3px solid var(--copper); position: sticky; top: 0; z-index: 20; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 78px; }
-.logo { font-family: var(--slab); font-weight: 700; font-size: 1.55rem; color: var(--teal); text-decoration: none; letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; }
+.logo { font-family: var(--slab); font-weight: 700; font-size: 1.55rem; color: var(--paper); text-decoration: none; letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.logo svg { color: #E08A44; }
+.hdr .btn { box-shadow: 0 5px 0 var(--btn-sh2); }
 .logo svg { width: 34px; height: 34px; color: var(--copper); }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 14px; font: inherit; font-weight: 800; text-decoration: none; background: var(--copper); color: #fff; border: 3px solid var(--copper); white-space: nowrap; box-shadow: 0 5px 0 var(--copperd); transition: transform .12s ease, box-shadow .12s ease; }
-.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--copperd); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 14px; font: inherit; font-weight: 800; text-decoration: none; background: var(--btn); color: var(--btn-ink); border: 3px solid var(--btn); white-space: nowrap; box-shadow: 0 5px 0 var(--btn-sh); transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--btn-sh); }
 .btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
 .btn-line { background: transparent; color: var(--teal); border-color: var(--teal); box-shadow: 0 5px 0 rgba(15,76,92,.35); }
-.hero { padding: 64px 0 80px; }
-.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
-h1 { font-family: var(--slab); font-weight: 700; font-size: clamp(2.5rem, 5.6vw, 4.1rem); line-height: 1.04; margin: 0 0 20px; color: var(--teal); letter-spacing: -0.02em; }
-.lead { font-size: 1.32rem; color: var(--muted); max-width: 32em; margin: 0 0 24px; }
-.checks { list-style: none; padding: 0; margin: 0 0 32px; font-size: 1.25rem; font-weight: 600; }
-.checks li { display: flex; gap: 12px; align-items: center; margin: 10px 0; }
-.checks .tick { width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; flex: none; }
-.checks .tick .ic { width: 17px; height: 17px; }
+/* hero: one deep blue-slate base, a huge slab headline, and the pipe-wall photo lit by a work light that follows the pointer (desktop) or touch and scroll (phones) */
+.hero { --base: var(--base-rgb); --px: 0; --py: 0; --zoom: 0; --lx: 80%; --ly: 46%; position: relative; overflow: hidden; isolation: isolate; background: rgb(var(--base)); color: #fff; min-height: calc(100svh - 128px); display: flex; }
+.hero-photo { position: absolute; inset: 0 0 0 34%; z-index: -4; -webkit-mask-image: linear-gradient(90deg, transparent, #000 26%); mask-image: linear-gradient(90deg, transparent, #000 26%); transform-origin: 50% 100%; transform: translate3d(calc(var(--px) * -16px), 0, 0) scale(calc(1.05 + var(--zoom) * .08)); will-change: transform; }
+/* the picture box is 140% tall and pinned to the bottom, so the top of the photo (a gas company badge and a warning sign) is always cut away */
+.hero-photo img { position: absolute; left: 0; bottom: 0; width: 100%; height: 140%; object-fit: cover; object-position: 50% 100%; filter: saturate(.9) contrast(1.05); }
+.hero-light { position: absolute; inset: 0; z-index: -3; background: radial-gradient(circle at var(--lx) var(--ly), rgba(255,196,140,.12) 0, rgba(var(--base),0) 130px, rgba(var(--base),.3) 300px, rgba(var(--base),.7) 560px); }
+.hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(var(--base),.97) 0%, rgba(var(--base),.94) 46%, rgba(var(--base),.8) 60%, rgba(var(--base),.4) 68%, rgba(var(--base),0) 80%), linear-gradient(0deg, rgba(var(--base),.85) 0%, rgba(var(--base),.5) 16%, rgba(var(--base),0) 32%); }
+.hero-in { width: 100%; max-width: 1140px; margin: 0 auto; padding: clamp(28px, 5.5vh, 60px) 24px 36px; display: flex; flex-direction: column; align-items: flex-start; }
+.stamp { display: inline-flex; align-items: center; gap: 12px; background: var(--paper); color: var(--ink); border-radius: 10px; padding: 7px 18px 7px 7px; font-weight: 800; margin: 0 0 clamp(16px, 3vh, 28px); box-shadow: 0 4px 0 var(--copperd); }
+.stamp b { background: var(--teal); color: #fff; font-family: var(--slab); font-size: 1.15rem; border-radius: 7px; padding: 3px 11px; }
+.stamp i { font-style: normal; color: var(--stamp-star); }
+h1 { font-family: var(--slab); font-weight: 700; font-size: clamp(3.4rem, 8.4vw, 8.2rem); line-height: .9; letter-spacing: -0.035em; margin: 0 0 clamp(24px, 4.5vh, 44px); color: var(--paper); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
+h1 .w { display: inline-block; animation: flow .8s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 80ms); }
+h1 .br { display: block; }
+h1 em { font-style: normal; color: var(--copper-l); }
+@keyframes flow { from { transform: translateX(-.35em); opacity: 0; } }
 .actions { display: flex; flex-wrap: wrap; gap: 16px; }
-.arch { position: relative; width: 100%; }
-.arch-img { aspect-ratio: 4 / 5; border-radius: 999px 999px 26px 26px; border: 6px solid var(--copper); background: url("images/hero.jpg") center 40% / cover no-repeat; box-shadow: 14px 14px 0 var(--sand), 14px 14px 0 3px var(--line); }
-.stamp { position: absolute; right: -10px; bottom: 36px; width: 124px; height: 124px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; text-align: center; transform: rotate(-9deg); border: 4px dashed #fff; outline: 4px solid var(--teal); }
-.stamp b { font-family: var(--slab); font-size: 2.1rem; line-height: 1; display: block; }
-.stamp span { font-size: 1rem; font-weight: 600; line-height: 1.15; }
+.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
+.hero .btn-big:not(.btn-line) { box-shadow: 0 5px 0 var(--btn-sh2); }
+.hero .btn-line { background: rgba(var(--base),.8); color: var(--paper); border-color: var(--paper); box-shadow: 0 5px 0 rgba(0,0,0,.35); }
+.hero-foot { margin-top: auto; padding-top: 34px; width: 100%; max-width: 760px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; }
+.hero-foot p { margin: 0; padding-top: 16px; border-top: 3px solid rgba(var(--copper-rgb),.75); font-size: 1.05rem; line-height: 1.5; color: var(--on-soft); }
+.where { display: flex; align-items: flex-start; gap: 10px; }
+.where .ic { color: var(--copper-l); margin-top: 3px; }
+.hero :focus-visible, .hdr :focus-visible { outline: 3px solid var(--copper-l) !important; outline-offset: 3px; }
+.pipe circle { fill: var(--paper); }
 .pipe { display: block; width: 100%; height: 46px; color: var(--copper); }
 section.block { padding: 72px 0; }
 h2 { font-family: var(--slab); font-weight: 700; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.08; margin: 0 0 14px; color: var(--teal); letter-spacing: -0.015em; }
@@ -60,14 +76,14 @@ h2 { font-family: var(--slab); font-weight: 700; font-size: clamp(2rem, 4.4vw, 3
 .fixcard p { margin: 0; color: var(--muted); font-size: 1.15rem; }
 .neighbors { background: var(--sand); }
 .notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.note { background: #fffdf7; border: 2px solid var(--line); border-radius: 6px 20px 6px 20px; padding: 26px 24px; box-shadow: 6px 6px 0 rgba(200,112,42,.25); }
+.note { background: var(--card2); border: 2px solid var(--line); border-radius: 6px 20px 6px 20px; padding: 26px 24px; box-shadow: 6px 6px 0 rgba(var(--copper-rgb),.25); }
 .note:nth-child(1) { transform: rotate(-1.2deg); } .note:nth-child(3) { transform: rotate(1.2deg); }
 .note p { margin: 0 0 16px; font-size: 1.15rem; }
 .note b { color: var(--teal); font-family: var(--slab); font-size: 1.15rem; }
 .cred { background: var(--teal); color: #fff; }
 .cred-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; text-align: center; }
 .cred-grid b { display: block; font-family: var(--slab); font-size: 2.4rem; line-height: 1.1; }
-.cred-grid span { font-size: 1.15rem; color: #D6E7EA; }
+.cred-grid span { font-size: 1.15rem; color: var(--cred-soft); }
 details { background: #fff; border: 2px solid var(--line); border-radius: 14px; margin-bottom: 14px; }
 details[open] { border-color: var(--copper); }
 summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-family: var(--slab); font-size: 1.35rem; font-weight: 600; }
@@ -79,21 +95,72 @@ details[open] summary::after { content: "\2212"; }
 .contact { background: var(--ink); color: #fff; }
 .contact-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
 .contact h2 { color: #fff; }
-.contact p { font-size: 1.25rem; color: #D3E0E4; margin: 0 0 18px; }
+.contact p { font-size: 1.25rem; color: var(--on-soft); margin: 0 0 18px; }
 .phone { display: inline-block; font-family: var(--slab); font-weight: 700; font-size: clamp(2.3rem, 5.4vw, 3.4rem); color: #fff; text-decoration: none; margin: 0 0 22px; }
-.info { background: #fffdf7; color: var(--ink); border-radius: 20px; padding: 28px; border: 3px solid var(--copper); }
+.info { background: var(--card2); color: var(--ink); border-radius: 20px; padding: 28px; border: 3px solid var(--copper); }
 .info h3 { font-family: var(--slab); margin: 0 0 10px; font-size: 1.5rem; color: var(--teal); }
 .info ul { list-style: none; margin: 0; padding: 0; font-size: 1.15rem; }
 .info li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
 .info li:last-child { border-bottom: 0; }
-footer { background: #0F1F25; color: #BFD0D5; padding: 26px 0 30px; text-align: center; font-size: 1.05rem; }
+footer { background: var(--foot-bg); color: var(--foot); padding: 26px 0 30px; text-align: center; font-size: 1.05rem; }
 .callbar { display: none; }
-@media (max-width: 920px) { .hero-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; } .arch { max-width: 420px; margin: 0 auto; } .fix, .notes, .cred-grid { grid-template-columns: 1fr; } .note:nth-child(n) { transform: none; } }
-@media (max-width: 640px) { section.block { padding: 52px 0; } .hero { padding: 40px 0 56px; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.25rem; } .fixcard { padding: 26px 22px 24px 84px; }
+@media (max-width: 920px) { .contact-grid { grid-template-columns: 1fr; gap: 40px; } .fix, .notes, .cred-grid { grid-template-columns: 1fr; } .note:nth-child(n) { transform: none; } }
+@media (max-width: 640px) { section.block { padding: 52px 0; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.25rem; } .fixcard { padding: 26px 22px 24px 84px; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-top: 3px solid var(--copper); } .callbar .btn { width: 100%; } body { padding-bottom: 84px; } }
-@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+/* phones: the pipe wall fills a lit window across the top of the hero, then the slate base carries the text */
+@media (max-width: 760px) {
+  .hero { --lx: 50%; --ly: 130px; min-height: calc(100svh - 156px); }
+  .hero-photo { inset: 0 0 auto 0; height: 270px; -webkit-mask-image: none; mask-image: none; }
+  .hero-light { background: radial-gradient(circle at var(--lx) var(--ly), rgba(255,196,140,.1) 0, rgba(var(--base),0) 110px, rgba(var(--base),.25) 220px, rgba(var(--base),.5) 380px); }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--base),0) 0, rgba(var(--base),.05) 130px, rgba(var(--base),.7) 190px, rgba(var(--base),.95) 236px, rgb(var(--base)) 270px); }
+  .hero-in { padding: 140px 24px 30px; }
+  .stamp { font-size: .95rem; white-space: nowrap; margin-bottom: 16px; }
+  h1 { font-size: min(13.6vw, 4.6rem); line-height: .92; margin-bottom: 22px; }
+  .logo { font-size: 1.15rem; gap: 8px; } .logo svg { width: 28px; height: 28px; }
+  .hdr .btn { padding: 0 18px; }
+  h1 .br { display: none; }
+  .hero .btn-big { min-height: 62px; font-size: 1.2rem; }
+  .hero-foot { grid-template-columns: 1fr; gap: 14px; padding-top: 30px; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } h1 .w { animation: none; } .hero-photo { transform: scale(1.05); will-change: auto; } }
+/*fx-start*/
+button.btn { cursor: pointer; }
+.btn:focus-visible, summary:focus-visible, .phone:focus-visible, .logo:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.contact :focus-visible { outline-color: #fff; }
+#qdlg { border: 0; padding: 0; width: min(560px, 94vw); max-height: 92vh; max-height: 92dvh; border-radius: 26px; background: var(--paper); color: var(--ink); font-family: var(--body); line-height: 1.5; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#qdlg[open] { display: flex; flex-direction: column; }
+#qdlg::backdrop { background: rgba(8,10,14,.68); }
+body.q-lock { overflow: hidden; }
+#qdlg .q-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 2px solid var(--line); background: #fff; }
+#qdlg .q-head h2 { margin: 0; font-size: 1.7rem; line-height: 1.1; }
+#qdlg .q-x { font: inherit; font-size: 1.8rem; line-height: 1; width: 48px; height: 48px; border-radius: 50%; border: 3px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; flex: none; }
+#qdlg .q-x:hover { border-color: var(--teal); }
+#qdlg :is(.q-x, input, select, textarea, button, a):focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+#qdlg .q-body { overflow-y: auto; overscroll-behavior: contain; padding: 18px 20px 22px; }
+#qdlg .q-alt { margin: 0 0 16px; font-size: 1.05rem; color: var(--muted); }
+#qdlg .q-alt a { font-weight: 800; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; }
+#qdlg .f { margin: 0 0 14px; }
+#qdlg label { display: block; font-weight: 800; margin: 0 0 4px; }
+#qdlg .opt { font-weight: 600; color: var(--muted); }
+#qdlg input, #qdlg select, #qdlg textarea { display: block; width: 100%; font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--field); border-radius: 12px; padding: 10px 14px; min-height: 52px; }
+#qdlg textarea { min-height: 84px; resize: vertical; }
+#qdlg [aria-invalid="true"] { border-color: #A3261B; border-width: 3px; }
+#qdlg .err { display: none; margin: 6px 0 0; color: #A3261B; font-weight: 800; font-size: 1rem; }
+#qdlg .bad .err { display: block; }
+#qdlg .q-send { width: 100%; font-size: 1.2rem; min-height: 58px; }
+#qdlg .q-send[disabled] { opacity: .7; cursor: wait; }
+#qdlg .q-msg { display: none; margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--teal); background: var(--sand); border-radius: 0 12px 12px 0; font-weight: 600; }
+#qdlg .q-msg.show { display: block; }
+.callbar .btn-q { flex: none; padding: 0 20px; }
+.copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: -8px 0 22px; }
+.copy-row[hidden] { display: none; }
+.copy-btn { font: inherit; font-weight: 800; font-size: 1rem; min-height: 44px; padding: 0 18px; border-radius: 10px; border: 2px solid #fff; background: transparent; color: #fff; cursor: pointer; }
+.copy-btn:hover { background: rgba(255,255,255,.14); }
+.copy-msg { font-weight: 800; font-size: 1.05rem; color: #fff; }
+@media (max-width: 640px) { #qdlg { width: 100vw; max-width: 100vw; height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; border-radius: 0; } .callbar[data-q] { display: flex; gap: 10px; } .callbar[data-q] .btn:first-child { flex: 1; min-width: 0; padding: 0 12px; font-size: 1.1rem; } .callbar[data-q] .btn-q { width: auto; flex: none; } }
+/*fx-end*/
 /*rp-start*/
-#rpdlg { --bg: #FBF5EA; --card: #FFFFFF; --ink: #17303A; --muted: #4B5F67; --line: #E3D6BD; --ac: #0F4C5C; --acink: #FFFFFF; --star: #C8702A; --rbg: #F1E7D3; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg { --bg: var(--paper); --card: #FFFFFF; --ink: #13233A; --muted: #4A5A6C; --line: #D5DEE8; --ac: var(--teal); --acink: #FFFFFF; --star: #C8702A; --rbg: var(--sand); border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
 #rpdlg[open] { display: flex; flex-direction: column; }
 #rpdlg::backdrop { background: rgba(8,10,14,.68); }
 body.rp-lock { overflow: hidden; }
@@ -125,12 +192,13 @@ body.rp-lock { overflow: hidden; }
 #rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
 #rpdlg .rp-foot a { color: var(--ac); }
 [data-rp] { cursor: pointer; }
-[data-rp]:focus-visible { outline: 3px solid #0F4C5C; outline-offset: 3px; }
+[data-rp]:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
 .rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
-.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--slab); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #0F4C5C; background: #0F4C5C; color: #FFFFFF; cursor: pointer; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--slab); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid var(--teal); background: var(--teal); color: #FFFFFF; cursor: pointer; }
 .rp-btn:hover { filter: brightness(1.1); }
 @media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
-/*rp-end*/</style>
+/*rp-end*/[data-q][hidden] { display: none !important; }
+</style>
 </head>
 <body>
 <div class="draft">Draft design made for Zirpoli Plumbing. Not published.</div>
@@ -139,19 +207,20 @@ body.rp-lock { overflow: hidden; }
   <a class="btn" href="tel:+17168297224"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call <span class="hide-m">(716) 829-7224</span></a>
 </div></header>
 <main id="top">
-<section class="hero"><div class="wrap hero-grid">
-  <div>
-    <h1>Honest plumbing from a licensed master plumber.</h1>
-    <p class="lead">Zirpoli Plumbing keeps Buffalo and the southtowns running, at a fair price and on a schedule that works for you.</p>
-    <ul class="checks">
-      <li><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span>Licensed master plumber</li>
-      <li><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span>Fully insured</li>
-      <li><span class="tick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span>Homes and businesses</li>
-    </ul>
-    <div class="actions"><a class="btn btn-big" href="tel:+17168297224">Call (716) 829-7224</a><a class="btn btn-big btn-line" href="#fix">See what we fix</a></div>
+<section class="hero">
+  <div class="hero-photo" aria-hidden="true"><img src="images/hero.jpg" width="1600" height="1200" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero-light" aria-hidden="true"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="stamp"><b>4.8 <i aria-hidden="true">&#9733;</i></b> from 13 Google reviews</p>
+    <h1><span class="w" style="--i:0">Licensed</span><span class="br"></span> <span class="w" style="--i:1">master</span> <span class="w" style="--i:2">plumber</span><span class="br"></span> <span class="w" style="--i:3">in</span> <span class="w" style="--i:4">Buffalo.</span></h1>
+    <div class="actions"><a class="btn btn-big" href="tel:+17168297224">Call (716) 829-7224</a><a class="btn btn-big btn-line" href="#contact" data-q>Get a quote</a></div>
+    <div class="hero-foot">
+      <p>Drains, sewer lines, water lines and hot water tanks, for homes and businesses. Fully insured.</p>
+      <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>99 Mariemont Ave, Buffalo. Serving Buffalo and the southtowns.</span></p>
+    </div>
   </div>
-  <div class="arch"><div class="arch-img" role="img" aria-label="Pipes and fittings on a brick wall"></div><div class="stamp"><div><b>4.8</b><span>on Google</span></div></div></div>
-</div></section>
+</section>
 <svg class="pipe" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23h300q23 0 23 23M323 23V0M323 23h120a12 12 0 0 1 12 12v0M455 23h330M785 23q-23 0-23-23M785 23h415" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" opacity=".9"/><circle cx="600" cy="23" r="15" fill="#FBF5EA" stroke="currentColor" stroke-width="6"/><path d="M600 8v30M585 23h30" stroke="currentColor" stroke-width="5"/></svg>
 <section class="block" id="fix"><div class="wrap">
   <h2>What we fix</h2>
@@ -183,11 +252,12 @@ body.rp-lock { overflow: hidden; }
   <details><summary>Do you work on homes and businesses?</summary><div class="ans"><p>Yes. We do residential and commercial plumbing in Buffalo and the surrounding southtowns.</p></div></details>
   <details><summary>How do I get a quote?</summary><div class="ans"><p>Call (716) 829-7224 to schedule an appointment or get a quote. Rates are negotiable for custom work.</p></div></details>
 </div></section>
-<section class="block contact"><div class="wrap contact-grid">
+<section class="block contact" id="contact"><div class="wrap contact-grid">
   <div>
     <h2>Need a plumber?</h2>
     <p>Call to schedule an appointment or get a quote.</p>
     <a class="phone" href="tel:+17168297224">(716) 829-7224</a>
+    <div class="copy-row" id="copyrow" hidden><button type="button" class="copy-btn" id="copybtn">Copy number</button><span class="copy-msg" id="copymsg" role="status"></span></div>
     <div class="actions"><a class="btn btn-big" href="tel:+17168297224">Call now</a></div>
   </div>
   <div class="info"><h3>Zirpoli Plumbing</h3><ul>
@@ -199,7 +269,108 @@ body.rp-lock { overflow: hidden; }
 </div></section>
 </main>
 <footer><div class="wrap">&copy; 2026 Zirpoli Plumbing. 99 Mariemont Ave, Buffalo, NY 14220. (716) 829-7224</div></footer>
-<div class="callbar"><a class="btn btn-big" href="tel:+17168297224">Call (716) 829-7224</a></div>
+<div class="callbar"><a class="btn btn-big" href="tel:+17168297224">Call (716) 829-7224</a><button type="button" class="btn btn-big btn-line btn-q" data-q hidden>Quote</button></div>
+<!--fx-start-->
+<dialog id="qdlg" aria-labelledby="qh">
+  <div class="q-head"><h2 id="qh">Get a quote</h2><button type="button" class="q-x" id="qx" aria-label="Close quote form">&times;</button></div>
+  <div class="q-body">
+    <p class="q-alt">Prefer to call? <a href="tel:+17168297224">(716) 829-7224</a></p>
+    <form id="qform" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="5a6672cf-c2f4-45e3-9a10-6afd53822abf">
+      <input type="hidden" name="subject" value="New quote request from the Zirpoli Plumbing website">
+      <div class="f"><label for="qn">Your name</label><input id="qn" name="name" autocomplete="name" required aria-describedby="qne"><p class="err" id="qne">Please add your name.</p></div>
+      <div class="f"><label for="qp">Phone</label><input id="qp" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="qpe"><p class="err" id="qpe">Please add a phone number.</p></div>
+      <div class="f"><label for="qs">What do you need?</label><select id="qs" name="service" required aria-describedby="qse"><option value="">Choose one</option><option>Drain unclogging and repair</option><option>Water lines installed</option><option>Sewer cleaning and repair</option><option>Hot water tank replacement</option><option>Something else</option></select><p class="err" id="qse">Please choose what you need.</p></div>
+      <div class="f"><label for="qm">Message <span class="opt">(optional)</span></label><textarea id="qm" name="message" autocomplete="off"></textarea></div>
+      <button class="btn q-send" type="submit">Send request</button>
+      <div class="q-msg" id="qmsg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</dialog>
+<script>
+(function () {
+  var dlg = document.getElementById('qdlg'), f = document.getElementById('qform'), msg = document.getElementById('qmsg'), opener = null;
+  var PHONE = '(716) 829-7224';
+  if (dlg && dlg.showModal) {
+    document.querySelectorAll('[data-q]').forEach(function (b) {
+      b.hidden = false;
+      b.addEventListener('click', function () { opener = b; msg.className = 'q-msg'; msg.textContent = ''; dlg.showModal(); document.body.classList.add('q-lock'); dlg.querySelector('.q-body').scrollTop = 0; });
+    });
+    var cb = document.querySelector('.callbar'); if (cb) cb.setAttribute('data-q', '');
+  }
+  document.getElementById('qx').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('close', function () { document.body.classList.remove('q-lock'); if (opener && opener.focus) opener.focus(); });
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ok = true, first = null;
+    f.querySelectorAll('[required]').forEach(function (el) {
+      var box = el.closest('.f'), bad = !el.value.trim();
+      box.classList.toggle('bad', bad);
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      if (bad) { ok = false; if (!first) first = el; }
+    });
+    if (!ok) { first.focus(); return; }
+    var go = f.querySelector('.q-send'); go.disabled = true;
+    function done(t, good) { go.disabled = false; msg.textContent = t; msg.className = 'q-msg show'; if (good) { f.reset(); } }
+    fetch(f.action, { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (d) {
+      done(d.success ? 'Thanks! Your request was sent.' : 'Something went wrong. Please call ' + PHONE + '.', d.success);
+    }).catch(function () { done('Something went wrong. Please call ' + PHONE + '.', false); });
+  });
+  function clearBad(e) { var box = e.target.closest('.f'); if (box && e.target.value.trim()) { box.classList.remove('bad'); e.target.setAttribute('aria-invalid', 'false'); } }
+  f.addEventListener('input', clearBad); f.addEventListener('change', clearBad);
+
+  var row = document.getElementById('copyrow'), cbtn = document.getElementById('copybtn'), cmsg = document.getElementById('copymsg'), t;
+  if (row && window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    row.hidden = false;
+    var say = function (x) { cmsg.textContent = x; clearTimeout(t); t = setTimeout(function () { cmsg.textContent = ''; }, 5000); };
+    var fallback = function () {
+      var ta = document.createElement('textarea'); ta.value = PHONE; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px;top:0'; document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (er) {} document.body.removeChild(ta); return ok;
+    };
+    var viaFallback = function () { if (fallback()) { say('Number copied'); } else { say('Select and copy: ' + PHONE); } };
+    cbtn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(PHONE).then(function () { say('Number copied'); }, viaFallback); }
+      else { viaFallback(); }
+    });
+  }
+})();
+</script>
+<!--fx-end-->
+<script>
+/* Hero: a work light follows the mouse across the pipe wall and the photo drifts; on phones the light follows touch and sweeps as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero'), dlg = document.getElementById('qdlg');
+  hero.querySelectorAll('[data-q]').forEach(function (a) { a.addEventListener('click', function (e) { if (dlg && dlg.showModal) e.preventDefault(); }); });
+  if (!window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cur = { x: .3, y: .3, z: 0, lx: -1, ly: -1 }, to = { x: 0, y: 0, z: 0, lx: -1, ly: -1 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function rest() { var w = hero.offsetWidth; to.lx = w > 760 ? w * .8 : w * .5; to.ly = w > 760 ? hero.offsetHeight * .46 : 130; }
+  function frame() {
+    if (cur.lx < 0) { cur.lx = to.lx; cur.ly = to.ly; }
+    cur.x += (to.x - cur.x) * .06; cur.y += (to.y - cur.y) * .06; cur.z += (to.z - cur.z) * .08; cur.lx += (to.lx - cur.lx) * .1; cur.ly += (to.ly - cur.ly) * .1;
+    hero.style.setProperty('--px', cur.x.toFixed(3)); hero.style.setProperty('--py', cur.y.toFixed(3)); hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    hero.style.setProperty('--lx', cur.lx.toFixed(1) + 'px'); hero.style.setProperty('--ly', cur.ly.toFixed(1) + 'px');
+    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) + (Math.abs(to.lx - cur.lx) + Math.abs(to.ly - cur.ly)) / 100 > .003;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); to.lx = x - r.left; to.ly = y - r.top; go(); }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; rest(); go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; rest(); go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) { to.lx = hero.offsetWidth * (.5 + to.z * .9); } go();
+  }, { passive: true });
+  addEventListener('resize', function () { rest(); go(); });
+  rest(); go();
+})();
+</script>
 <!--rp-start-->
 <dialog id="rpdlg" aria-labelledby="rph">
   <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>

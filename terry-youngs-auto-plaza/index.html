@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#12355B">
+<meta name="theme-color" content="#0B2440">
+<link rel="icon" href="data:,">
 <title>Terry Young's Auto Plaza | Orchard Park Auto Repair</title>
 <meta name="description" content="Family-owned auto repair in Orchard Park, NY. Maintenance, state inspections, brakes, tires and towing for all makes. Call (716) 662-3160.">
 <link rel="canonical" href="https://mariofiorella17.github.io/wny-site-demos/terry-youngs-auto-plaza/">
@@ -15,10 +16,21 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="images/hero-engine-800.jpg" media="(max-width: 800px)">
+<link rel="preload" as="image" href="images/hero-engine-1800.jpg" media="(min-width: 801px)">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Terry Young's Auto Plaza",
+  "telephone": "+1-716-662-3160",
+  "address": { "@type": "PostalAddress", "streetAddress": "4144 N Buffalo Rd", "addressLocality": "Orchard Park", "addressRegion": "NY", "postalCode": "14127", "addressCountry": "US" }
+}
+</script>
 <script>document.documentElement.className += " js";</script>
 <style>
-:root { --blue: #12355B; --blue2: #0B2440; --bluelt: #2B5C91; --paper: #F4F6F8; --paper2: #E4E9EF; --card: #FFFFFF; --ink: #142233; --muted: #536173; --line: #D2DAE3; --orange: #F26B1D; --orange2: #B84A0B; --amber: #FFB000; --display: "Oswald", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "Rubik", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --blue: #12355B; --blue2: #0B2440; --bluelt: #2B5C91; --paper: #F4F6F8; --paper2: #E4E9EF; --card: #FFFFFF; --ink: #142233; --muted: #536173; --line: #D2DAE3; --orange: #F26B1D; --orange2: #B84A0B; --amber: #FFB000; --display: "Oswald", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "Rubik", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --card-rgb: 255,255,255; --blue2-rgb: 11,36,64; --amber-rgb: 255,176,0; --blue-rgb: 18,53,91; --on-dark-nav: #E3EAF2; --on-dark: #D5DFEA; --panel: #0F1B2A; --panel-line: #22344A; --lamp-bg: #14243A; --lamp-ink: #8FA3BA; --on-dark2: #C9D6E6; --lamp-line-hover: #3A5574; --lamp-on-bg: #1C2C42; --on-dark3: #A9BBD0; --orange3: #7A3208; --field: #76828F; --msg: #FFF0E6; --msg-line: #F7C6A6; --shade-mid: .5; --shade-far: .28; }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--paper); overflow-x: hidden; }
@@ -28,10 +40,10 @@ h1, h2, h3 { font-family: var(--display); text-transform: uppercase; font-weight
 .ic { width: 1.25em; height: 1.25em; flex: none; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--blue); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 99; }
 .skip:focus { left: 12px; }
-a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; box-shadow: 0 0 0 3px var(--blue2); }
 .draft { background: var(--blue2); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
 
-.hdr { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); border-bottom: 4px solid var(--orange); }
+.hdr { position: sticky; top: 0; z-index: 30; background: rgba(var(--card-rgb),.96); backdrop-filter: blur(10px); border-bottom: 4px solid var(--orange); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--blue); }
 .logo svg { width: 46px; height: 46px; flex: none; }
@@ -48,30 +60,36 @@ nav.links a:hover { color: var(--orange2); }
 .btn-line:hover { background: #fff; color: var(--blue); }
 .btn-blue { background: var(--blue); border-color: var(--blue); box-shadow: 0 5px 0 var(--blue2); }
 
-.hero { background: linear-gradient(160deg, var(--blue) 0%, var(--blue2) 100%); color: #fff; padding: 56px 0 0; overflow: hidden; position: relative; }
-.hero-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
-.hero-grid > * { min-width: 0; }
-.fam { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.1); border: 2px solid rgba(255,255,255,.2); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 600; margin: 0 0 22px; }
-.fam i { width: 12px; height: 12px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px rgba(255,176,0,.25); }
-h1 { font-size: clamp(3rem, 6.8vw, 5.3rem); line-height: .95; margin: 0 0 22px; }
-h1 span { color: var(--amber); }
-.lead { font-size: 1.28rem; color: #C9D6E6; max-width: 30em; margin: 0 0 30px; }
+/* first screen: one deep navy, a huge headline, and a work light that sweeps over the engine with the pointer, touch or scroll */
+.hdr.dark { background: var(--blue2); backdrop-filter: none; border-bottom: 1px solid rgba(var(--card-rgb),.12); }
+.hdr.dark .logo { color: #fff; }
+.hdr.dark .logo small { color: var(--amber); }
+.hdr.dark nav.links a { color: var(--on-dark-nav); }
+.hdr.dark nav.links a:hover { color: var(--amber); }
+.hdr.dark .btn { color: var(--blue2); }
+.hero { --px: 0; --py: 0; --zoom: 0; --lx: 72%; --ly: 44%; position: relative; overflow: hidden; isolation: isolate; background: var(--blue2); color: #fff; min-height: calc(100svh - 122px); display: flex; }
+.hero-photo { position: absolute; inset: 0 0 0 34%; z-index: -2; -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%); mask-image: linear-gradient(90deg, transparent, #000 34%); transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -10px), 0) scale(calc(1.07 + var(--zoom) * .08)); will-change: transform; }
+.hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 62% 28%; }
+.hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(var(--blue2-rgb),.97) 0%, rgba(var(--blue2-rgb),.92) 42%, rgba(var(--blue2-rgb),var(--shade-mid)) 66%, rgba(var(--blue2-rgb),var(--shade-far)) 80%), radial-gradient(circle 22rem at var(--lx) var(--ly), rgba(var(--blue2-rgb),.05), rgba(var(--blue2-rgb),.4) 45%, rgba(var(--blue2-rgb),.78) 100%), linear-gradient(0deg, rgba(var(--blue2-rgb),.85), rgba(var(--blue2-rgb),0) 34%); }
+.hero-lamp { position: absolute; inset: 0; z-index: -1; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(circle 20rem at var(--lx) var(--ly), rgba(255,186,102,.24), rgba(255,186,102,.08) 45%, rgba(255,186,102,0) 75%); }
+.hero-in { width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(26px, 5.5vh, 60px) 40px 34px; display: flex; flex-direction: column; align-items: flex-start; }
+.fam { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--blue2-rgb),.6); border: 2px solid rgba(var(--card-rgb),.22); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 600; margin: 0 0 clamp(16px, 3vh, 28px); }
+.fam i { width: 12px; height: 12px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px rgba(var(--amber-rgb),.25); }
+h1 { font-size: clamp(4rem, 9.6vw, 8.8rem); line-height: .9; letter-spacing: -.005em; margin: 0 0 clamp(24px, 4.5vh, 44px); color: #fff; max-width: 9.6em; transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
+h1 .w { display: inline-block; overflow: hidden; padding: .05em .02em .03em; margin: -.05em -.02em -.03em; vertical-align: top; }
+h1 .w > span { display: inline-block; animation: rise .85s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 75ms); }
+h1 .rule { display: block; width: 1.4em; height: .09em; margin-top: .16em; background: var(--orange); transform-origin: left; animation: draw .7s .45s cubic-bezier(.2,.75,.2,1) both; }
+@keyframes rise { from { transform: translateY(105%); } }
+@keyframes draw { from { transform: scaleX(0); } }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.where { display: flex; align-items: flex-start; gap: 10px; margin: 24px 0 56px; font-size: 1.08rem; color: #C9D6E6; }
+.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
+.hero .btn-call { color: var(--blue2); }
+.btn-wo { background: rgba(var(--blue2-rgb),.8); color: #fff; border-color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.35); }
+.btn-wo:hover { background: #fff; color: var(--blue2); box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+.hero-foot { margin-top: auto; padding-top: 34px; width: 100%; max-width: 880px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; }
+.hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(var(--card-rgb),.2); font-size: 1.05rem; line-height: 1.5; color: var(--on-dark); }
+.where { display: flex; align-items: flex-start; gap: 10px; }
 .where .ic { color: var(--amber); margin-top: 3px; }
-.truck { position: relative; align-self: end; padding-top: 20px; width: 100%; max-width: 640px; justify-self: center; }
-.truck svg { display: block; width: 100%; height: auto; }
-.truck .wheel { transform-box: fill-box; transform-origin: center; animation: spin 1s linear infinite; }
-.truck .road { animation: road .8s linear infinite; }
-.truck .beacon { animation: beacon 1s steps(2) infinite; }
-.truck .bob { animation: bob .5s ease-in-out infinite alternate; }
-@keyframes spin { to { transform: rotate(360deg); } }
-@keyframes road { to { transform: translateX(-80px); } }
-@keyframes beacon { 0% { opacity: 1; } 100% { opacity: .2; } }
-@keyframes bob { to { transform: translateY(-2px); } }
-.note { position: relative; margin: 0 0 18px auto; background: #fff; color: var(--ink); border-radius: 14px; padding: 14px 18px; max-width: 250px; box-shadow: 0 16px 34px rgba(0,0,0,.3); border-left: 6px solid var(--orange); transform: rotate(2deg); }
-.note p { margin: 0 0 4px; font-family: var(--display); font-weight: 700; font-size: 1.35rem; line-height: 1.1; text-transform: uppercase; }
-.note span { font-size: .88rem; color: var(--muted); font-weight: 500; }
 
 .strip { overflow: hidden; background: var(--orange); padding: 14px 0; }
 .track { display: flex; gap: 40px; width: max-content; animation: slide 32s linear infinite; font-family: var(--display); font-weight: 700; font-size: 1.4rem; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #fff; }
@@ -86,12 +104,12 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; co
 /* dash picker */
 .dash { background: #fff; border-block: 2px solid var(--line); }
 .dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: stretch; }
-.panel { background: #0F1B2A; border-radius: 26px; padding: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; box-shadow: inset 0 0 0 3px #22344A, 0 20px 40px rgba(18,53,91,.2); }
-.lamp { font: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 120px; border-radius: 16px; border: 2px solid #22344A; background: #14243A; color: #6E8299; cursor: pointer; font-weight: 600; font-size: 1rem; transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.panel { background: var(--panel); border-radius: 26px; padding: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; box-shadow: inset 0 0 0 3px var(--panel-line), 0 20px 40px rgba(var(--blue-rgb),.2); }
+.lamp { font: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 120px; border-radius: 16px; border: 2px solid var(--panel-line); background: var(--lamp-bg); color: var(--lamp-ink); cursor: pointer; font-weight: 600; font-size: 1rem; transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease; }
 .lamp svg { width: 56px; height: 56px; }
-.lamp:hover { color: #C9D6E6; border-color: #3A5574; }
-.lamp[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); background: #1C2C42; box-shadow: 0 0 24px rgba(255,176,0,.35); }
-.lamp[aria-pressed="true"] svg { filter: drop-shadow(0 0 6px rgba(255,176,0,.7)); }
+.lamp:hover { color: var(--on-dark2); border-color: var(--lamp-line-hover); }
+.lamp[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); background: var(--lamp-on-bg); box-shadow: 0 0 24px rgba(var(--amber-rgb),.35); }
+.lamp[aria-pressed="true"] svg { filter: drop-shadow(0 0 6px rgba(var(--amber-rgb),.7)); }
 .readout { background: var(--paper); border: 2px solid var(--line); border-radius: 26px; padding: 30px; display: flex; flex-direction: column; justify-content: center; }
 .readout small { font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--orange2); font-size: .82rem; }
 .readout h3 { margin: 6px 0 10px; font-size: 2.2rem; line-height: 1; color: var(--blue); }
@@ -100,7 +118,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; co
 .svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 28px 26px; position: relative; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
 .card::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--c, var(--orange)); }
-.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(18,53,91,.14); }
+.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(var(--blue-rgb),.14); }
 .card .ico { width: 56px; height: 56px; border-radius: 14px; background: var(--paper2); color: var(--blue); display: grid; place-items: center; margin: 0 0 16px; }
 .card .ico .ic { width: 30px; height: 30px; }
 .card h3 { margin: 0 0 6px; font-size: 1.7rem; line-height: 1.05; color: var(--blue); }
@@ -109,15 +127,15 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; co
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
 .stat { background: var(--blue); color: #fff; border-radius: 20px; padding: 24px 26px; }
 .stat b { display: block; font-family: var(--display); font-weight: 700; font-size: 3rem; line-height: 1; color: var(--amber); text-transform: uppercase; }
-.stat span { font-size: 1.08rem; color: #C9D6E6; }
+.stat span { font-size: 1.08rem; color: var(--on-dark2); }
 
 .reviews { background: var(--blue); color: #fff; }
-.reviews h2 { color: #fff; } .reviews .sub { color: #C9D6E6; }
+.reviews h2 { color: #fff; } .reviews .sub { color: var(--on-dark2); }
 .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.q { background: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.16); border-radius: 22px; padding: 28px 26px; }
+.q { background: rgba(var(--card-rgb),.07); border: 2px solid rgba(var(--card-rgb),.16); border-radius: 22px; padding: 28px 26px; }
 .q h3 { margin: 0 0 10px; font-size: 1.5rem; color: var(--amber); }
 .q p { margin: 0 0 14px; font-size: 1.12rem; line-height: 1.55; }
-.q span { color: #A9BBD0; font-size: .98rem; }
+.q span { color: var(--on-dark3); font-size: .98rem; }
 
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 14px; }
 .step { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 34px 26px 26px; }
@@ -140,23 +158,28 @@ details[open] summary::after { content: "\2212"; }
 .cgrid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 48px; align-items: start; }
 .contact p.lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 8px; }
 .phone { display: inline-block; font-family: var(--display); font-weight: 700; font-size: clamp(2.8rem, 6vw, 4rem); color: var(--blue); text-decoration: none; margin: 0 0 18px; }
-.tow { display: flex; gap: 14px; align-items: center; background: var(--orange); color: #fff; border-radius: 18px; padding: 18px 20px; margin: 0 0 14px; font-weight: 600; font-size: 1.1rem; }
+.tow { display: flex; gap: 14px; align-items: center; background: var(--orange2); color: #fff; border-radius: 18px; padding: 18px 20px; margin: 0 0 14px; font-weight: 600; font-size: 1.1rem; }
 .tow svg { width: 44px; height: 44px; flex: none; }
 .loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 18px 20px; }
 .loc h3 { margin: 0 0 2px; font-size: 1.4rem; color: var(--blue); }
 .loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
-.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: 0 22px 50px rgba(18,53,91,.12); border-top: 8px solid var(--orange); }
+.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; background: var(--orange2); border-color: var(--orange2); box-shadow: 0 5px 0 var(--orange3); }
+.loc .btn:hover { box-shadow: 0 3px 0 var(--orange3); }
+.form { background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--blue-rgb),.12); border-top: 8px solid var(--orange); }
 .form h3 { margin: 0 0 4px; font-size: 2rem; color: var(--blue); }
 .form > p { margin: 0; color: var(--muted); }
 .form label { display: block; font-weight: 600; margin: 16px 0 6px; }
-.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 10px; }
+.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--field); border-radius: 10px; }
+.form ::placeholder { color: var(--muted); opacity: 1; }
 .form textarea { min-height: 110px; resize: vertical; }
 .form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--orange); background: #fff; }
 .form .btn { width: 100%; margin-top: 22px; }
-.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 10px; background: #FFF0E6; border: 2px solid #F7C6A6; font-size: 1.05rem; }
+.form blockquote { margin: 22px 0 0; padding: 14px 16px; background: var(--paper); border-left: 6px solid var(--orange); border-radius: 10px; }
+.form blockquote p { margin: 0 0 2px; font-weight: 500; }
+.form cite { font-style: normal; color: var(--muted); font-size: .98rem; }
+.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 10px; background: var(--msg); border: 2px solid var(--msg-line); font-size: 1.05rem; }
 
-footer { background: var(--blue2); color: #A9BBD0; padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
+footer { background: var(--blue2); color: var(--on-dark3); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
 footer a { color: #fff; }
 .callbar { display: none; }
 .js .rev { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
@@ -164,41 +187,62 @@ footer a { color: #fff; }
 
 @media (max-width: 1080px) { nav.links { display: none; } }
 @media (max-width: 1020px) {
-  .hero-grid, .dgrid, .cgrid { grid-template-columns: 1fr; gap: 36px; }
-  .where { margin-bottom: 10px; }
+  .dgrid, .cgrid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-photo { left: 0; -webkit-mask-image: none; mask-image: none; }
+  .hero-photo img { object-position: 64% 22%; }
+  .hero { --lx: 70%; --ly: 42%; }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--blue2-rgb),.55), rgba(var(--blue2-rgb),.4) 45%, rgba(var(--blue2-rgb),.8)), radial-gradient(circle 15rem at var(--lx) var(--ly), rgba(var(--blue2-rgb),0), rgba(var(--blue2-rgb),.7) 100%); }
+  .hero-lamp { background: radial-gradient(circle 13rem at var(--lx) var(--ly), rgba(255,186,102,.3), rgba(255,186,102,.08) 50%, rgba(255,186,102,0) 80%); }
   .svc, .quotes { grid-template-columns: 1fr 1fr; }
   .steps, .stats { grid-template-columns: 1fr; gap: 34px 18px; } .stats { gap: 14px; }
 }
 @media (max-width: 640px) {
   html { font-size: 106.25%; }
   section.block { padding: 56px 0; }
-  .hero { padding-top: 30px; }
+  .hero { min-height: calc(100svh - 146px); }
+  .hero-in { padding: 20px 24px 30px; }
+  .fam { font-size: .9rem; padding: 6px 14px 6px 10px; white-space: nowrap; }
+  h1 { font-size: min(17vw, 5.4rem); }
+  .hero .btn-big { min-height: 62px; }
+  .hero-foot { grid-template-columns: 1fr; gap: 14px; padding-top: 28px; }
   .hide-m { display: none; }
-  .logo b { font-size: 1.25rem; } .logo svg { width: 40px; height: 40px; }
+  .logo b { font-size: 1.2rem; white-space: nowrap; } .logo svg { width: 40px; height: 40px; } .logo { gap: 10px; }
+  .hdr .bar > .btn { padding: 0 18px; }
   .actions .btn { width: 100%; }
   .svc, .quotes { grid-template-columns: 1fr; }
   .panel { padding: 16px; gap: 8px; } .lamp { min-height: 100px; font-size: .92rem; } .lamp svg { width: 36px; height: 36px; }
   .readout { padding: 22px; } .readout .btn { width: 100%; }
-  .note { position: relative; transform: none; margin: 0 auto 14px; }
   .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
   .form { padding: 24px 20px; }
-  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.97); border-top: 2px solid var(--line); }
-  .callbar .btn { width: 100%; }
-  body { padding-bottom: 86px; }
+  .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--card-rgb),.97); border-top: 2px solid var(--line); }
+  .callbar .btn { flex: 1; min-width: 0; padding: 0 12px; }
+  .callbar { transition: transform .25s ease, visibility .25s; }
+  .callbar.off { transform: translateY(100%); visibility: hidden; }
+  .form { scroll-margin-top: 122px; }
+  html { scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  footer { padding-bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
+  .quotes { display: flex; gap: 14px; margin: 0 -24px; padding: 0 24px; scroll-padding: 0 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .quotes::-webkit-scrollbar { display: none; }
+  .quotes:focus-visible { outline: 3px solid var(--amber); outline-offset: 5px; }
+  .q { flex: 0 0 86%; scroll-snap-align: start; }
+  .js .quotes .q { opacity: 1; transform: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, .truck .wheel, .truck .road, .truck .beacon, .truck .bob { animation: none; }
+  .track, h1 .w > span, h1 .rule { animation: none; }
+  .hero-photo { transform: scale(1.07); will-change: auto; }
   .js .rev { opacity: 1; transform: none; transition: none; }
-  .btn, .lamp, .card { transition: none; }
+  .btn, .lamp, .card, .callbar { transition: none; }
 }
+/* logo mark uses the color variables */
+.logo svg [fill="#12355B"] { fill: var(--blue); } .logo svg [stroke="#F26B1D"] { stroke: var(--orange); }
 </style>
 </head>
 <body>
 <a class="skip" href="#dash">Skip to what your car needs</a>
 <div class="draft">Draft design made for Terry Young&rsquo;s Auto Plaza. Not published.</div>
 
-<header class="hdr"><div class="wrap bar">
+<header class="hdr dark"><div class="wrap bar">
   <a class="logo" href="#top">
     <svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="10" fill="#12355B"/><text x="23" y="30" text-anchor="middle" font-family="Oswald, Arial Narrow, sans-serif" font-weight="700" font-size="20" fill="#fff">TY</text><path d="M8 37h30" stroke="#F26B1D" stroke-width="4" stroke-linecap="round"/></svg>
     <span><b>Terry Young&rsquo;s</b><small>Auto Plaza</small></span>
@@ -209,41 +253,23 @@ footer a { color: #fff; }
 
 <main id="top">
 
-<section class="hero"><div class="wrap hero-grid">
-  <div>
-    <p class="fam"><i aria-hidden="true"></i>Family owned and operated &middot; Orchard Park</p>
-    <h1>Honest repairs. <span>All makes and models.</span></h1>
-    <p class="lead">Routine maintenance and repairs, New York State inspections, brakes, tires and towing, from a family owned shop on North Buffalo Road.</p>
+<section class="hero">
+  <div class="hero-photo" aria-hidden="true"><picture><source media="(min-width: 801px)" srcset="images/hero-engine-1800.jpg"><img src="images/hero-engine-800.jpg" width="800" height="600" alt="" fetchpriority="high" decoding="async"></picture></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-lamp" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="fam"><i aria-hidden="true"></i>Family owned and operated</p>
+    <h1><span class="w"><span style="--i:0">Honest</span></span> <span class="w"><span style="--i:1">repairs</span></span> <span class="w"><span style="--i:2">in</span></span> <span class="w"><span style="--i:3">Orchard</span></span> <span class="w"><span style="--i:4">Park.</span></span><span class="rule" aria-hidden="true"></span></h1>
     <div class="actions">
-      <a class="btn btn-big" href="tel:+17166623160">Call (716) 662-3160</a>
-      <a class="btn btn-big btn-line" href="#dash">What does my car need?</a>
+      <a class="btn btn-big btn-call" href="tel:+17166623160">Call (716) 662-3160</a>
+      <a class="btn btn-big btn-wo" href="#eform">Request service</a>
     </div>
-    <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>4144 N Buffalo Rd, Orchard Park, NY 14127</span></p>
+    <div class="hero-foot">
+      <p>Maintenance and repairs for all makes and models, plus New York State inspections, brakes, tires and towing.</p>
+      <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>4144 N Buffalo Rd, Orchard Park, NY 14127</span></p>
+    </div>
   </div>
-  <div class="truck">
-    <div class="note"><p>&ldquo;Honest and thorough.&rdquo;</p><span>Customer review on Citysearch</span></div>
-    <svg viewBox="0 92 560 238" role="img" aria-label="A tow truck towing a car down the road">
-      <g class="road"><rect x="0" y="292" width="700" height="38" fill="#0A1C31"/><g fill="#FFB000"><rect x="0" y="308" width="40" height="6" rx="3"/><rect x="80" y="308" width="40" height="6" rx="3"/><rect x="160" y="308" width="40" height="6" rx="3"/><rect x="240" y="308" width="40" height="6" rx="3"/><rect x="320" y="308" width="40" height="6" rx="3"/><rect x="400" y="308" width="40" height="6" rx="3"/><rect x="480" y="308" width="40" height="6" rx="3"/><rect x="560" y="308" width="40" height="6" rx="3"/><rect x="640" y="308" width="40" height="6" rx="3"/></g></g>
-      <g class="bob">
-        <path d="M18 250l10-30c3-8 9-12 17-12h70c8 0 14 3 19 9l26 30v18H18z" fill="#D2DAE3"/>
-        <path d="M58 214h44l20 26H48z" fill="#8FB8DE"/>
-        <path d="M160 248l70-40" stroke="#536173" stroke-width="6" stroke-linecap="round"/>
-        <path d="M230 120h160v140H230z" fill="#F26B1D"/>
-        <path d="M230 150h160" stroke="#B84A0B" stroke-width="4"/>
-        <path d="M200 208l40-90h10l-30 90z" fill="#536173"/>
-        <path d="M390 120h70c16 0 26 8 32 22l26 58v60H390z" fill="#F26B1D"/>
-        <path d="M406 136h50c8 0 14 4 17 11l20 46h-87z" fill="#8FB8DE"/>
-        <rect x="420" y="104" width="44" height="14" rx="5" fill="#FFB000" class="beacon"/>
-        <rect x="270" y="176" width="90" height="34" rx="6" fill="#fff"/>
-        <text x="315" y="200" text-anchor="middle" font-family="Oswald, Arial Narrow, sans-serif" font-weight="700" font-size="18" fill="#12355B">TOWING</text>
-        <rect x="500" y="226" width="22" height="12" rx="3" fill="#FFE58A"/>
-      </g>
-      <g><circle class="wheel" cx="60" cy="268" r="24" fill="#142233"/><circle cx="60" cy="268" r="10" fill="#A9BBD0"/><path class="wheel" d="M60 248v40M40 268h40" stroke="#536173" stroke-width="3"/></g>
-      <g><circle class="wheel" cx="300" cy="268" r="26" fill="#142233"/><circle cx="300" cy="268" r="11" fill="#A9BBD0"/><path class="wheel" d="M300 246v44M278 268h44" stroke="#536173" stroke-width="3"/></g>
-      <g><circle class="wheel" cx="462" cy="268" r="26" fill="#142233"/><circle cx="462" cy="268" r="11" fill="#A9BBD0"/><path class="wheel" d="M462 246v44M440 268h44" stroke="#536173" stroke-width="3"/></g>
-    </svg>
-  </div>
-</div></section>
+</section>
 
 <div class="strip" aria-hidden="true"><div class="track"><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span></div></div>
 
@@ -289,7 +315,7 @@ footer a { color: #fff; }
 <section class="block reviews" id="reviews"><div class="wrap">
   <div class="rev"><h2>What customers say</h2>
   <p class="sub">From customer reviews on Citysearch.</p></div>
-  <div class="quotes">
+  <div class="quotes" role="group" aria-label="Customer reviews">
     <div class="q rev"><h3>Honest and thorough</h3><p>I&rsquo;ve been a customer for years!! &hellip; polite and explain what needs to be done. Their work is excellent and my car runs great.</p><span>Roberta S., Citysearch</span></div>
     <div class="q rev"><h3>Reliable</h3><p>I have never had to take my car back for them to repair their own work. &hellip; If it is an issue that is of an immediate nature they will get me in right away.</p><span>Rhonda B., Citysearch</span></div>
     <div class="q rev"><h3>Do now, do later</h3><p>He is honest about what needs to be done, approaches things in a logistical manner (do now, can be done later), which is worth it to us.</p><span>Citysearch reviewer from 14127</span></div>
@@ -332,6 +358,7 @@ footer a { color: #fff; }
     <label for="f-need">What does it need?</label>
     <select id="f-need" name="need"><option value="insp">State inspection</option><option value="brake">Brakes</option><option value="tire">Tires</option><option value="maint">Maintenance</option><option value="repair">Repair</option><option value="tow">Towing</option></select>
     <label for="f-msg">Anything else?</label><textarea id="f-msg" name="message" rows="4"></textarea>
+    <blockquote><p>&ldquo;Their work is excellent and my car runs great.&rdquo;</p><cite>Roberta S., Citysearch</cite></blockquote>
     <button class="btn btn-big" type="submit">Send request</button>
     <p class="msg" id="fmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to the shop.</p>
   </form>
@@ -340,7 +367,7 @@ footer a { color: #fff; }
 </main>
 
 <footer><div class="wrap">&copy; 2026 Terry Young&rsquo;s Auto Plaza. 4144 N Buffalo Rd, Orchard Park, NY 14127. <a href="tel:+17166623160">(716) 662-3160</a></div></footer>
-<div class="callbar"><a class="btn btn-big" href="tel:+17166623160">Call (716) 662-3160</a></div>
+<div class="callbar"><a class="btn btn-big" href="tel:+17166623160" aria-label="Call (716) 662-3160">Call</a><a class="btn btn-big btn-blue" href="#eform">Quote</a></div>
 
 <script>
 (function () {
@@ -364,6 +391,57 @@ footer a { color: #fff; }
   if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .1 });
   els.forEach(function (e) { io.observe(e); });
+
+  /* Call and Quote bar: steps aside while the form is on screen */
+  var bar = document.querySelector('.callbar'), formIn = false, footIn = false;
+  function sync() { bar.classList.toggle('off', formIn && !footIn); }
+  new IntersectionObserver(function (en) { formIn = en[en.length - 1].isIntersecting; sync(); }).observe(document.getElementById('eform'));
+  new IntersectionObserver(function (en) { footIn = en[en.length - 1].isIntersecting; sync(); }, { rootMargin: '0px 0px -110px 0px' }).observe(document.querySelector('footer'));
+
+  /* Phone review row: give it keyboard focus only while it scrolls sideways */
+  var row = document.querySelector('.quotes');
+  function rowFocus() { if (row.scrollWidth > row.clientWidth + 1) { row.tabIndex = 0; } else { row.removeAttribute('tabindex'); } }
+  rowFocus(); window.addEventListener('resize', rowFocus);
+})();
+</script>
+<script>
+/* Hero work light: the photo drifts and the light follows the mouse; on phones it follows touch and slides down as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var home = fine ? { lx: 72, ly: 44 } : { lx: 70, ly: 42 };
+  var cur = { x: -.6, y: .4, z: .3, lx: fine ? 96 : 30, ly: fine ? 70 : 84 }, to = { x: 0, y: 0, z: 0, lx: home.lx, ly: home.ly }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function frame() {
+    var d = 0;
+    for (var k in to) { cur[k] += (to[k] - cur[k]) * .06; d += Math.abs(to[k] - cur[k]); }
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    hero.style.setProperty('--lx', cur.lx.toFixed(1) + '%');
+    hero.style.setProperty('--ly', cur.ly.toFixed(1) + '%');
+    running = d > .02;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) {
+    var r = hero.getBoundingClientRect(), fx = (x - r.left) / r.width, fy = (y - r.top) / r.height;
+    to.x = c1(fx * 2 - 1); to.y = c1(fy * 2 - 1);
+    to.lx = fine ? Math.max(52, fx * 100) : fx * 100; to.ly = fy * 100; go();
+  }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; to.lx = home.lx; to.ly = home.ly; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) { to.y = -to.z; to.ly = home.ly + to.z * 30; } go();
+  }, { passive: true });
+  go();
 })();
 </script>
 </body>

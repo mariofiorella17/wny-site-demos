@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1B1F23">
+<meta name="theme-color" content="#17202B">
 <title>Masterman Painting | House Painters in Lackawanna, NY</title>
 <meta name="description" content="Family run interior and exterior painting in Lackawanna and the Southtowns: cabinets, trim, decks, fences and wallpaper. Free quotes. Call (716) 464-0532.">
 <link rel="canonical" href="https://mariofiorella17.github.io/wny-site-demos/masterman-painting/">
@@ -18,6 +18,8 @@
 <meta property="og:image:alt" content="Masterman Painting, house painters in Lackawanna, NY. Call (716) 464-0532.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231F5C4A'/%3E%3Crect x='17' width='15' height='32' fill='%23F1F2EE'/%3E%3Crect x='14' y='-2' width='6' height='36' fill='%234AA8E8' transform='rotate(4 16 16)'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/hero-photo-800.jpg" media="(max-width: 800px)">
+<link rel="preload" as="image" href="images/hero-photo-1800.jpg" media="(min-width: 801px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
@@ -39,15 +41,14 @@
 </script>
 <style>
 :root {
-  --charcoal: #1B1F23; --charcoal-soft: #4D555B; --white: #FFFFFF; --primer: #F1F2EE; --hairline: #D7DADB;
-  --tape: #4AA8E8; --tape-hover: #6BB9EE; --trim: #1F5C4A; --trim-dark: #164436;
-  --on-dark: #F1F2EE; --on-dark-soft: #B8C0C4; --star: #B7791F;
+  --charcoal: #17202B; --charcoal-soft: #4A5563; --white: #FFFFFF; --primer: #EEF2F5; --hairline: #D3DAE1;
+  --tape: #7CC242; --tape-hover: #94D163; --trim: #1F4E79; --trim-dark: #163A5C;
+  --on-dark: #EEF2F5; --on-dark-soft: #C9D3DD; --star: #A86B12;
   --display: "Sofia Sans Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
   --body: "Public Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
   --r-sm: 4px; --r-chip: 6px; --wrap: 1180px;
-  --ease-out: cubic-bezier(.22, 1, .36, 1);
-}
+  --ease-out: cubic-bezier(.22, 1, .36, 1); --charcoal-rgb: 23,32,43; --white-rgb: 255,255,255; --on-dark-rgb: 238,242,245; --field: #87909B; --error: #A3261B; --reply-bg: #E1EAF3; --field-shade: .76; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -68,7 +69,7 @@ section { padding: var(--s8) 0; }
 .alt { background: var(--primer); }
 
 /* tape strip used as a label */
-.tape { display: inline-block; background: var(--tape); color: var(--charcoal); font-weight: 700; font-size: 1rem; padding: 2px 12px; transform: rotate(-1.5deg); margin-bottom: var(--s4); background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.12) 0 2px, transparent 2px 7px); }
+.tape { display: inline-block; background: var(--tape); color: var(--charcoal); font-weight: 700; font-size: 1rem; padding: 2px 12px; transform: rotate(-1.5deg); margin-bottom: var(--s4); background-image: repeating-linear-gradient(90deg, rgba(var(--white-rgb),.12) 0 2px, transparent 2px 7px); }
 
 /* buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 24px; border-radius: var(--r-sm); font-family: var(--body); font-weight: 700; font-size: 1.125rem; text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: transform 150ms var(--ease-out), background-color 150ms var(--ease-out); }
@@ -80,45 +81,63 @@ section { padding: var(--s8) 0; }
 .btn-line:hover { background: var(--charcoal); color: var(--white); }
 
 /* header */
-.top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--hairline); }
+.top { position: sticky; top: 0; z-index: 20; background: rgba(var(--charcoal-rgb),.97); border-bottom: 1px solid rgba(var(--on-dark-rgb),.14); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 72px; }
-.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--charcoal); }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--on-dark); }
 .logo svg { width: 40px; height: 40px; flex: none; }
 .logo b { display: block; font-family: var(--display); font-weight: 800; font-size: 1.6rem; line-height: .95; }
-.logo small { display: block; font-size: 1rem; color: var(--charcoal-soft); font-weight: 600; }
+.logo small { display: block; font-size: 1rem; color: var(--on-dark-soft); font-weight: 600; }
 .top nav { display: none; gap: var(--s5); }
-.top nav a { color: var(--charcoal); text-decoration: none; font-weight: 600; }
-.top nav a:hover { color: var(--trim); text-decoration: underline; }
+.top nav a { color: var(--on-dark); text-decoration: none; font-weight: 600; }
+.top nav a:hover { color: var(--tape); text-decoration: underline; }
+.top a:focus-visible, .hero a:focus-visible, .hero button:focus-visible { outline-color: var(--tape); }
 .top .btn { min-height: 48px; padding: 0 16px; font-size: 1rem; }
 .top .btn .long { display: none; }
 @media (min-width: 900px) { .top nav { display: flex; } .top .btn .long { display: inline; } }
+@media (max-width: 420px) { .logo b { font-size: 1.3rem; white-space: nowrap; } .logo small { font-size: .9rem; } .logo { gap: 8px; } .logo svg { width: 34px; height: 34px; } }
 
-/* hero */
-.hero { padding: var(--s6) 0 var(--s8); }
-.hero .wrap { display: grid; gap: var(--s6); }
-.hero > .wrap > * { min-width: 0; }
-.hero h1 { font-size: clamp(2.6rem, 1.6rem + 4.6vw, 5rem); line-height: .95; margin-bottom: var(--s5); }
-.hero .lead { margin-bottom: var(--s5); }
-.cta-row { display: flex; flex-wrap: wrap; gap: var(--s3); margin-bottom: var(--s5); }
+/* hero: one flat charcoal field cut by a razor-straight line into a flat-shaded photo field; a full-height strip of painter's tape peels off the line on load. Flat colors only, no gradients. */
+.hero { --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--charcoal); color: var(--on-dark); min-height: calc(100svh - 73px); display: flex; padding: 0; }
+.hero-field { position: absolute; top: 0; bottom: 0; left: 54%; right: 0; z-index: -2; overflow: hidden; }
+/* only one part of the stock photo may ever show: the box is a size container and the picture is scaled from it, so the sleeve print, the pole label and the printed boxes stay out of frame at every width */
+.hero-photo { position: absolute; inset: 0; overflow: hidden; container-type: size; transform: translate3d(calc(var(--px) * -14px), calc(var(--py) * -10px), 0) scale(calc(1.07 + var(--zoom) * .08)); will-change: transform; }
+.hero-photo img { --fw: .656; --fh: .8; --cx: .328; --cy: .6; --w: max(calc(100cqw / var(--fw)), calc(66.67cqh / var(--fh))); position: absolute; max-width: none; width: var(--w); height: calc(var(--w) * 1.5); left: calc(50cqw - var(--w) * var(--cx)); top: calc(50cqh - var(--w) * 1.5 * var(--cy)); }
+.hero-field::after { content: ""; position: absolute; inset: 0; background: rgba(var(--charcoal-rgb),var(--field-shade)); }
+.hero-tape { position: absolute; top: -3%; bottom: -3%; left: calc(54% - 23px); width: 46px; z-index: -1; background: var(--tape); background-image: repeating-linear-gradient(0deg, rgba(var(--white-rgb),.14) 0 2px, transparent 2px 8px); transform-origin: 50% 0; animation: peelup 1s var(--ease-out) .45s both; pointer-events: none; }
+@keyframes peelup { from { clip-path: inset(0 0 0 0); transform: rotate(0); } to { clip-path: inset(0 0 100% 0); transform: rotate(-5deg) translateX(-24px); } }
+.hero .wrap.hero-in { width: min(1320px, 100% - 80px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 0; padding: clamp(28px, 6vh, 64px) 0; }
+.hero .tape { font-size: 1.05rem; padding: 4px 14px; margin-bottom: clamp(18px, 3.5vh, 30px); }
+.hero h1 { font-size: clamp(3.6rem, 8.6vw, 8.6rem); line-height: .86; letter-spacing: -.02em; margin: 0 0 clamp(24px, 4.5vh, 40px); color: var(--white); text-wrap: initial; transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 3px), 0); }
+.hero h1 .ln { display: block; animation: lnin .75s var(--ease-out) both; animation-delay: calc(var(--i) * 90ms + 120ms); }
+@keyframes lnin { from { opacity: 0; transform: translate3d(0, .3em, 0); } }
+.cta-row { display: flex; flex-wrap: wrap; gap: var(--s3); }
 .cta-row .btn { flex: 1 1 100%; }
 @media (min-width: 560px) { .cta-row .btn { flex: 0 0 auto; } }
+.hero .btn-call { min-height: 68px; padding: 0 34px; font-size: 1.3rem; }
+.hero .btn-line { min-height: 68px; padding: 0 30px; font-size: 1.2rem; color: var(--white); border-color: var(--on-dark); background: var(--charcoal); }
+.hero .btn-line:hover { background: var(--white); color: var(--charcoal); }
+.hero-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s6); margin-top: clamp(26px, 5vh, 44px); padding-top: var(--s4); border-top: 1px solid rgba(var(--on-dark-rgb),.2); max-width: 760px; }
+.hero-foot .lead { margin: 0; color: var(--on-dark-soft); font-size: 1.1rem; max-width: 40ch; flex: 1 1 320px; }
 .gchip { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-weight: 600; color: var(--charcoal); background: var(--white); border: 1px solid var(--hairline); border-radius: 999px; padding: 8px 16px 8px 10px; cursor: pointer; transition: border-color 150ms var(--ease-out); }
 .gchip:hover { border-color: var(--charcoal); }
 .gchip .g { width: 28px; height: 28px; border-radius: 50%; background: var(--primer); display: grid; place-items: center; font-weight: 700; color: var(--charcoal); }
 .gchip .st { color: var(--star); letter-spacing: 1px; }
 .gchip u { text-underline-offset: 3px; }
-
-/* the wall */
-.wall { position: relative; aspect-ratio: 5 / 4; display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--r-sm); overflow: hidden; border: 1px solid var(--hairline); }
-.wall .primed { background: var(--primer); background-image: radial-gradient(rgba(27,31,35,.05) 1px, transparent 1.2px); background-size: 9px 9px; display: flex; align-items: flex-end; padding: var(--s4); }
-.wall .painted { background: var(--trim); display: flex; align-items: flex-end; justify-content: flex-end; padding: var(--s4); }
-.wall .painted span { color: var(--on-dark); font-weight: 600; font-size: 1rem; }
-.wall .ph-note { font-size: 1rem; color: var(--charcoal-soft); border: 2px dashed var(--hairline); background: rgba(255,255,255,.75); padding: var(--s2) var(--s3); border-radius: var(--r-sm); max-width: 16ch; line-height: 1.35; }
-.wall .strip { position: absolute; top: -6%; bottom: -6%; left: calc(50% - 22px); width: 44px; background: var(--tape); background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.14) 0 2px, transparent 2px 8px); transform: rotate(2deg); transform-origin: 50% 100%; box-shadow: 0 1px 0 rgba(0,0,0,.08); animation: peel 800ms var(--ease-out) 350ms forwards; }
-@keyframes peel { 0% { clip-path: inset(0 0 0 0); transform: rotate(2deg); } 100% { clip-path: inset(0 0 100% 0); transform: rotate(8deg) translateX(30px); opacity: .9; } }
-@media (prefers-reduced-motion: reduce) { .wall .strip { animation: none; display: none; } }
-.wall-cap { margin-top: var(--s3); font-size: 1rem; color: var(--charcoal-soft); }
-@media (min-width: 900px) { .hero { padding: var(--s8) 0 var(--s9); } .hero .wrap { grid-template-columns: 1.1fr .9fr; align-items: center; gap: var(--s8); } }
+@media (max-width: 759px) {
+  .hero { min-height: calc(100svh - 73px); }
+  .hero-field { left: 58%; }
+  .hero-tape { left: calc(58% - 15px); width: 30px; }
+  .hero .wrap.hero-in { width: calc(100% - 40px); justify-content: flex-start; padding: 22px 0 110px; }
+  .hero .tape { font-size: .95rem; margin-bottom: 18px; }
+  .hero h1 { font-size: min(18.5vw, 5.4rem); margin-bottom: 24px; }
+  .hero .btn-call, .hero .btn-line { min-height: 62px; }
+  .hero-foot { margin-top: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-tape { animation: none; display: none; }
+  .hero h1 .ln { animation: none; }
+  .hero-photo { transform: scale(1.07); will-change: auto; }
+}
 
 /* facts */
 .facts { border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); padding: 0; }
@@ -130,6 +149,12 @@ section { padding: var(--s8) 0; }
 .facts span { font-size: 1rem; color: var(--charcoal-soft); }
 .facts .gchip { border: 0; padding: 0; background: none; text-align: left; display: block; }
 @media (min-width: 900px) { .facts ul { grid-template-columns: repeat(4, 1fr); } .facts li { border-bottom: 0; } .facts li:nth-child(2n) { border-right: 1px solid var(--hairline); } .facts li:last-child { border-right: 0; } }
+
+.facts .open-now { display: flex; width: fit-content; align-items: center; gap: 8px; margin-top: 8px; font-weight: 700; color: var(--charcoal); }
+.facts .open-now:empty { display: none; }
+.facts .open-now::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--charcoal-soft); flex: none; }
+.facts .open-now[data-open="1"]::before { background: var(--trim); }
+.band a:focus-visible, footer a:focus-visible { outline-color: var(--on-dark); }
 
 /* paint chips */
 .chips { list-style: none; margin: var(--s6) 0 0; padding: 0; display: grid; gap: var(--s4); grid-template-columns: 1fr; }
@@ -190,14 +215,17 @@ form { display: grid; gap: var(--s4); margin-top: var(--s5); }
 .row2 { display: grid; gap: var(--s4); }
 @media (min-width: 600px) { .row2 { grid-template-columns: 1fr 1fr; } }
 label { display: block; font-weight: 600; margin-bottom: 6px; }
-input, select, textarea { width: 100%; font: inherit; font-size: 1.0625rem; color: var(--charcoal); background: var(--white); border: 1px solid #8A9298; border-radius: var(--r-sm); padding: 0 14px; min-height: 56px; }
+input, select, textarea { width: 100%; font: inherit; font-size: 1.0625rem; color: var(--charcoal); background: var(--white); border: 1px solid var(--field); border-radius: var(--r-sm); padding: 0 14px; min-height: 56px; }
 textarea { padding: 12px 14px; min-height: 130px; resize: vertical; }
-.err { display: none; color: #A3261B; font-weight: 600; font-size: 1rem; margin-top: 6px; }
-.bad input, .bad select, .bad textarea { border-color: #A3261B; border-width: 2px; }
+.err { display: none; color: var(--error); font-weight: 600; font-size: 1rem; margin-top: 6px; }
+.bad input, .bad select, .bad textarea { border-color: var(--error); border-width: 2px; }
 .bad .err { display: block; }
 form .btn-call { width: 100%; }
 @media (min-width: 600px) { form .btn-call { width: auto; justify-self: start; } }
 .form-note { font-size: 1rem; color: var(--charcoal-soft); margin: 0; }
+.fq { margin: 0; padding-left: 14px; border-left: 4px solid var(--trim); }
+.fq p { margin: 0 0 4px; font-style: italic; }
+.fq cite { font-style: normal; font-size: 1rem; color: var(--charcoal-soft); }
 .sent { display: none; background: var(--white); border-left: 6px solid var(--trim); padding: var(--s4) var(--s5); }
 .sent.show { display: block; }
 .area { background: var(--white); border: 1px solid var(--hairline); border-radius: var(--r-sm); padding: var(--s6) var(--s5); align-self: start; }
@@ -227,7 +255,7 @@ footer p { margin: 0; }
 @media (min-width: 760px) { .callbar { display: none; } }
 @media (max-width: 759px) { body { padding-bottom: 80px; } }
 /*rp-start*/
-#rpdlg { --bg: #F1F2EE; --card: #FFFFFF; --ink: #1B1F23; --muted: #4D555B; --line: #D7DADB; --ac: #1F5C4A; --acink: #FFFFFF; --star: #B7791F; --rbg: #E3ECE7; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg { --bg: var(--primer); --card: #FFFFFF; --ink: var(--charcoal); --muted: var(--charcoal-soft); --line: var(--hairline); --ac: var(--trim); --acink: #FFFFFF; --star: var(--star); --rbg: var(--reply-bg); border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
 #rpdlg[open] { display: flex; flex-direction: column; }
 #rpdlg::backdrop { background: rgba(8,10,14,.68); }
 body.rp-lock { overflow: hidden; }
@@ -259,12 +287,14 @@ body.rp-lock { overflow: hidden; }
 #rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
 #rpdlg .rp-foot a { color: var(--ac); }
 [data-rp] { cursor: pointer; }
-[data-rp]:focus-visible { outline: 3px solid #1F5C4A; outline-offset: 3px; }
+[data-rp]:focus-visible { outline: 3px solid var(--trim); outline-offset: 3px; }
 .rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
-.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #1F5C4A; background: #1F5C4A; color: #FFFFFF; cursor: pointer; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--display); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid var(--trim); background: var(--trim); color: #FFFFFF; cursor: pointer; }
 .rp-btn:hover { filter: brightness(1.1); }
 @media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
-/*rp-end*/</style>
+/*rp-end*/
+/* logo mark follows the palette colors */
+.logo svg rect:first-child { fill: var(--on-dark); } .logo svg rect + rect { fill: var(--tape); } .logo svg path { fill: var(--trim); }</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -272,7 +302,7 @@ body.rp-lock { overflow: hidden; }
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Masterman Painting, back to top">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="15" y="2" width="10" height="15" rx="2" fill="#1B1F23"/><rect x="12" y="16" width="16" height="6" fill="#4AA8E8"/><path d="M11 22h18v9c0 4-4 7-9 7s-9-3-9-7z" fill="#1F5C4A"/></svg>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="15" y="2" width="10" height="15" rx="2" fill="#F1F2EE"/><rect x="12" y="16" width="16" height="6" fill="#4AA8E8"/><path d="M11 22h18v9c0 4-4 7-9 7s-9-3-9-7z" fill="#1F5C4A"/></svg>
       <span><b>Masterman Painting</b><small>Lackawanna, NY</small></span>
     </a>
     <nav aria-label="Main">
@@ -287,23 +317,18 @@ body.rp-lock { overflow: hidden; }
 
 <main id="main">
   <section class="hero" id="top">
-    <div class="wrap">
-      <div>
-        <h1>Interior and exterior painting in Lackawanna and the Southtowns</h1>
-        <p class="lead">A family business run by brothers Matt and Justin. They walk the job with you, give you a fair quote, and leave clean, sharp lines.</p>
-        <div class="cta-row">
-          <a class="btn btn-call" href="tel:+17164640532"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (716) 464-0532</a>
-          <a class="btn btn-line" href="#quote">Get a free quote</a>
-        </div>
-        <button type="button" class="gchip"><span class="g" aria-hidden="true">G</span><span><b>5.0</b> <span class="st" aria-hidden="true">★★★★★</span> 5 Google reviews · <u>Read them</u></span></button>
+    <div class="hero-field" aria-hidden="true"><div class="hero-photo"><picture><source media="(min-width: 801px)" srcset="images/hero-photo-1800.jpg"><img src="images/hero-photo-800.jpg" width="800" height="1200" alt="" fetchpriority="high" decoding="async"></picture></div></div>
+    <div class="hero-tape" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="tape">House painters &middot; Lackawanna, NY</p>
+      <h1><span class="ln" style="--i:0">Interior &amp; exterior</span> <span class="ln" style="--i:1">painting in</span> <span class="ln" style="--i:2">Lackawanna.</span></h1>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+17164640532"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (716) 464-0532</a>
+        <a class="btn btn-line" href="#quote">Get a free quote</a>
       </div>
-      <div>
-        <div class="wall" role="img" aria-label="A wall half in primer and half painted deep green, with a clean line between them">
-          <div class="primed"><span class="ph-note">Photo from Matt: a finished room</span></div>
-          <div class="painted"><span>Trim Green</span></div>
-          <div class="strip" aria-hidden="true"></div>
-        </div>
-        <p class="wall-cap">The clean line is the job. Everything else is prep.</p>
+      <div class="hero-foot">
+        <p class="lead">A family business run by brothers Matt and Justin. They walk the job with you, give you a fair quote, and leave clean, sharp lines.</p>
+        <button type="button" class="gchip"><span class="g" aria-hidden="true">G</span><span><b>5.0</b> <span class="st" aria-hidden="true">★★★★★</span> 5 Google reviews · <u>Read them</u></span></button>
       </div>
     </div>
   </section>
@@ -314,7 +339,7 @@ body.rp-lock { overflow: hidden; }
         <li><button type="button" class="gchip"><b>5.0 stars</b><span>Every Google review is five stars</span></button></li>
         <li><b>Neighborhood Favorite</b><span>Nextdoor Fave, 2025</span></li>
         <li><b>Inside and out</b><span>Interior, exterior, decks, fences</span></li>
-        <li><b>7 days, 8 to 5</b><span>Call or text for a quote</span></li>
+        <li><b>7 days, 8 to 5</b><span>Call or text for a quote</span><span class="open-now" id="open-live"></span></li>
       </ul>
     </div>
   </section>
@@ -420,6 +445,7 @@ body.rp-lock { overflow: hidden; }
             <div class="f"><label for="fj">Type of job</label><select id="fj" name="job" required><option value="">Choose one</option><option>Interior painting</option><option>Exterior painting</option><option>Cabinets, trim or doors</option><option>Deck or fence</option><option>Wallpaper</option><option>Pressure washing</option><option>Something else</option></select><p class="err">Please choose a type of job.</p></div>
           </div>
           <div class="f"><label for="fd">Details (rooms, size, when you'd like it done)</label><textarea id="fd" name="message"></textarea></div>
+          <blockquote class="fq"><p>&ldquo;&hellip;He is honest efficient and puts care into everything he does&hellip;&rdquo;</p><cite>Khalik N., Google review</cite></blockquote>
           <button class="btn btn-call" type="submit">Send my quote request</button>
           <p class="form-note">No spam, no sharing your number.</p>
           <div class="sent" id="sent" role="status" aria-live="polite"></div>
@@ -482,6 +508,25 @@ body.rp-lock { overflow: hidden; }
   });
 })();
 </script>
+<script>
+/* Open now badge. Hours are 8 AM to 5 PM every day (Google listing, not yet confirmed by the owner), read in Eastern time. */
+(function () {
+  var el = document.getElementById('open-live');
+  function minutes() {
+    try {
+      var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      return (+p.hour % 24) * 60 + +p.minute;
+    } catch (e) { return null; }
+  }
+  function paint() {
+    var m = minutes(); if (m === null || isNaN(m)) { el.textContent = ''; return; }
+    var open = m >= 480 && m < 1020;
+    el.setAttribute('data-open', open ? '1' : '0');
+    el.textContent = open ? 'Open now, until 5 PM today.' : (m < 480 ? 'Closed now, opens today at 8 AM.' : 'Closed now, opens tomorrow at 8 AM.');
+  }
+  paint(); setInterval(paint, 60000);
+})();
+</script>
 <!--rp-start-->
 <dialog id="rpdlg" aria-labelledby="rph">
   <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
@@ -527,5 +572,36 @@ body.rp-lock { overflow: hidden; }
 })();
 </script>
 <!--rp-end-->
+<script>
+/* Hero photo: drifts with the mouse; on phones it follows touch and zooms slowly as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cur = { x: 0, y: 0, z: 0 }, to = { x: 0, y: 0, z: 0 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function frame() {
+    cur.x += (to.x - cur.x) * .07; cur.y += (to.y - cur.y) * .07; cur.z += (to.z - cur.z) * .07;
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) > .003;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) to.y = -to.z; go();
+  }, { passive: true });
+})();
+</script>
 </body>
 </html>

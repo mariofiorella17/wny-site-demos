@@ -1,0 +1,6 @@
+# Hero test (HERO-5): what changed
+- First screen is now one jade base (#1F6B4D, the site's own jade) at about 100svh, with a huge Fraunces headline, "Kung Fu & Tai Chi in Blasdell.", the "&" in mantis green, and two big buttons: Try a free class (paper) and Call (716) 261-4969 (ink), both visible at 375px.
+- The real instructor photos (images/dan.jpg, kate.jpg) sit in two moon-gate arches inside the brush circle, with no tint or filter on faces. The arches drift at two depths and the circle turns slightly with the mouse; on phones touch and scroll do the same. Reduced motion = still; nothing needs JS.
+- On phones the arches sit side by side at the top, the rating and next-class lines move under the buttons, and the intro line is hidden to keep both buttons on screen. The old yin-yang orb left the hero; the "10 years strong" seal stays on desktop. The next-class line no longer shows a double period.
+- Everything below the hero (class picker, schedule, Meet Dan and Kate, Bigger text button, Call + Text bar, reviews panel, form, JSON-LD, noindex) is unchanged.
+- Palette: Jade and paper (#1F6B4D hero, #F6F1E7 page, #8CCB3F accent; the dark Call button has a light paper edge so it stands out 5.7:1 from the jade).

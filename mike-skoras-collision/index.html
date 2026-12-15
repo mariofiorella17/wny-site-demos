@@ -13,12 +13,23 @@
 <meta property="og:description" content="Auto body repair and painting at 3918 South Park Ave, Blasdell, NY. NYS DMV registered body shop. Call (716) 825-5117 for an estimate.">
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/mike-skoras-collision/">
 <meta name="twitter:card" content="summary">
+<link rel="preload" as="image" href="images/hero-photo-800.jpg" media="(max-width: 800px)">
+<link rel="preload" as="image" href="images/hero-photo-1800.jpg" media="(min-width: 801px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoBodyShop",
+  "name": "Mike Skora's Collision",
+  "telephone": "+1-716-825-5117",
+  "address": { "@type": "PostalAddress", "streetAddress": "3918 South Park Ave", "addressLocality": "Blasdell", "addressRegion": "NY", "postalCode": "14219", "addressCountry": "US" }
+}
+</script>
 <script>document.documentElement.className += " js";</script>
 <style>
-:root { --ink: #15171C; --ink2: #20242C; --steel: #2B3038; --paper: #F4F2EF; --paper2: #E9E5DF; --card: #FFFFFF; --muted: #535A66; --line: #DAD5CD; --red: #C8102E; --red2: #8E0B20; --redlt: #FF4D5E; --chrome: #B9C0C8; --display: "Barlow Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "Barlow", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --ink: #15171C; --ink2: #20242C; --steel: #2B3038; --paper: #F4F2EF; --paper2: #E9E5DF; --card: #FFFFFF; --muted: #535A66; --line: #DAD5CD; --red: #C8102E; --red2: #8E0B20; --redlt: #FF4D5E; --chrome: #B9C0C8; --display: "Barlow Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "Barlow", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --ink-rgb: 21,23,28; --card-rgb: 255,255,255; --redlt-rgb: 255,77,94; --red-rgb: 200,16,46; --on-dark: #D5D9DF; --zone-hover: #F3A3AC; --on-dark2: #CDD2D9; --field: #857F76; --msg: #FCE8EA; --msg-line: #F2B8BF; }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--paper); overflow-x: hidden; }
@@ -28,10 +39,10 @@ h1, h2, h3 { font-family: var(--display); text-transform: uppercase; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 99; }
 .skip:focus { left: 12px; }
-a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--redlt); outline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--redlt); outline-offset: 3px; box-shadow: 0 0 0 3px var(--ink); }
 .draft { background: #000; color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
 
-.hdr { position: sticky; top: 0; z-index: 30; background: rgba(21,23,28,.96); backdrop-filter: blur(10px); border-bottom: 3px solid var(--red); }
+.hdr { position: sticky; top: 0; z-index: 30; background: rgba(var(--ink-rgb),.96); backdrop-filter: blur(10px); border-bottom: 3px solid var(--red); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
 .logo svg { width: 44px; height: 44px; flex: none; }
@@ -48,31 +59,32 @@ nav.links a:hover { color: var(--redlt); }
 .btn-line:hover { background: #fff; color: var(--ink); }
 .btn-dark { background: var(--ink); border-color: var(--ink); box-shadow: 0 5px 0 #000; }
 
-.hero { position: relative; padding: 60px 0 80px; overflow: hidden; background: radial-gradient(900px 500px at 85% 10%, rgba(200,16,46,.28), transparent 60%), linear-gradient(180deg, #15171C, #1C1F26); color: #fff; }
-.hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 10px; background: repeating-linear-gradient(-45deg, var(--red) 0 18px, var(--ink) 18px 36px); }
-.hero-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: center; }
-.hero-grid > * { min-width: 0; }
-.pill { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.2); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 700; margin: 0 0 22px; }
-.pill i { width: 12px; height: 12px; border-radius: 50%; background: var(--redlt); box-shadow: 0 0 0 4px rgba(255,77,94,.25); }
-h1 { font-weight: 800; font-size: clamp(3rem, 7vw, 5.4rem); line-height: .92; margin: 0 0 22px; letter-spacing: -.01em; }
-h1 span { color: var(--redlt); display: block; }
-.lead { font-size: 1.3rem; color: #CDD2D9; max-width: 30em; margin: 0 0 30px; }
+/* hero: one deep charcoal base, a huge headline low on the screen, a workshop photo in a slanted panel cut by a red slash; photo drifts with pointer, touch and scroll */
+.hero { --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--ink); color: #fff; min-height: calc(100svh - 126px); display: flex; }
+.hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 10px; z-index: 2; background: repeating-linear-gradient(-45deg, var(--red) 0 18px, var(--ink) 18px 36px); }
+.hero-panel { position: absolute; inset: 0; z-index: -2; clip-path: polygon(36% 0, 100% 0, 100% 100%, 16% 100%); }
+/* only one part of the stock photo may ever show: the box is a size container and the picture is scaled from it so its edges never reach the signs, fender covers or people in the frame */
+.hero-photo { position: absolute; inset: 0; overflow: hidden; container-type: size; transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -10px), 0) scale(calc(1.07 + var(--zoom) * .08)); transform-origin: 60% 60%; will-change: transform; animation: pass .95s cubic-bezier(.3,.7,.2,1) both; }
+.hero-photo img { --fw: .589; --fh: .633; --cx: .7055; --cy: .6835; --w: max(calc(100cqw / var(--fw)), calc(150cqh / var(--fh))); position: absolute; max-width: none; width: var(--w); height: calc(var(--w) / 1.5); left: calc(50cqw - var(--w) * var(--cx)); top: calc(50cqh - var(--w) / 1.5 * var(--cy)); }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(var(--ink-rgb),.92) 18%, rgba(var(--ink-rgb),.62) 42%, rgba(var(--ink-rgb),.38) 72%, rgba(var(--ink-rgb),.6) 100%), linear-gradient(0deg, rgba(var(--ink-rgb),.92) 0%, rgba(var(--ink-rgb),.55) 34%, rgba(var(--ink-rgb),0) 62%); }
+.hero-slash { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--red); clip-path: polygon(34.4% 0, 36% 0, 16% 100%, 14.4% 100%); transform: translate3d(calc(var(--px) * 12px), 0, 0); animation: slash .7s .15s cubic-bezier(.3,.7,.2,1) both; }
+@keyframes pass { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes slash { from { opacity: 0; translate: -60px 0; } }
+.hero-in { width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(24px, 4.5vh, 48px) 40px 46px; display: flex; flex-direction: column; align-items: flex-start; }
+.pill { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--ink-rgb),.72); border: 2px solid rgba(var(--card-rgb),.22); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 700; margin: 0; }
+.pill i { width: 12px; height: 12px; border-radius: 50%; background: var(--redlt); box-shadow: 0 0 0 4px rgba(var(--redlt-rgb),.25); }
+h1 { margin: auto 0 clamp(22px, 4vh, 38px); padding-top: 28px; font-weight: 800; font-size: clamp(4.2rem, 9.8vw, 9.6rem); line-height: .84; letter-spacing: -.012em; text-shadow: 0 2px 30px rgba(0,0,0,.35); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 3px), 0); }
+h1 .ln { display: block; animation: up .8s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 90ms + 200ms); }
+@keyframes up { from { opacity: 0; transform: translate3d(-.25em, 0, 0); } }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.where { display: flex; align-items: flex-start; gap: 10px; margin: 24px 0 0; font-size: 1.08rem; color: #CDD2D9; }
-.where .ic { color: var(--redlt); margin-top: 3px; }
-
-.booth { position: relative; width: 100%; max-width: 520px; justify-self: center; }
-.booth svg { display: block; width: 100%; height: auto; border-radius: 26px; box-shadow: 0 30px 70px rgba(0,0,0,.5); }
-.booth .gun { animation: gun 7s linear infinite; }
-.booth .mist circle { animation: mist .9s ease-out infinite; }
-.booth .mist circle:nth-child(2) { animation-delay: -.3s; } .booth .mist circle:nth-child(3) { animation-delay: -.6s; }
-.booth .glint { animation: glint 7s ease-in-out infinite; }
-@keyframes gun { 0%, 35% { transform: translateX(0); opacity: 0; } 36% { opacity: 1; } 90% { transform: translateX(440px); opacity: 1; } 91%, 100% { transform: translateX(440px); opacity: 0; } }
-@keyframes mist { 0% { transform: translate(0,0) scale(.4); opacity: .9; } 100% { transform: translate(-6px,34px) scale(1.6); opacity: 0; } }
-@keyframes glint { 0% { transform: translateX(-120px); opacity: 0; } 8% { opacity: .9; } 30%, 100% { transform: translateX(560px); opacity: 0; } }
-.sticker { position: absolute; left: -18px; bottom: -22px; max-width: 260px; background: #fff; color: var(--ink); border: 3px solid var(--red); border-radius: 16px; padding: 14px 18px; transform: rotate(-3deg); box-shadow: 0 16px 34px rgba(0,0,0,.4); }
-.sticker p { margin: 0 0 4px; font-family: var(--display); font-weight: 800; font-size: 1.28rem; line-height: 1.08; text-transform: uppercase; }
-.sticker span { font-size: .9rem; color: var(--muted); font-weight: 600; }
+.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
+.hero .btn-line { background: rgba(var(--ink-rgb),.75); }
+.hero .btn-line:hover { background: #fff; }
+/* the facts sit on a solid charcoal band that runs to the screen edges, so the photo and slash stop cleanly above it */
+.facts { list-style: none; margin: 34px 0 0; padding: 18px 0 0; width: 100%; border-top: 2px solid rgba(var(--card-rgb),.18); background: var(--ink); box-shadow: 0 0 0 100vmax var(--ink); clip-path: inset(0 -100vmax -100vmax); display: flex; flex-wrap: wrap; gap: 10px 34px; font-size: 1.05rem; color: var(--on-dark); }
+.facts li { display: flex; align-items: center; gap: 9px; }
+.facts .ic { color: var(--redlt); }
+.facts b { color: #fff; }
 
 .strip { overflow: hidden; background: var(--red); padding: 14px 0; }
 .track { display: flex; gap: 44px; width: max-content; animation: slide 30s linear infinite; font-family: var(--display); font-weight: 800; font-size: 1.4rem; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; color: #fff; }
@@ -89,8 +101,8 @@ h2 { font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: .98; 
 .dgrid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
 .carbox { background: var(--paper); border: 2px solid var(--line); border-radius: 26px; padding: 18px; }
 .carbox svg { display: block; width: 100%; height: auto; }
-.carbox .zone { fill: #D5D9DF; stroke: #fff; stroke-width: 3; cursor: pointer; transition: fill .2s ease; }
-.carbox .zone:hover { fill: #F3A3AC; }
+.carbox .zone { fill: var(--on-dark); stroke: #fff; stroke-width: 3; cursor: pointer; transition: fill .2s ease; }
+.carbox .zone:hover { fill: var(--zone-hover); }
 .carbox .zone.on { fill: var(--red); }
 .zones { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 18px; }
 .z { font: inherit; font-weight: 700; font-size: 1.05rem; text-align: left; padding: 12px 14px; min-height: 54px; border-radius: 14px; border: 3px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; display: flex; align-items: center; gap: 10px; transition: border-color .15s ease, background .15s ease; }
@@ -105,7 +117,7 @@ h2 { font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: .98; 
 .svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { position: relative; background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 28px 26px; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
 .card::after { content: ""; position: absolute; right: -40px; top: -40px; width: 120px; height: 120px; border-radius: 50%; background: var(--paper2); }
-.card:hover { transform: translateY(-5px); box-shadow: 0 18px 36px rgba(21,23,28,.14); }
+.card:hover { transform: translateY(-5px); box-shadow: 0 18px 36px rgba(var(--ink-rgb),.14); }
 .card .ico { position: relative; z-index: 1; width: 58px; height: 58px; border-radius: 16px; background: var(--ink); color: #fff; display: grid; place-items: center; margin: 0 0 18px; box-shadow: 0 5px 0 var(--red); }
 .card .ico .ic { width: 30px; height: 30px; }
 .card h3 { margin: 0 0 8px; font-size: 1.8rem; line-height: 1; }
@@ -113,15 +125,15 @@ h2 { font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: .98; 
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
 .stat { background: var(--ink); color: #fff; border-radius: 22px; padding: 24px 26px; border-left: 8px solid var(--red); }
 .stat b { display: block; font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; text-transform: uppercase; }
-.stat span { font-size: 1.1rem; color: #CDD2D9; }
+.stat span { font-size: 1.1rem; color: var(--on-dark2); }
 
 /* quote */
 .quote { background: var(--ink); color: #fff; overflow: hidden; position: relative; }
-.quote::before { content: "\201C"; position: absolute; left: 4%; top: -60px; font-family: Georgia, serif; font-size: 22rem; line-height: 1; color: rgba(200,16,46,.25); pointer-events: none; }
+.quote::before { content: "\201C"; position: absolute; left: 4%; top: -60px; font-family: Georgia, serif; font-size: 22rem; line-height: 1; color: rgba(var(--red-rgb),.25); pointer-events: none; }
 .quote blockquote { position: relative; margin: 0 auto; max-width: 900px; text-align: center; }
 .quote blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.02; text-transform: uppercase; margin: 0 0 20px; }
 .quote blockquote p em { font-style: normal; color: var(--redlt); }
-.quote cite { font-style: normal; color: #CDD2D9; font-size: 1.15rem; }
+.quote cite { font-style: normal; color: var(--on-dark2); font-size: 1.15rem; }
 
 /* steps */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 12px; }
@@ -149,25 +161,32 @@ details[open] summary::after { content: "\2212"; }
 .loc h3 { margin: 0 0 2px; font-size: 1.4rem; }
 .loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
 .loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 26px; padding: 30px; box-shadow: 0 22px 50px rgba(21,23,28,.12); border-top: 8px solid var(--red); }
+.form { background: #fff; border: 2px solid var(--line); border-radius: 26px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--ink-rgb),.12); border-top: 8px solid var(--red); }
 .form h3 { margin: 0 0 4px; font-size: 2rem; }
 .form > p { margin: 0; color: var(--muted); }
 .form label { display: block; font-weight: 700; margin: 16px 0 6px; }
-.form input, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 12px; }
+.form input, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--field); border-radius: 12px; }
 .form textarea { min-height: 110px; resize: vertical; }
+.form ::placeholder { color: var(--muted); opacity: 1; }
 .form input:focus, .form textarea:focus { outline: none; border-color: var(--red); background: #fff; }
 .form .btn { width: 100%; margin-top: 22px; }
-.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 12px; background: #FCE8EA; border: 2px solid #F2B8BF; font-size: 1.05rem; }
+.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--msg); border: 2px solid var(--msg-line); font-size: 1.05rem; }
 
-footer { background: var(--ink); color: #CDD2D9; padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
+footer { background: var(--ink); color: var(--on-dark2); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
 footer a { color: #fff; }
 .callbar { display: none; }
 .js .rev { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
 .js .rev.in { opacity: 1; transform: none; }
 
 @media (max-width: 1080px) { nav.links { display: none; } }
+@media (max-width: 800px) {
+  .hero-panel { clip-path: none; }
+  .hero-photo img { --fw: .3333; --fh: .85; --cx: .5777; --cy: .575; }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--ink-rgb),.5) 0%, rgba(var(--ink-rgb),.72) 38%, rgba(var(--ink-rgb),.93) 70%, rgba(var(--ink-rgb),.97) 100%); }
+  .hero-slash { clip-path: polygon(0 30%, 100% 17%, 100% 19%, 0 32%); transform: translate3d(0, calc(var(--py) * 8px), 0); }
+}
 @media (max-width: 1020px) {
-  .hero-grid, .dgrid, .cgrid { grid-template-columns: 1fr; gap: 44px; }
+  .dgrid, .cgrid { grid-template-columns: 1fr; gap: 44px; }
   .svc { grid-template-columns: 1fr 1fr; }
   .steps, .stats { grid-template-columns: 1fr; gap: 34px 18px; }
   .stats { gap: 14px; }
@@ -175,26 +194,39 @@ footer a { color: #fff; }
 @media (max-width: 640px) {
   html { font-size: 106.25%; }
   section.block { padding: 56px 0; }
-  .hero { padding: 32px 0 64px; }
   .hide-m { display: none; }
+  .hero { min-height: calc(100svh - 151px); }
+  .hero-in { padding: 18px 22px 34px; }
+  .pill { font-size: .92rem; padding: 6px 14px 6px 10px; white-space: nowrap; }
+  h1 { font-size: min(19vw, 5.6rem); line-height: .86; margin-bottom: 22px; }
+  .hero .btn-big { min-height: 62px; }
+  .facts { flex-direction: column; margin-top: 24px; font-size: 1rem; gap: 8px; }
   .logo b { font-size: 1.35rem; } .logo svg { width: 38px; height: 38px; }
+  .logo small { font-size: .66rem; letter-spacing: .14em; white-space: nowrap; }
   .actions .btn { width: 100%; }
   .svc { grid-template-columns: 1fr; }
-  .sticker { position: relative; left: auto; bottom: auto; max-width: 300px; margin: -26px auto 0; }
   .zones { grid-template-columns: 1fr 1fr; gap: 8px; } .z { font-size: .98rem; padding: 10px; }
   .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
   .form { padding: 24px 20px; }
-  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(21,23,28,.97); border-top: 3px solid var(--red); }
-  .callbar .btn { width: 100%; }
-  body { padding-bottom: 88px; }
+  .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--ink-rgb),.97); border-top: 3px solid var(--red); }
+  .callbar .btn { flex: 1; min-width: 0; padding: 0 12px; }
+  .callbar { transition: transform .25s ease, visibility .25s; }
+  .callbar.off { transform: translateY(100%); visibility: hidden; }
+  .form { scroll-margin-top: 122px; }
+  html { scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  footer { padding-bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, .booth .gun, .booth .mist circle, .booth .glint { animation: none; }
-  .booth .gun, .booth .glint { opacity: 0; }
+  .track, .hero-photo, .hero-slash, h1 .ln { animation: none; }
+  .hero-photo { transform: scale(1.07); will-change: auto; }
   .js .rev { opacity: 1; transform: none; transition: none; }
-  .btn, .z, .card, .carbox .zone { transition: none; }
+  .btn, .z, .card, .carbox .zone, .callbar { transition: none; }
 }
+/* logo mark uses the color variables */
+.logo svg rect { fill: var(--red); }
+.logo svg circle { fill: var(--ink); }
+.logo svg path[stroke] { stroke: var(--ink); }
 </style>
 </head>
 <body>
@@ -212,59 +244,23 @@ footer a { color: #fff; }
 
 <main id="top">
 
-<section class="hero"><div class="wrap hero-grid">
-  <div>
-    <p class="pill"><i aria-hidden="true"></i>Auto body shop &middot; South Park Ave, Blasdell</p>
-    <h1>Collision repair <span>and paint.</span></h1>
-    <p class="lead">Auto body repairing and painting on South Park Avenue in Blasdell. Call the shop or tell us where the damage is, and we will get back to you about an estimate.</p>
+<section class="hero">
+  <div class="hero-panel" aria-hidden="true"><div class="hero-photo"><picture><source media="(min-width: 801px)" srcset="images/hero-photo-1800.jpg"><img src="images/hero-photo-800.jpg" width="800" height="533" alt="" fetchpriority="high" decoding="async"></picture><div class="hero-shade"></div></div></div>
+  <div class="hero-slash" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="pill"><i aria-hidden="true"></i>Auto body shop &middot; South Park Ave</p>
+    <h1><span class="ln" style="--i:0">Auto body</span> <span class="ln" style="--i:1">&amp; paint in</span> <span class="ln" style="--i:2">Blasdell.</span></h1>
     <div class="actions">
       <a class="btn btn-big" href="tel:+17168255117">Call (716) 825-5117</a>
       <a class="btn btn-big btn-line" href="#damage">Request an estimate</a>
     </div>
-    <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>3918 South Park Ave, Blasdell, NY 14219</span></p>
+    <ul class="facts">
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>3918 South Park Ave, Blasdell, NY 14219</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2 6.4 20.2l1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span><b>4.5</b> from 14 reviews on Google and Superpages</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>NYS DMV registered body shop</span></li>
+    </ul>
   </div>
-  <div class="booth">
-    <svg viewBox="0 0 520 400" role="img" aria-label="Drawing of a car in a paint booth getting a fresh coat of red paint">
-      <defs>
-        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B3038"/><stop offset="1" stop-color="#1C1F26"/></linearGradient>
-        <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF4D5E"/><stop offset=".55" stop-color="#C8102E"/><stop offset="1" stop-color="#8E0B20"/></linearGradient>
-        <path id="body" d="M52 262c-8 0-12-5-12-12v-22c0-9 6-15 15-17l46-9 52-50c9-8 19-12 31-12h112c14 0 25 5 34 14l45 46 56 10c13 2 21 11 21 23v17c0 7-5 12-12 12z"/>
-        <clipPath id="bodyclip"><use href="#body"/></clipPath>
-        <clipPath id="wet"><rect x="-520" y="0" width="520" height="400"><animate attributeName="x" values="0;0;-500;0;0" keyTimes="0;.35;.351;.9;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
-      </defs>
-      <rect width="520" height="400" rx="26" fill="url(#wall)"/>
-      <g stroke="rgba(255,255,255,.06)" stroke-width="2"><path d="M0 60H520M0 120H520M0 180H520"/><path d="M80 0V230M180 0V230M280 0V230M380 0V230M480 0V230"/></g>
-      <g fill="#FFF6D8" opacity=".9"><rect x="40" y="22" width="120" height="10" rx="5"/><rect x="200" y="22" width="120" height="10" rx="5"/><rect x="360" y="22" width="120" height="10" rx="5"/></g>
-      <rect x="0" y="300" width="520" height="100" fill="#111318"/>
-      <path d="M0 300H520" stroke="#C8102E" stroke-width="4"/>
-      <g stroke="#2B3038" stroke-width="3"><path d="M40 330h440M60 360h400"/></g>
-      <ellipse cx="260" cy="300" rx="220" ry="10" fill="rgba(0,0,0,.55)"/>
-      <use href="#body" fill="#8D96A1"/>
-      <g clip-path="url(#bodyclip)"><g clip-path="url(#wet)"><use href="#body" fill="url(#paint)"/><path d="M40 222h460" stroke="rgba(255,255,255,.35)" stroke-width="4"/></g></g>
-      <g clip-path="url(#bodyclip)"><rect class="glint" x="0" y="140" width="40" height="140" fill="rgba(255,255,255,.55)" transform="skewX(-20)"/></g>
-      <path d="M118 202l46-44c7-7 15-10 25-10h52v54z" fill="#9FD3F0" opacity=".85"/>
-      <path d="M255 148h55c11 0 20 4 27 11l40 43H255z" fill="#9FD3F0" opacity=".85"/>
-      <path d="M248 148v114" stroke="#15171C" stroke-width="4"/>
-      <path d="M100 211h370" stroke="rgba(0,0,0,.25)" stroke-width="2"/>
-      <rect x="210" y="222" width="22" height="5" rx="2" fill="#15171C"/><rect x="330" y="222" width="22" height="5" rx="2" fill="#15171C"/>
-      <path d="M454 230h20" stroke="#FFD36B" stroke-width="8" stroke-linecap="round"/>
-      <path d="M44 236h12" stroke="#FF4D5E" stroke-width="8" stroke-linecap="round"/>
-      <g><circle cx="130" cy="264" r="38" fill="#0C0D10"/><circle cx="130" cy="264" r="20" fill="#B9C0C8"/><circle cx="130" cy="264" r="6" fill="#15171C"/></g>
-      <g><circle cx="400" cy="264" r="38" fill="#0C0D10"/><circle cx="400" cy="264" r="20" fill="#B9C0C8"/><circle cx="400" cy="264" r="6" fill="#15171C"/></g>
-      <g class="gun">
-        <g transform="translate(14 70)">
-          <g class="mist" fill="#FF4D5E"><circle cx="18" cy="74" r="7" opacity=".7"/><circle cx="26" cy="78" r="5" opacity=".6"/><circle cx="12" cy="80" r="6" opacity=".5"/></g>
-          <path d="M18 70l-6-12h12z" fill="#B9C0C8"/>
-          <rect x="4" y="30" width="34" height="28" rx="6" fill="#E9E5DF"/>
-          <rect x="12" y="4" width="18" height="28" rx="4" fill="#C8102E"/>
-          <path d="M38 40h22v10H38z" fill="#B9C0C8"/>
-          <path d="M60 44h36" stroke="#535A66" stroke-width="5" stroke-linecap="round"/>
-        </g>
-      </g>
-    </svg>
-    <div class="sticker"><p>&ldquo;Their painter does the best work I have ever seen.&rdquo;</p><span>Customer review, Superpages</span></div>
-  </div>
-</div></section>
+</section>
 
 <div class="strip" aria-hidden="true"><div class="track"><span>Collision repair</span><span>Body work</span><span>Painting</span><span>Estimates</span><span>Blasdell, NY</span><span>Collision repair</span><span>Body work</span><span>Painting</span><span>Estimates</span><span>Blasdell, NY</span></div></div>
 
@@ -362,7 +358,7 @@ footer a { color: #fff; }
 </main>
 
 <footer><div class="wrap">&copy; 2026 Mike Skora&rsquo;s Collision, Inc. 3918 South Park Ave, Blasdell, NY 14219. <a href="tel:+17168255117">(716) 825-5117</a></div></footer>
-<div class="callbar"><a class="btn btn-big" href="tel:+17168255117">Call (716) 825-5117</a></div>
+<div class="callbar"><a class="btn btn-big" href="tel:+17168255117" aria-label="Call (716) 825-5117">Call</a><a class="btn btn-big btn-line" href="#eform">Quote</a></div>
 
 <script>
 (function () {
@@ -382,14 +378,49 @@ footer a { color: #fff; }
   document.querySelectorAll('.z').forEach(function (b) { b.addEventListener('click', function () { toggle(b.getAttribute('data-z')); }); });
   document.querySelectorAll('.zone').forEach(function (p) { p.addEventListener('click', function () { toggle(p.getAttribute('data-z')); }); });
 
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { var bs = document.querySelector('.booth svg'); if (bs && bs.pauseAnimations) { bs.setCurrentTime(0); bs.pauseAnimations(); } }
-
   document.getElementById('eform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('fmsg').hidden = false; });
 
   var els = document.querySelectorAll('.rev');
   if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .1 });
   els.forEach(function (e) { io.observe(e); });
+
+  /* Call and Quote bar: steps aside while the form is on screen */
+  var bar = document.querySelector('.callbar'), formIn = false, footIn = false;
+  function sync() { bar.classList.toggle('off', formIn && !footIn); }
+  new IntersectionObserver(function (en) { formIn = en[en.length - 1].isIntersecting; sync(); }).observe(document.getElementById('eform'));
+  new IntersectionObserver(function (en) { footIn = en[en.length - 1].isIntersecting; sync(); }, { rootMargin: '0px 0px -110px 0px' }).observe(document.querySelector('footer'));
+})();
+</script>
+<script>
+/* Hero photo: drifts with the mouse; on phones it follows touch and zooms slowly as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cur = { x: 0, y: 0, z: 0 }, to = { x: 0, y: 0, z: 0 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function frame() {
+    cur.x += (to.x - cur.x) * .07; cur.y += (to.y - cur.y) * .07; cur.z += (to.z - cur.z) * .07;
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) > .003;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) to.y = -to.z; go();
+  }, { passive: true });
 })();
 </script>
 </body>

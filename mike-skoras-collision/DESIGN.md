@@ -1,0 +1,6 @@
+# Hero test (HERO-2): what changed
+- First screen is one charcoal base (#15171C) filling the screen, with a huge Barlow Condensed headline set low, "Auto body & paint in Blasdell.", Call in solid red and Request an estimate outlined, both visible at 375px. Its own look next to Village: charcoal and red instead of green and yellow, a slanted photo panel cut by a red slash instead of a soft fade, and a facts band above the old hazard stripe.
+- Photo: free Unsplash workshop shot (images/PHOTO-CREDITS.txt), mood only, not this shop. The picture is scaled from its box (CSS size container) so only a set part of it can ever show: the fender covers with a car maker's name, the signs and the people are always out of frame at every width. Phones load the 800px file, wide screens the 1800px one, each preloaded only where shown.
+- Motion in plain CSS and JS: the photo wipes in like a spray pass, the lines slide in, then the photo, slash and headline drift at different depths with the pointer (touch and scroll on phones). Reduced motion keeps it still; nothing needs JS.
+- The paint booth drawing and review sticker left the hero (the same review is still in the quote section). The phone logo subline no longer wraps. Everything below the hero is unchanged.
+- Palette: Charcoal and race red (#15171C, #C8102E, page #F4F2EF).

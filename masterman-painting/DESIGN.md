@@ -77,3 +77,10 @@ Swap test: only a painter would peel tape off a wall, show services as paint chi
 - Hours 8 to 5 seven days (from Google; may be "by appointment").
 - Insured? Do not claim it until Matt confirms.
 - All photos: see the "Photo from Matt" placeholders.
+
+## Hero test (HERO-2): what changed
+- First screen is one flat charcoal field (#1B1F23, header included) cut by a razor-straight vertical line into a flat-shaded photo field, the "clean cut line" made screen-sized. A huge Sofia Sans Condensed headline, "Interior & exterior painting in Lackawanna.", runs across the line; Call in tape blue and Get a free quote outlined are both visible at 375px. Still flat colors only, no gradients.
+- Photo: free Unsplash shot of a roller and tray (images/PHOTO-CREDITS.txt), mood only, not Matt and Justin or their work. It is scaled from a CSS size container so the sleeve print, the pole label and the printed boxes stay out of frame at every width. Phones load the 800px file, wide screens the 1800px one, each preloaded only where shown.
+- Motion: on load a full-height strip of blue painter's tape peels off the line (the old wall's peel, made big) and the lines rise; then the photo drifts with the pointer (touch and scroll on phones). Reduced motion hides the tape and keeps it still; nothing needs JS.
+- The primer/green wall drawing left the hero; the lead and the Google chip (still opens the reviews panel) sit under the buttons. The phone logo no longer wraps. Everything below the hero, the form and its key are unchanged.
+- Palette: Green tape and harbor blue (#17202B, tape #7CC242, trim #1F4E79, page #FFFFFF, photo shade .76).

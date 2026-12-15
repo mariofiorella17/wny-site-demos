@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0E1C2B">
+<meta name="theme-color" content="#161D24">
 <title>Kandefer Plumbing &amp; Heating | Plumber in West Seneca, NY</title>
 <meta name="description" content="Family-owned plumbing and heating in West Seneca, NY. Drains, sewers, water heaters, gas lines and remodels. Free estimates. Call (716) 668-4677.">
 <link rel="canonical" href="https://mariofiorella17.github.io/wny-site-demos/kandefer-plumbing-heating/">
@@ -13,13 +13,15 @@
 <meta property="og:description" content="Family-owned plumbing and heating in West Seneca, NY. Drains, sewers, water heaters, gas lines and remodels. Free estimates. Call (716) 668-4677.">
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/kandefer-plumbing-heating/">
 <meta name="twitter:card" content="summary">
+<link rel="preload" as="image" href="images/hero-photo-800.jpg" media="(max-width: 800px)">
+<link rel="preload" as="image" href="images/hero-photo-1800.jpg" media="(min-width: 801px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.className += " js";</script>
 <style>
 /* ---------- tokens ---------- */
-:root { --ink: #0E1C2B; --ink2: #16293D; --paper: #F6F3EE; --paper2: #ECE5DA; --card: #FFFFFF; --muted: #4F5E6E; --line: #DCD4C7; --copper: #C05621; --copper2: #9A3F12; --copperlt: #E07B44; --water: #2A6F97; --waterlt: #7FD0F5; --sage: #3F8F5A; --display: "Archivo", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --body: "Source Sans 3", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --ink: #161D24; --ink2: #202A33; --paper: #F1F4F6; --paper2: #E2E8EC; --card: #FFFFFF; --muted: #4B5764; --line: #D2D9DF; --copper: #0B7B98; --copper2: #075A70; --copperlt: #4FD1E6; --water: #2A6F97; --waterlt: #9BE3F5; --sage: #3F8F5A; --display: "Archivo", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --body: "Source Sans 3", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --ink-rgb: 22,29,36; --card-rgb: 255,255,255; --copperlt-rgb: 79,209,230; --paper-rgb: 241,244,246; --on-dark-mute: #A9B6C2; --on-dark: #C9D2DB; --copper3: #04394A; --on-dark2: #C9D3DD; --on-dark3: #E3E9EF; --ink3: #1C252E; --brass: #C9A15A; --field: #76828F; --msg: #E3F5FA; --msg-line: #A9DCEA; --logo-bg: #24303B; --ground: #26323D; }
 
 /* ---------- base ---------- */
 * { box-sizing: border-box; }
@@ -35,56 +37,60 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .draft { background: var(--ink); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
 
 /* ---------- header ---------- */
-.hdr { position: sticky; top: 0; z-index: 30; background: rgba(246,243,238,.95); backdrop-filter: blur(10px); border-bottom: 2px solid var(--line); }
+.hdr { position: sticky; top: 0; z-index: 30; background: rgba(var(--ink-rgb),.96); backdrop-filter: blur(10px); border-bottom: 2px solid rgba(var(--card-rgb),.1); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 78px; }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
 .logo svg { width: 42px; height: 42px; flex: none; }
 .logo b { display: block; font-family: var(--display); font-weight: 900; font-size: 1.45rem; line-height: 1; letter-spacing: -.01em; }
-.logo small { display: block; font-weight: 700; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+.logo small { display: block; font-weight: 700; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--on-dark-mute); margin-top: 3px; }
 nav.links { display: flex; gap: 24px; font-weight: 700; font-size: 1.05rem; margin-left: auto; }
-nav.links a { color: var(--ink); text-decoration: none; white-space: nowrap; }
-nav.links a:hover { color: var(--copper); }
+nav.links a { color: #fff; text-decoration: none; white-space: nowrap; }
+nav.links a:hover { color: var(--copperlt); }
 
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 14px; font: inherit; font-weight: 700; font-size: 1.1rem; text-decoration: none; background: var(--copper); color: #fff; border: 3px solid var(--copper); white-space: nowrap; cursor: pointer; box-shadow: 0 5px 0 var(--copper2); transition: transform .12s ease, box-shadow .12s ease, background .15s ease; }
 .btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--copper2); }
 .btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
-.btn-line { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: 0 5px 0 rgba(14,28,43,.25); }
+.btn-line { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: 0 5px 0 rgba(var(--ink-rgb),.25); }
 .btn-line:hover { background: var(--ink); color: #fff; }
 .btn-light { background: #fff; color: var(--ink); border-color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.35); }
 
-/* ---------- hero ---------- */
-.hero { position: relative; padding: 56px 0 72px; overflow: hidden; }
-.hero::before { content: ""; position: absolute; width: 620px; height: 620px; right: -180px; top: -220px; border-radius: 50%; background: radial-gradient(closest-side, rgba(224,123,68,.22), transparent); pointer-events: none; }
-.hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
-.hero-grid > * { min-width: 0; }
-.pill { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 700; margin: 0 0 22px; }
-.pill i { width: 12px; height: 12px; border-radius: 50%; background: var(--copper); box-shadow: 0 0 0 4px rgba(192,86,33,.2); }
-h1 { font-weight: 900; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1; margin: 0 0 20px; letter-spacing: -.03em; }
-h1 span { color: var(--copper); }
-.lead { font-size: 1.3rem; color: var(--muted); max-width: 31em; margin: 0 0 30px; }
+/* ---------- hero: one navy base, a huge tight headline, the photo seen through a copper pipe-ring window with water running round it ---------- */
+.hero { --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--ink); color: #fff; min-height: calc(100svh - 126px); display: flex; }
+.hero-in { width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(28px, 5vh, 52px) 40px; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 56px; }
+.hero-copy { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.pill { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--card-rgb),.07); border: 2px solid rgba(var(--card-rgb),.2); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 700; margin: 0 0 clamp(18px, 3.5vh, 30px); }
+.pill i { width: 12px; height: 12px; border-radius: 50%; background: var(--copperlt); box-shadow: 0 0 0 4px rgba(var(--copperlt-rgb),.25); }
+h1 { font-weight: 900; font-size: clamp(3.4rem, 6.4vw, 6.6rem); line-height: .9; letter-spacing: -.045em; margin: 0 0 clamp(24px, 4.5vh, 40px); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
+h1 .ln { display: block; white-space: nowrap; animation: up .8s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 90ms + 150ms); }
+@keyframes up { from { opacity: 0; transform: translate3d(0, .35em, 0); } }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.where { display: flex; align-items: flex-start; gap: 10px; margin: 24px 0 0; font-size: 1.08rem; color: var(--muted); }
-.where .ic { color: var(--copper); margin-top: 3px; }
-.rigwrap { position: relative; width: 100%; max-width: 470px; justify-self: center; }
-.rig { display: block; width: 100%; height: auto; border-radius: 28px; box-shadow: 0 30px 60px rgba(14,28,43,.3), 14px 14px 0 var(--paper2); }
-.rig .pipe-b { fill: none; stroke: #6E2C0C; stroke-width: 28; }
-.rig .pipe { fill: none; stroke: #C05621; stroke-width: 22; }
-.rig .shine { fill: none; stroke: rgba(255,255,255,.16); stroke-width: 4; }
-.rig .flow { fill: none; stroke: var(--waterlt); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 10 16; animation: flow 1.6s linear infinite; }
-.rig .wheel { transform-origin: 225px 206px; animation: spin 14s linear infinite; }
-.rig .needle { transform-origin: 80px 46px; animation: sway 4.5s ease-in-out infinite alternate; }
-.rig .drop { animation: drip 2.6s ease-in infinite; }
-.rig .heat { fill: none; stroke: var(--copperlt); stroke-width: 3; stroke-linecap: round; animation: heat 3s ease-in-out infinite; }
-.rig .heat.h2 { animation-delay: -1s; } .rig .heat.h3 { animation-delay: -2s; }
+.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
+.hero .btn-line { color: #fff; border-color: #fff; background: rgba(var(--ink-rgb),.6); box-shadow: 0 5px 0 rgba(0,0,0,.35); }
+.hero .btn-line:hover { background: #fff; color: var(--ink); }
+.facts { list-style: none; margin: clamp(26px, 5vh, 44px) 0 0; padding: 16px 0 0; border-top: 2px solid rgba(var(--card-rgb),.16); display: grid; gap: 8px; font-size: 1.05rem; color: var(--on-dark); }
+.facts li { display: flex; align-items: flex-start; gap: 10px; }
+.facts .ic { color: var(--copperlt); margin-top: 3px; }
+.facts .m-only { display: none; }
+/* the window: a copper ring (the logo's pipe) with a dashed line of water running round it */
+.hero-win { position: relative; min-height: 340px; animation: win .9s .1s cubic-bezier(.2,.75,.2,1) both; }
+@keyframes win { from { opacity: 0; transform: scale(.96); } }
+.ring { position: absolute; inset: 0; z-index: 2; border: 14px solid var(--copper); border-radius: 44px; box-shadow: 0 0 0 4px var(--copper3), inset 0 0 0 4px var(--copper3), 0 30px 70px rgba(0,0,0,.45); pointer-events: none; }
+.flow { position: absolute; inset: 7px; z-index: 3; width: calc(100% - 14px); height: calc(100% - 14px); overflow: visible; pointer-events: none; }
+.flow rect { fill: none; stroke: var(--waterlt); stroke-width: 3; stroke-dasharray: 10 16; stroke-linecap: round; animation: flow 1.8s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -52; } }
-@keyframes spin { to { transform: rotate(360deg); } }
-@keyframes sway { from { transform: rotate(-55deg); } to { transform: rotate(35deg); } }
-@keyframes drip { 0%, 30% { transform: translateY(0); opacity: 0; } 40% { opacity: 1; } 100% { transform: translateY(150px); opacity: 0; } }
-@keyframes heat { 0% { transform: translateY(8px); opacity: 0; } 50% { opacity: .9; } 100% { transform: translateY(-14px); opacity: 0; } }
-.motto { position: absolute; right: -14px; bottom: 30px; max-width: 230px; background: #fff; border: 3px solid var(--copper); border-radius: 18px; padding: 14px 18px; transform: rotate(-4deg); box-shadow: 0 16px 34px rgba(14,28,43,.3); }
-.motto p { margin: 0 0 4px; font-family: var(--display); font-weight: 800; font-size: 1.12rem; line-height: 1.2; }
-.motto span { font-size: .92rem; color: var(--muted); font-weight: 600; }
+.glass { position: absolute; inset: 14px; border-radius: 30px; overflow: hidden; background: var(--ink2); }
+/* only one part of the stock photo may ever show: the box is a size container and the picture is scaled from it, so the watch face, the printed labels and the person's face stay out of frame at every width */
+.hero-photo { position: absolute; inset: 0; overflow: hidden; container-type: size; transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -12px), 0) scale(calc(1.08 + var(--zoom) * .08)); will-change: transform; }
+.hero-photo img { --fw: .411; --fh: .452; --cx: .2056; --cy: .5444; --w: max(calc(100cqw / var(--fw)), calc(133.34cqh / var(--fh))); position: absolute; max-width: none; width: var(--w); height: calc(var(--w) * .75); left: calc(50cqw - var(--w) * var(--cx)); top: calc(50cqh - var(--w) * .75 * var(--cy)); }
+/* the same photo also fills the whole first screen behind the headline, shaded deep in navy, and drifts the other way for depth */
+.hero-back { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.hero-back .hero-photo { transform: translate3d(calc(var(--px) * 12px), calc(var(--py) * 8px), 0) scale(calc(1.1 + var(--zoom) * .06)); }
+.hero-back::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(var(--ink-rgb),.94) 0%, rgba(var(--ink-rgb),.88) 50%, rgba(var(--ink-rgb),.8) 100%), linear-gradient(0deg, rgba(var(--ink-rgb),.9) 0%, rgba(var(--ink-rgb),0) 35%); }
+.glass .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(var(--ink-rgb),.15) 0%, rgba(var(--ink-rgb),.1) 55%, rgba(var(--ink-rgb),.85) 100%); }
+.motto { position: absolute; left: 22px; right: 22px; bottom: 20px; margin: 0; z-index: 1; }
+.motto q { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(1.25rem, 1.9vw, 1.6rem); line-height: 1.15; letter-spacing: -.02em; quotes: "\201C" "\201D"; }
+.motto span { display: block; margin-top: 4px; font-size: .95rem; font-weight: 600; color: var(--on-dark); }
 
 /* ---------- strip ---------- */
 .strip { overflow: hidden; background: var(--ink); padding: 16px 0; }
@@ -105,6 +111,7 @@ h2 { font-weight: 900; font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.0
 .opt:hover { transform: translateY(-3px); border-color: var(--copper); }
 .opt[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .result { display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center; text-align: left; background: var(--paper2); border: 3px dashed var(--line); border-radius: 26px; padding: 26px 30px; }
+.racts { display: grid; gap: 12px; }
 .result .badge { width: 64px; height: 64px; border-radius: 18px; background: var(--copper); color: #fff; display: grid; place-items: center; }
 .result .badge .ic { width: 32px; height: 32px; }
 .result h3 { margin: 0 0 4px; font-size: 1.7rem; line-height: 1.1; }
@@ -113,7 +120,7 @@ h2 { font-weight: 900; font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.0
 /* services */
 .svc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .card { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; border-top: 8px solid var(--c, var(--copper)); transition: transform .2s ease, box-shadow .2s ease; }
-.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(14,28,43,.12); }
+.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(var(--ink-rgb),.12); }
 .card .ico { width: 52px; height: 52px; border-radius: 15px; background: var(--paper2); color: var(--c, var(--copper)); display: grid; place-items: center; margin: 0 0 16px; }
 .card .ico .ic { width: 27px; height: 27px; }
 .card h3 { margin: 0 0 6px; font-size: 1.35rem; line-height: 1.15; }
@@ -126,22 +133,22 @@ h2 { font-weight: 900; font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.0
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
 .stat { background: var(--ink); color: #fff; border-radius: 22px; padding: 24px 26px; }
 .stat b { display: block; font-family: var(--display); font-weight: 900; font-size: 2.8rem; line-height: 1; color: var(--copperlt); letter-spacing: -.02em; }
-.stat span { font-size: 1.1rem; color: #C9D6E2; }
+.stat span { font-size: 1.1rem; color: var(--on-dark2); }
 
 /* basement */
 .basement { background: var(--ink); color: #fff; overflow: hidden; }
 .bgrid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 52px; align-items: center; }
 .basement h2 { color: #fff; }
-.basement .sub { color: #C9D6E2; margin-bottom: 26px; }
-.seg { display: inline-flex; background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.2); border-radius: 999px; padding: 5px; gap: 4px; margin: 0 0 18px; }
+.basement .sub { color: var(--on-dark2); margin-bottom: 26px; }
+.seg { display: inline-flex; background: rgba(var(--card-rgb),.08); border: 2px solid rgba(var(--card-rgb),.2); border-radius: 999px; padding: 5px; gap: 4px; margin: 0 0 18px; }
 .seg button { font: inherit; font-weight: 700; font-size: 1.05rem; color: #fff; background: transparent; border: 0; border-radius: 999px; padding: 0 20px; min-height: 48px; cursor: pointer; }
 .seg button[aria-pressed="true"] { background: #fff; color: var(--ink); }
-.cap { font-size: 1.15rem; color: #E4ECF3; min-height: 3.4em; margin: 0 0 22px; }
-.bw { background: #13263A; border: 2px solid rgba(255,255,255,.14); border-radius: 26px; padding: 14px; }
+.cap { font-size: 1.15rem; color: var(--on-dark3); min-height: 3.4em; margin: 0 0 22px; }
+.bw { background: var(--ink3); border: 2px solid rgba(var(--card-rgb),.14); border-radius: 26px; padding: 14px; }
 .bw svg { display: block; width: 100%; height: auto; }
 .bw .flood { transform-origin: 130px 216px; transform: scaleY(0); }
 .bw .flap { transform-origin: 310px 230px; transform: rotate(-70deg); transition: transform .5s ease; }
-.bw .back { fill: none; stroke: #C9A15A; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 10 12; animation: back 1.1s linear infinite; }
+.bw .back { fill: none; stroke: var(--brass); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 10 12; animation: back 1.1s linear infinite; }
 .bw .part, .bw .ok { opacity: 0; transition: opacity .4s ease; }
 .bw .full { transition: opacity .4s ease; }
 .bw:not(.on) .flood { animation: rise 3.2s ease-in-out infinite alternate; }
@@ -189,18 +196,21 @@ details[open] summary::after { content: "\2212"; }
 .loc h3 { margin: 0 0 2px; font-size: 1.15rem; }
 .loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
 .loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 28px; padding: 30px; box-shadow: 0 22px 50px rgba(14,28,43,.12); }
+.form { background: #fff; border: 2px solid var(--line); border-radius: 28px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--ink-rgb),.12); }
 .form h3 { margin: 0 0 4px; font-size: 1.7rem; }
 .form > p { margin: 0; color: var(--muted); }
 .form label { display: block; font-weight: 700; margin: 16px 0 6px; }
-.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 14px; }
+.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--field); border-radius: 14px; }
 .form textarea { min-height: 110px; resize: vertical; }
-.form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--copper); background: #fff; }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--copper); background: #fff; }
 .form .btn { width: 100%; margin-top: 22px; }
-.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 14px; background: #FBEEE6; border: 2px solid #F0C9AE; font-size: 1.05rem; }
+.form blockquote { margin: 22px 0 0; padding-left: 14px; border-left: 4px solid var(--copper); }
+.form blockquote p { margin: 0; font-style: italic; }
+.form cite { font-style: normal; color: var(--muted); font-size: 1rem; }
+.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 14px; background: var(--msg); border: 2px solid var(--msg-line); font-size: 1.05rem; }
 
 /* footer + callbar */
-footer { background: var(--ink); color: #C9D6E2; padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
+footer { background: var(--ink); color: var(--on-dark2); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
 footer a { color: #fff; }
 .callbar { display: none; }
 
@@ -211,39 +221,56 @@ footer a { color: #fff; }
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) { nav.links { display: none; } }
 @media (max-width: 1020px) {
-  .hero-grid, .bgrid, .cgrid { grid-template-columns: 1fr; gap: 44px; }
+  .bgrid, .cgrid { grid-template-columns: 1fr; gap: 44px; }
+  .hero-in { grid-template-columns: minmax(0, 1fr); gap: 26px; align-content: start; }
+  .hero-win { order: -1; min-height: 0; height: clamp(150px, 24vh, 320px); }
   .svc { grid-template-columns: repeat(2, 1fr); }
   .opts { grid-template-columns: repeat(2, 1fr); }
   .steps, .stats { grid-template-columns: 1fr; gap: 34px 18px; }
   .stats { gap: 14px; }
-  .result { grid-template-columns: auto 1fr; } .result .btn { grid-column: 1 / -1; }
+  .result { grid-template-columns: auto 1fr; } .result .racts { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
   html { font-size: 106.25%; }
   section.block { padding: 54px 0; }
-  .hero { padding: 30px 0 52px; }
+  .hero { min-height: calc(100svh - 151px); }
+  .hero-in { padding: 16px 16px 30px; gap: 20px; }
+  .hero-copy { padding: 0 6px; }
+  .ring { border-width: 10px; border-radius: 30px; } .flow { inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); } .glass { inset: 10px; border-radius: 20px; }
+  .glass .shade { background: linear-gradient(180deg, rgba(var(--ink-rgb),.1) 0%, rgba(var(--ink-rgb),.6) 40%, rgba(var(--ink-rgb),.92) 100%); }
+  .motto { left: 18px; right: 18px; bottom: 16px; text-shadow: 0 1px 12px rgba(var(--ink-rgb),.8); } .motto q { font-size: 1.12rem; } .motto span { font-size: .82rem; margin-top: 2px; }
+  .pill { display: none; } .facts .m-only { display: flex; }
+  h1 { font-size: min(13vw, 4rem); margin-bottom: 22px; }
+  .hero .btn-big { min-height: 62px; }
   .hide-m { display: none; }
   .logo b { font-size: 1.25rem; } .logo svg { width: 38px; height: 38px; }
+  .logo small { font-size: .64rem; letter-spacing: .12em; white-space: nowrap; }
   .actions .btn { width: 100%; }
   .svc, .quotes { grid-template-columns: 1fr; }
   .opts { gap: 10px; } .opt { min-height: 72px; font-size: 1.02rem; padding: 10px 8px; border-radius: 16px; }
   .result { padding: 20px; gap: 14px; } .result .badge { width: 52px; height: 52px; } .result h3 { font-size: 1.4rem; }
-  .motto { right: 4px; bottom: -18px; max-width: 210px; } .rigwrap { margin-bottom: 18px; }
   .seg { display: flex; } .seg button { flex: 1; padding: 0 10px; font-size: .98rem; }
   .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
   .form { padding: 24px 20px; }
-  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(246,243,238,.97); border-top: 2px solid var(--line); }
-  .callbar .btn { width: 100%; }
-  body { padding-bottom: 86px; }
+  .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--paper-rgb),.97); border-top: 2px solid var(--line); transition: transform .25s ease, visibility .25s; }
+  .callbar .btn { flex: 1; min-width: 0; padding: 0 12px; }
+  .callbar.off { transform: translateY(100%); visibility: hidden; }
+  .form { scroll-margin-top: 122px; }
+  html { scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  footer { padding-bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, .rig .flow, .rig .wheel, .rig .needle, .rig .drop, .rig .heat, .bw .back, .bw:not(.on) .flood { animation: none; }
-  .rig .drop, .rig .heat { opacity: 0; }
+  .track, h1 .ln, .hero-win, .flow rect, .bw .back, .bw:not(.on) .flood { animation: none; }
+  .hero-photo { transform: scale(1.08); will-change: auto; }
   .bw:not(.on) .flood { transform: scaleY(1); }
   .js .rev { opacity: 1; transform: none; transition: none; }
-  .btn, .opt, .card, .bw .flap { transition: none; }
+  .btn, .opt, .card, .bw .flap, .callbar { transition: none; }
 }
+/* drawing and logo colors use the color variables */
+[fill="#C05621"] { fill: var(--copper); } [stroke="#C05621"] { stroke: var(--copper); } [fill="#9A3F12"] { fill: var(--copper2); }
+[fill="#7FD0F5"] { fill: var(--waterlt); } [stroke="#7FD0F5"] { stroke: var(--waterlt); }
+[fill="#1D3650"] { fill: var(--logo-bg); } [fill="#233A50"] { fill: var(--ground); } [fill="#0E1C2B"] { fill: var(--ink); } [fill="#F6F3EE"] { fill: var(--paper); }
 </style>
 </head>
 <body>
@@ -252,7 +279,7 @@ footer a { color: #fff; }
 
 <header class="hdr"><div class="wrap bar">
   <a class="logo" href="#top">
-    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0E1C2B"/><path d="M8 13h13a9 9 0 0 1 9 9v10" fill="none" stroke="#C05621" stroke-width="6.5" stroke-linecap="round"/><path d="M8 13h13a9 9 0 0 1 9 9v10" fill="none" stroke="#7FD0F5" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/></svg>
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1D3650"/><path d="M8 13h13a9 9 0 0 1 9 9v10" fill="none" stroke="#C05621" stroke-width="6.5" stroke-linecap="round"/><path d="M8 13h13a9 9 0 0 1 9 9v10" fill="none" stroke="#7FD0F5" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/></svg>
     <span><b>Kandefer</b><small>Plumbing &amp; Heating</small></span>
   </a>
   <nav class="links" aria-label="Page sections"><a href="#services">Services</a><a href="#basement">Flooded basements</a><a href="#estimate">Free estimates</a><a href="#contact">Contact</a></nav>
@@ -261,54 +288,27 @@ footer a { color: #fff; }
 
 <main id="top">
 
-<section class="hero"><div class="wrap hero-grid">
-  <div>
-    <p class="pill"><i aria-hidden="true"></i>Family owned and operated &middot; West Seneca, NY</p>
-    <h1>Plumbing and heating, <span>from West Seneca.</span></h1>
-    <p class="lead">Residential, commercial and service work. Drains and sewers, water heaters, gas lines, flooded basements and more, with free estimates on all work.</p>
+<section class="hero">
+<div class="hero-back" aria-hidden="true"><div class="hero-photo"><picture><source media="(min-width: 801px)" srcset="images/hero-photo-1800.jpg"><img src="images/hero-photo-800.jpg" width="800" height="600" alt="" decoding="async"></picture></div></div>
+<div class="hero-in">
+  <div class="hero-copy">
+    <p class="pill"><i aria-hidden="true"></i>Family owned and operated</p>
+    <h1><span class="ln" style="--i:0">Plumbing &amp;</span> <span class="ln" style="--i:1">heating in</span> <span class="ln" style="--i:2">West Seneca.</span></h1>
     <div class="actions">
       <a class="btn btn-big" href="tel:+17166684677">Call (716) 668-4677</a>
-      <a class="btn btn-big btn-line" href="#help">What&rsquo;s going on?</a>
+      <a class="btn btn-big btn-line" href="#eform">Get a free estimate</a>
     </div>
-    <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>238 Lein Rd and 2247 Union Rd, West Seneca, NY 14224</span></p>
+    <ul class="facts">
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>238 Lein Rd and 2247 Union Rd, West Seneca, NY 14224</span></li>
+      <li class="m-only"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Family owned and operated.</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Residential, commercial and service work. Free estimates on all work.</span></li>
+    </ul>
   </div>
-  <div class="rigwrap">
-    <svg class="rig" viewBox="0 0 400 420" role="img" aria-label="Drawing of copper pipes with a valve, a pressure gauge, a dripping faucet and a warm radiator">
-      <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1"/></pattern></defs>
-      <rect width="400" height="420" rx="28" fill="#13263A"/>
-      <rect width="400" height="420" rx="28" fill="url(#grid)"/>
-      <path d="M80 100V72" stroke="#6E2C0C" stroke-width="14" stroke-linecap="round"/>
-      <path d="M80 100V72" stroke="#B8C3CC" stroke-width="8" stroke-linecap="round"/>
-      <path class="pipe-b" d="M-10 110H130q20 0 20 20v100q0 20 20 20h110q20 0 20-20v-80q0-20 20-20h44"/>
-      <path class="pipe" d="M-10 110H130q20 0 20 20v100q0 20 20 20h110q20 0 20-20v-80q0-20 20-20h44"/>
-      <path class="shine" d="M-10 104H130q26 0 26 26v100q0 14 14 14h110q14 0 14-14v-80q0-26 26-26h44"/>
-      <path class="flow" d="M-10 110H130q20 0 20 20v100q0 20 20 20h110q20 0 20-20v-80q0-20 20-20h44"/>
-      <rect x="66" y="96" width="28" height="28" rx="5" fill="#9A3F12"/>
-      <rect x="135" y="171" width="30" height="18" rx="4" fill="#9A3F12"/>
-      <rect x="285" y="181" width="30" height="18" rx="4" fill="#9A3F12"/>
-      <path d="M354 130h10q16 0 16 16v12" fill="none" stroke="#6E2C0C" stroke-width="26"/>
-      <path d="M354 130h10q16 0 16 16v12" fill="none" stroke="#C05621" stroke-width="20"/>
-      <rect x="368" y="154" width="24" height="10" rx="3" fill="#9A3F12"/>
-      <path class="drop" d="M380 170c-4 6-6 9-6 12a6 6 0 0 0 12 0c0-3-2-6-6-12z" fill="#7FD0F5"/>
-      <rect x="221" y="214" width="8" height="24" fill="#B8C3CC"/>
-      <rect x="209" y="234" width="32" height="32" rx="6" fill="#9A3F12"/>
-      <g class="wheel" fill="none" stroke="#D9DEE4" stroke-width="5" stroke-linecap="round"><circle cx="225" cy="206" r="20"/><path d="M225 186v40M205 206h40M211 192l28 28M239 192l-28 28" stroke-width="3"/></g>
-      <circle cx="225" cy="206" r="5" fill="#C05621"/>
-      <circle cx="80" cy="46" r="32" fill="#F6F3EE" stroke="#B8C3CC" stroke-width="5"/>
-      <g stroke="#0E1C2B" stroke-width="2.5" stroke-linecap="round"><path d="M62.7 56l-4.3 2.5M60.3 42.5l-4.9-.9M67.1 30.7l-3.2-3.8M80 26v-5M92.9 30.7l3.2-3.8M99.7 42.5l4.9-.9"/><path d="M97.3 56l4.3 2.5" stroke="#C05621"/></g>
-      <g class="needle"><path d="M80 46V23" stroke="#C05621" stroke-width="3.5" stroke-linecap="round"/></g>
-      <circle cx="80" cy="46" r="4.5" fill="#0E1C2B"/>
-      <g transform="translate(28 300)">
-        <path class="heat" d="M30 -6c-6-7 6-12 0-19s6-12 0-19"/>
-        <path class="heat h2" d="M64 -6c-6-7 6-12 0-19s6-12 0-19"/>
-        <path class="heat h3" d="M98 -6c-6-7 6-12 0-19s6-12 0-19"/>
-        <rect x="0" y="0" width="128" height="10" rx="5" fill="#B8C3CC"/>
-        <g fill="#D9DEE4" stroke="#9AA7B4" stroke-width="2"><rect x="6" y="5" width="14" height="74" rx="7"/><rect x="26" y="5" width="14" height="74" rx="7"/><rect x="46" y="5" width="14" height="74" rx="7"/><rect x="66" y="5" width="14" height="74" rx="7"/><rect x="86" y="5" width="14" height="74" rx="7"/><rect x="106" y="5" width="14" height="74" rx="7"/></g>
-        <rect x="0" y="72" width="128" height="10" rx="5" fill="#B8C3CC"/>
-        <rect x="10" y="82" width="10" height="14" rx="3" fill="#9AA7B4"/><rect x="108" y="82" width="10" height="14" rx="3" fill="#9AA7B4"/>
-      </g>
-    </svg>
-    <div class="motto"><p>&ldquo;We fix what your husband repaired.&rdquo;</p><span>The Kandefer motto</span></div>
+  <div class="hero-win">
+    <div class="glass" aria-hidden="true"><div class="hero-photo"><picture><source media="(min-width: 801px)" srcset="images/hero-photo-1800.jpg"><img src="images/hero-photo-800.jpg" width="800" height="600" alt="" fetchpriority="high" decoding="async"></picture></div><div class="shade"></div></div>
+    <div class="ring" aria-hidden="true"></div>
+    <svg class="flow" aria-hidden="true"><rect width="100%" height="100%" rx="37"/></svg>
+    <p class="motto"><q>We fix what your husband repaired.</q><span>The Kandefer motto</span></p>
   </div>
 </div></section>
 
@@ -330,7 +330,7 @@ footer a { color: #fff; }
   <div class="result rev" aria-live="polite">
     <span class="badge" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4 10-10"/></svg></span>
     <div><h3 id="rt">Drain cleaning and sewer service</h3><p id="rp">Plugged sewer or backed-up kitchen sink? We snake it, jet it, from grease to roots, and can run a camera down the line to find the problem.</p></div>
-    <a class="btn btn-big" href="tel:+17166684677">Call for a free estimate</a>
+    <div class="racts"><a class="btn btn-big" href="tel:+17166684677">Call for a free estimate</a><a class="btn btn-big btn-line" href="#f-need" id="fill">Start a request for this</a></div>
   </div>
 </div></section>
 
@@ -435,8 +435,9 @@ footer a { color: #fff; }
     <label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name">
     <label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
     <label for="f-need">What do you need?</label>
-    <select id="f-need" name="need"><option>Drain or sewer</option><option>Flooded basement or check valve</option><option>Water heater</option><option>Leak, toilet or fixture</option><option>Gas line</option><option>Heating or maintenance</option><option>Remodel or new home</option><option>Commercial job</option><option>Something else</option></select>
+    <select id="f-need" name="need"><option value="" selected>Choose one</option><option>Drain or sewer</option><option>Flooded basement or check valve</option><option>Water heater</option><option>Leak, toilet or fixture</option><option>Gas line</option><option>Heating or maintenance</option><option>Remodel or new home</option><option>Commercial job</option><option>Something else</option></select>
     <label for="f-msg">Anything else we should know?</label><textarea id="f-msg" name="message" rows="4"></textarea>
+    <blockquote><p>&ldquo;Been around for a very long time and are reasonable and fair.&rdquo;</p><cite>CJ N., Alignable recommendation</cite></blockquote>
     <button class="btn btn-big" type="submit">Send request</button>
     <p class="msg" id="fmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to the shop.</p>
   </form>
@@ -445,7 +446,7 @@ footer a { color: #fff; }
 </main>
 
 <footer><div class="wrap">&copy; 2026 Kandefer Plumbing &amp; Heating, Inc. 238 Lein Rd and 2247 Union Rd, West Seneca, NY 14224. <a href="tel:+17166684677">(716) 668-4677</a></div></footer>
-<div class="callbar"><a class="btn btn-big" href="tel:+17166684677">Call (716) 668-4677</a></div>
+<div class="callbar"><a class="btn btn-big" href="tel:+17166684677" aria-label="Call (716) 668-4677">Call</a><a class="btn btn-big btn-line" href="#eform">Quote</a></div>
 
 <script>
 (function () {
@@ -459,13 +460,18 @@ footer a { color: #fff; }
     remodel: ['Remodels and new homes', 'All the plumbing for kitchen and bathroom remodels, basement bathroom additions and new homes.'],
     biz: ['Commercial plumbing', 'New builds, design builds, private and bid work, grease trap service and preventative maintenance programs.']
   };
-  var opts = document.querySelectorAll('.opt'), rt = document.getElementById('rt'), rp = document.getElementById('rp');
+  /* each picker choice and the matching option in the form's "What do you need?" */
+  var N = { drain: 'Drain or sewer', flood: 'Flooded basement or check valve', hot: 'Water heater', leak: 'Leak, toilet or fixture', gas: 'Gas line', heat: 'Heating or maintenance', remodel: 'Remodel or new home', biz: 'Commercial job' };
+  var opts = document.querySelectorAll('.opt'), rt = document.getElementById('rt'), rp = document.getElementById('rp'), need = document.getElementById('f-need'), cur = 'drain';
   opts.forEach(function (o) {
     o.addEventListener('click', function () {
-      var k = o.getAttribute('data-k'); rt.textContent = P[k][0]; rp.textContent = P[k][1];
+      var k = o.getAttribute('data-k'); cur = k; need.value = N[k]; rt.textContent = P[k][0]; rp.textContent = P[k][1];
       opts.forEach(function (x) { x.setAttribute('aria-pressed', x === o ? 'true' : 'false'); });
     });
   });
+
+  /* "Start a request" fills the choice (even for the first card) and puts the box in the middle of the screen, no keyboard */
+  document.getElementById('fill').addEventListener('click', function (e) { e.preventDefault(); need.value = N[cur]; need.scrollIntoView({ block: 'center' }); });
 
   var bw = document.getElementById('bw'), cap = document.getElementById('bwcap'), seg = document.querySelectorAll('.seg button');
   var CAP = ['Without a check valve, when the sewer backs up it can push sewage up through the floor drain and into the basement.', 'With an automatic back water check valve, the flap closes and the sewage stops at the valve. Your basement stays dry, home or away.'];
@@ -482,6 +488,43 @@ footer a { color: #fff; }
   if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .1 });
   els.forEach(function (e) { io.observe(e); });
+
+  /* Call and Quote bar: steps aside while the form is on screen, back at the footer */
+  var bar = document.querySelector('.callbar'), formIn = false, footIn = false;
+  function sync() { bar.classList.toggle('off', formIn && !footIn); }
+  new IntersectionObserver(function (en) { formIn = en[en.length - 1].isIntersecting; sync(); }).observe(document.getElementById('eform'));
+  new IntersectionObserver(function (en) { footIn = en[en.length - 1].isIntersecting; sync(); }, { rootMargin: '0px 0px -110px 0px' }).observe(document.querySelector('footer'));
+})();
+</script>
+<script>
+/* Hero photo: drifts with the mouse; on phones it follows touch and zooms slowly as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cur = { x: 0, y: 0, z: 0 }, to = { x: 0, y: 0, z: 0 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function frame() {
+    cur.x += (to.x - cur.x) * .07; cur.y += (to.y - cur.y) * .07; cur.z += (to.z - cur.z) * .07;
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) > .003;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) to.y = -to.z; go();
+  }, { passive: true });
 })();
 </script>
 </body>

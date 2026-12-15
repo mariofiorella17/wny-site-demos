@@ -1,0 +1,5 @@
+# Hero test (HERO-5): what changed
+- First screen is now one deep plum base (#150D22, the site's own dark) at about 100svh, running up behind the floating nav, with a huge tight Space Grotesk headline, "Smoke & vapor in Buffalo.", whose "&" carries the sign's pink-blue-teal gradient.
+- Behind it is the shop's own storefront photo (images/hero.jpg, already in the live demo), washed in the sign's neon colors. The wash turns and the photo drifts with the mouse; on phones touch and scroll do the same, and the smoke wisps drift the other way. Reduced motion = still; nothing needs JS.
+- On phones the sign sits in a clear window under the nav, and the headline, Call (teal) and Order ahead (pink outline) sit below it; the rating pill moves under the buttons. The old framed photo card, 716 sticker and giant outlined 716 left the hero (the Rep the 716 band below keeps the 716 theme).
+- Everything below the hero (age gate, snow, strip, order form, reviews panel, JSON-LD, noindex, Place an order bar) is unchanged.

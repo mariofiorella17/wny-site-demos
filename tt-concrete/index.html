@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#2B2D30">
+<meta name="theme-color" content="#1F2A36">
+<link rel="icon" href="data:,">
 <title>T &amp; T Concrete | Decorative Concrete in Lackawanna, NY</title>
 <meta name="description" content="Decorative and conventional concrete in Lackawanna, NY: patios, driveways, floors, steps and curbs. ACI trained crew. Call (716) 824-5292.">
 <link rel="canonical" href="https://mariofiorella17.github.io/wny-site-demos/tt-concrete/">
@@ -16,10 +17,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/patio-stamped.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.className += " js";</script>
 <style>
-:root { --ink: #2B2D30; --ink2: #3A3D41; --paper: #EFEDE8; --paper2: #E2DED6; --card: #FFFFFF; --muted: #5D6168; --line: #D3CEC4; --teal: #0F6E6E; --teal2: #0A4F4F; --sand: #D9A441; --sandlt: #F2D58F; --display: "Big Shoulders Display", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --ink: #1F2A36; --ink2: #2C3A48; --paper: #EEF1F4; --paper2: #DEE4EA; --card: #FFFFFF; --muted: #4E5966; --line: #CDD5DD; --teal: #2B5C8A; --teal2: #1E4469; --sand: #F08A24; --sandlt: #F8C38A; --display: "Big Shoulders Display", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "IBM Plex Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --paper-rgb: 238,241,244; --ink-rgb: 31,42,54; --card-rgb: 255,255,255; --sand-rgb: 240,138,36; --sand2: #B8600C; --on-dark-nav: #E2E8EE; --teal3: #102C47; --on-dark: #EBEFF3; --on-dark2: #C3CCD6; --panel: #18222D; --owner-ink: #D3E0EE; --field: #768190; --msg: #E4EDF6; --msg-line: #B3C9DE; --m-shade-mid: .8; --m-shade-low: .9; }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--paper); overflow-x: hidden; }
@@ -30,10 +32,12 @@ img { max-width: 100%; display: block; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 99; }
 .skip:focus { left: 12px; }
-a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--sand); outline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+footer a:focus-visible { outline-color: var(--sand); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .draft { background: var(--ink); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
 
-.hdr { position: sticky; top: 0; z-index: 30; background: rgba(239,237,232,.95); backdrop-filter: blur(10px); border-bottom: 2px solid var(--line); }
+.hdr { position: sticky; top: 0; z-index: 30; background: rgba(var(--paper-rgb),.95); backdrop-filter: blur(10px); border-bottom: 2px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 78px; }
 .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
 .logo svg { width: 46px; height: 46px; flex: none; }
@@ -46,34 +50,42 @@ nav.links a:hover { color: var(--teal); }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 6px; font: inherit; font-weight: 700; font-size: 1.1rem; text-decoration: none; background: var(--teal); color: #fff; border: 3px solid var(--teal); white-space: nowrap; cursor: pointer; box-shadow: 0 5px 0 var(--teal2); transition: transform .12s ease, box-shadow .12s ease, background .15s ease; }
 .btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--teal2); }
 .btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
-.btn-line { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: 0 5px 0 rgba(43,45,48,.25); }
+.btn-line { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: 0 5px 0 rgba(var(--ink-rgb),.25); }
 .btn-line:hover { background: var(--ink); color: #fff; }
-.btn-sand { background: var(--sand); border-color: var(--sand); color: var(--ink); box-shadow: 0 5px 0 #A67A22; }
+.btn-sand { background: var(--sand); border-color: var(--sand); color: var(--ink); box-shadow: 0 5px 0 var(--sand2); }
 
-/* hero */
-.hero { position: relative; padding: 56px 0 90px; overflow: hidden; }
-.hero::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(43,45,48,.07) 1.4px, transparent 1.6px), radial-gradient(rgba(43,45,48,.05) 1px, transparent 1.2px); background-size: 18px 18px, 11px 11px; background-position: 0 0, 5px 7px; pointer-events: none; }
-.hero-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 54px; align-items: center; }
-.hero-grid > * { min-width: 0; }
-.tag { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: #fff; border-radius: 6px; padding: 8px 16px; font-weight: 600; margin: 0 0 22px; font-size: .98rem; }
-.tag b { color: var(--sandlt); }
-h1 { font-weight: 900; font-size: clamp(3rem, 6.6vw, 5.4rem); line-height: .9; margin: 0 0 22px; }
-h1 span { color: var(--teal); }
-.lead { font-size: 1.28rem; color: var(--muted); max-width: 31em; margin: 0 0 30px; }
+/* first screen: one deep charcoal, a huge headline, and their own stamped patio photo that tilts like you're looking across the slab (pointer, touch or scroll) */
+.hdr.dark { background: var(--ink); backdrop-filter: none; border-bottom: 1px solid rgba(var(--card-rgb),.12); }
+.hdr.dark .logo { color: #fff; }
+.hdr.dark .logo small { color: var(--sandlt); }
+.hdr.dark nav.links a { color: var(--on-dark-nav); }
+.hdr.dark nav.links a:hover { color: var(--sandlt); }
+.hdr.dark .btn { background: var(--sand); border-color: var(--sand); color: var(--ink); box-shadow: 0 5px 0 var(--sand2); }
+.hdr.dark .btn:hover { box-shadow: 0 3px 0 var(--sand2); }
+.hdr.dark a:focus-visible { outline-color: var(--sandlt); }
+.hero { --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--ink); color: #fff; min-height: calc(100svh - 122px); display: flex; perspective: 1400px; }
+.hero-photo { position: absolute; inset: -4% -4% -4% 36%; z-index: -3; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); transform-origin: 50% 60%; transform: rotateY(calc(var(--px) * -4deg)) rotateX(calc(var(--py) * 3deg)) scale(calc(1.04 + var(--zoom) * .08)); will-change: transform; }
+.hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 46% 70%; }
+.hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(var(--ink-rgb),.97) 0%, rgba(var(--ink-rgb),.92) 40%, rgba(var(--ink-rgb),.5) 62%, rgba(var(--ink-rgb),.3) 84%, rgba(var(--ink-rgb),.5) 100%), linear-gradient(0deg, rgba(var(--ink-rgb),.85), rgba(var(--ink-rgb),0) 34%), linear-gradient(180deg, rgba(var(--ink-rgb),.6), rgba(var(--ink-rgb),0) 22%); }
+/* aggregate speck over everything, moving a little less than the photo, so the slab has depth */
+.hero-grit { position: absolute; inset: -20px; z-index: -1; pointer-events: none; background-image: radial-gradient(rgba(var(--card-rgb),.07) 1.3px, transparent 1.6px), radial-gradient(rgba(var(--sand-rgb),.08) 1px, transparent 1.3px); background-size: 19px 19px, 12px 12px; background-position: 0 0, 6px 7px; transform: translate3d(calc(var(--px) * 8px), calc(var(--py) * 6px + var(--zoom) * -20px), 0); }
+.hero-in { width: 100%; max-width: 1320px; margin: 0 auto; padding: clamp(26px, 5.5vh, 60px) 40px 34px; display: flex; flex-direction: column; align-items: flex-start; }
+.tag { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--ink-rgb),.7); color: #fff; border: 2px solid rgba(var(--card-rgb),.2); border-radius: 6px; padding: 7px 16px; font-weight: 600; margin: 0 0 clamp(16px, 3vh, 26px); font-size: .98rem; }
+.tag i { width: 12px; height: 12px; border-radius: 2px; background: var(--sand); }
+h1 { font-weight: 900; font-size: clamp(4.4rem, 10vw, 9.4rem); line-height: .84; letter-spacing: -.005em; margin: 0 0 clamp(26px, 4.6vh, 46px); color: #fff; max-width: 7.4em; transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
+h1 .w { display: inline-block; overflow: hidden; padding: .05em .02em .03em; margin: -.05em -.02em -.03em; vertical-align: top; }
+h1 .w > span { display: inline-block; animation: rise .85s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 80ms); }
+@keyframes rise { from { transform: translateY(105%); } }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.where { display: flex; align-items: flex-start; gap: 10px; margin: 24px 0 0; font-size: 1.08rem; color: var(--muted); }
-.where .ic { color: var(--teal); margin-top: 3px; }
-
-.slab { position: relative; width: 100%; max-width: 560px; justify-self: center; }
-.slab .ph { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 30px 60px rgba(43,45,48,.3); transform: rotate(1.5deg); border: 10px solid #fff; }
-.slab .ph img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.slab .ph2 { position: absolute; width: 46%; left: -34px; bottom: -46px; border-radius: 10px; overflow: hidden; border: 8px solid #fff; box-shadow: 0 20px 40px rgba(43,45,48,.3); transform: rotate(-4deg); }
-.slab .ph2 img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
-.trowel { position: absolute; right: -16px; top: -30px; width: 150px; transform: rotate(14deg); filter: drop-shadow(0 14px 18px rgba(0,0,0,.3)); animation: trowel 4s ease-in-out infinite; }
-@keyframes trowel { 0%, 100% { transform: rotate(14deg) translateX(0); } 50% { transform: rotate(10deg) translateX(-18px); } }
-.aci { position: absolute; right: 14px; bottom: -36px; background: var(--sand); color: var(--ink); border-radius: 8px; padding: 12px 16px; max-width: 230px; box-shadow: 0 14px 30px rgba(43,45,48,.3); transform: rotate(2deg); }
-.aci b { display: block; font-family: var(--display); font-weight: 900; font-size: 1.5rem; line-height: 1; text-transform: uppercase; }
-.aci span { font-size: .92rem; font-weight: 600; }
+.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
+.hero .btn-sand:hover { box-shadow: 0 3px 0 var(--sand2); }
+.hero .btn-teal { box-shadow: 0 5px 0 var(--teal3); }
+.hero .btn-teal:hover { box-shadow: 0 3px 0 var(--teal3); }
+.hero-foot { margin-top: auto; padding-top: 34px; width: 100%; max-width: 880px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; }
+.hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(var(--card-rgb),.2); font-size: 1.05rem; line-height: 1.5; color: var(--on-dark); }
+.hero-foot em { color: #fff; }
+.where { display: flex; align-items: flex-start; gap: 10px; }
+.where .ic { color: var(--sand); margin-top: 3px; }
 
 .strip { overflow: hidden; background: var(--ink); padding: 15px 0; border-block: 6px solid var(--sand); }
 .track { display: flex; gap: 42px; width: max-content; animation: slide 34s linear infinite; font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; color: #fff; }
@@ -98,10 +110,10 @@ h2 { font-weight: 900; font-size: clamp(2.5rem, 5.2vw, 4rem); line-height: .95; 
 .type[hidden] { display: none; } .type { text-transform: capitalize; }
 .pinfo h3 { margin: 0 0 6px; font-size: 2.1rem; line-height: 1; }
 .pinfo p { margin: 0 0 22px; font-size: 1.15rem; color: var(--muted); min-height: 3.2em; }
-.pphoto { margin: 0; position: relative; border-radius: 10px; overflow: hidden; background: var(--paper2); box-shadow: 0 24px 50px rgba(43,45,48,.2); }
+.pphoto { margin: 0; position: relative; border-radius: 10px; overflow: hidden; background: var(--paper2); box-shadow: 0 24px 50px rgba(var(--ink-rgb),.2); }
 .pphoto img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: opacity .35s ease; }
 .pphoto img.fade { opacity: 0; }
-.pphoto figcaption { position: absolute; left: 14px; bottom: 14px; background: rgba(43,45,48,.88); color: #fff; padding: 8px 14px; border-radius: 6px; font-weight: 600; font-size: .98rem; }
+.pphoto figcaption { position: absolute; left: 14px; bottom: 14px; background: rgba(var(--ink-rgb),.88); color: #fff; padding: 8px 14px; border-radius: 6px; font-weight: 600; font-size: .98rem; }
 
 /* services */
 .svc { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
@@ -114,14 +126,14 @@ h2 { font-weight: 900; font-size: clamp(2.5rem, 5.2vw, 4rem); line-height: .95; 
 
 /* why */
 .why { background: var(--ink); color: #fff; position: relative; overflow: hidden; }
-.why::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.06) 1.4px, transparent 1.6px); background-size: 16px 16px; pointer-events: none; }
+.why::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(var(--card-rgb),.06) 1.4px, transparent 1.6px); background-size: 16px 16px; pointer-events: none; }
 .wgrid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 50px; align-items: center; }
 .why h2 { color: #fff; } .why h2 span { color: var(--sandlt); }
-.why .sub { color: #C8CCD2; }
+.why .sub { color: var(--on-dark2); }
 .trained { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-.trained li { display: flex; gap: 14px; align-items: center; background: rgba(255,255,255,.06); border: 2px solid rgba(255,255,255,.14); border-radius: 8px; padding: 14px 18px; font-size: 1.1rem; font-weight: 600; }
+.trained li { display: flex; gap: 14px; align-items: center; background: rgba(var(--card-rgb),.06); border: 2px solid rgba(var(--card-rgb),.14); border-radius: 8px; padding: 14px 18px; font-size: 1.1rem; font-weight: 600; }
 .trained li b { width: 40px; height: 40px; border-radius: 6px; background: var(--sand); color: var(--ink); display: grid; place-items: center; flex: none; font-family: var(--display); font-size: 1.35rem; }
-.layers { background: #23252A; border: 2px solid rgba(255,255,255,.14); border-radius: 10px; padding: 16px; }
+.layers { background: var(--panel); border: 2px solid rgba(var(--card-rgb),.14); border-radius: 10px; padding: 16px; }
 .layers svg { display: block; width: 100%; height: auto; }
 .layers .l { transform-box: fill-box; transform-origin: center; }
 .js .layers .l { opacity: 0; transform: translateY(-30px); transition: opacity .6s ease, transform .6s ease; }
@@ -133,8 +145,27 @@ h2 { font-weight: 900; font-size: clamp(2.5rem, 5.2vw, 4rem); line-height: .95; 
 .gal figure { margin: 0; position: relative; border-radius: 8px; overflow: hidden; background: var(--paper2); }
 .gal img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
 .gal figure:hover img { transform: scale(1.05); }
-.gal figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(43,45,48,.85); color: #fff; padding: 5px 10px; border-radius: 5px; font-size: .88rem; font-weight: 600; }
+.gal figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(var(--ink-rgb),.85); color: #fff; padding: 5px 10px; border-radius: 5px; font-size: .88rem; font-weight: 600; }
 .gal .w2 { grid-column: span 2; } .gal .h2 { grid-row: span 2; }
+.zoom { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: zoom-in; border-radius: inherit; }
+.zoom::before { content: "+"; position: absolute; z-index: 1; left: 10px; top: 10px; width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font: 700 1.3rem/1 var(--body); pointer-events: none; }
+.zoom:focus-visible { outline: none; }
+.zoom:focus-visible::after { content: ""; position: absolute; inset: 0; border: 4px solid var(--ink); outline: 3px solid var(--sand); outline-offset: -7px; border-radius: inherit; pointer-events: none; }
+html.lock { overflow: hidden; }
+.lb { border: 0; padding: 0; margin: auto; background: transparent; color: #fff; width: min(94vw, 860px); max-width: none; max-height: 96vh; overflow: visible; }
+.lb::backdrop { background: rgba(20,21,23,.9); }
+.lb .box { background: var(--ink); border-radius: 10px; padding: 14px; max-height: 96vh; overflow: auto; }
+.lb .top, .lb .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lb .top { margin: 0 0 12px; }
+.lb .n { margin: 0; font-weight: 600; }
+.lb img { display: block; width: 100%; height: auto; max-height: calc(96vh - 240px); min-height: 120px; object-fit: contain; border-radius: 6px; background: #1D1F22; }
+.lb .cap { margin: 12px 0 0; font-weight: 600; min-height: 1.6em; }
+.lb .row { margin-top: 12px; }
+.lb button { font: inherit; font-weight: 700; min-height: 48px; min-width: 48px; border-radius: 6px; cursor: pointer; }
+.lb .nav { flex: 1; padding: 0 20px; background: var(--sand); border: 3px solid var(--sand); color: var(--ink); font-size: 1.1rem; }
+.lb .x { display: grid; place-items: center; padding: 0; background: transparent; border: 2px solid #fff; color: #fff; }
+.lb .x svg { width: 22px; height: 22px; }
+.lb button:focus-visible { outline-color: var(--sand); }
 
 /* quotes */
 .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 10px; }
@@ -145,12 +176,12 @@ h2 { font-weight: 900; font-size: clamp(2.5rem, 5.2vw, 4rem); line-height: .95; 
 .owner { margin: 40px auto 0; max-width: 900px; background: var(--teal); color: #fff; border-radius: 10px; padding: 30px 34px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
 .owner svg { width: 60px; height: 60px; }
 .owner p { margin: 0 0 4px; font-family: var(--display); font-weight: 800; font-size: 1.7rem; line-height: 1.1; text-transform: uppercase; }
-.owner span { color: #CFE6E6; }
+.owner span { color: var(--owner-ink); }
 
 /* steps */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 14px; }
 .step { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 10px; padding: 34px 26px 26px; }
-.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 6px; background: var(--sand); color: var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-size: 1.8rem; box-shadow: 0 5px 0 #A67A22; }
+.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 6px; background: var(--sand); color: var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-size: 1.8rem; box-shadow: 0 5px 0 var(--sand2); }
 .step h3 { margin: 0 0 6px; font-size: 1.7rem; }
 .step p { margin: 0; color: var(--muted); font-size: 1.1rem; }
 .step a { color: var(--ink); font-weight: 700; }
@@ -173,17 +204,17 @@ details[open] summary::after { content: "\2212"; }
 .loc h3 { margin: 0 0 2px; font-size: 1.5rem; }
 .loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
 .loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 12px; padding: 30px; box-shadow: 0 22px 50px rgba(43,45,48,.12); border-top: 10px solid var(--teal); }
+.form { background: #fff; border: 2px solid var(--line); border-radius: 12px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--ink-rgb),.12); border-top: 10px solid var(--teal); }
 .form h3 { margin: 0 0 4px; font-size: 2.1rem; }
 .form > p { margin: 0; color: var(--muted); }
 .form label { display: block; font-weight: 700; margin: 16px 0 6px; }
-.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 6px; }
+.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--field); border-radius: 6px; }
 .form textarea { min-height: 110px; resize: vertical; }
-.form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--teal); background: #fff; }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--teal); background: #fff; }
 .form .btn { width: 100%; margin-top: 22px; }
-.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 6px; background: #E3F1F1; border: 2px solid #B4D8D8; font-size: 1.05rem; }
+.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 6px; background: var(--msg); border: 2px solid var(--msg-line); font-size: 1.05rem; }
 
-footer { background: var(--ink); color: #C8CCD2; padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
+footer { background: var(--ink); color: var(--on-dark2); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
 footer a { color: #fff; }
 .callbar { display: none; }
 .js .rev { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
@@ -191,44 +222,56 @@ footer a { color: #fff; }
 
 @media (max-width: 1080px) { nav.links { display: none; } }
 @media (max-width: 1020px) {
-  .hero-grid, .pgrid, .wgrid, .cgrid { grid-template-columns: 1fr; gap: 48px; }
+  .hero-photo { inset: -4%; -webkit-mask-image: none; mask-image: none; }
+  .hero-photo img { object-position: 40% 70%; }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--ink-rgb),.86), rgba(var(--ink-rgb),var(--m-shade-mid)) 40%, rgba(var(--ink-rgb),var(--m-shade-low)) 70%, rgba(var(--ink-rgb),.92)); }
+  .pgrid, .wgrid, .cgrid { grid-template-columns: 1fr; gap: 48px; }
   .svc, .quotes { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; gap: 34px; }
   .gal { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
-  .slab { margin-bottom: 30px; }
 }
 @media (max-width: 640px) {
   html { font-size: 106.25%; }
   section.block { padding: 56px 0; }
-  .hero { padding: 30px 0 70px; }
+  .hero { min-height: calc(100svh - 148px); }
+  .hero-in { padding: 20px 24px 30px; }
+  .tag { font-size: .8rem; padding: 6px 10px; gap: 8px; white-space: nowrap; }
+  h1 { font-size: min(15.5vw, 6.4rem); }
+  .hero .btn-big { min-height: 62px; }
+  .hero-foot { grid-template-columns: 1fr; gap: 14px; padding-top: 28px; }
   .hide-m { display: none; }
-  .logo b { font-size: 1.45rem; } .logo svg { width: 40px; height: 40px; }
+  .logo b { font-size: 1.3rem; white-space: nowrap; } .logo svg { width: 40px; height: 40px; } .logo { gap: 10px; }
+  .hdr .bar { gap: 10px; } .hdr .bar > .btn { padding: 0 16px; }
   .actions .btn { width: 100%; }
-  .trowel { width: 100px; right: -6px; top: -26px; }
-  .slab .ph2 { left: -8px; bottom: -40px; width: 42%; }
-  .aci { right: 0; bottom: -44px; max-width: 190px; } .aci b { font-size: 1.25rem; }
   .seg { display: flex; } .seg button { flex: 1; padding: 0 10px; font-size: .98rem; }
   .gal { grid-auto-rows: 140px; gap: 10px; } .gal .w2 { grid-column: span 2; }
   .owner { grid-template-columns: 1fr; padding: 24px; } .owner p { font-size: 1.4rem; }
   .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
   .form { padding: 24px 20px; }
-  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(239,237,232,.97); border-top: 2px solid var(--line); }
-  .callbar .btn { width: 100%; }
-  body { padding-bottom: 86px; }
+  .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--paper-rgb),.97); border-top: 2px solid var(--line); transition: transform .25s ease, visibility .25s; }
+  .callbar .btn { flex: 1; min-width: 0; padding: 0 12px; }
+  .callbar.off { transform: translateY(100%); visibility: hidden; }
+  .form { scroll-margin-top: 122px; }
+  html { scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  footer { padding-bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, .trowel { animation: none; }
+  .track, h1 .w > span { animation: none; }
+  .hero-photo { transform: scale(1.04); will-change: auto; }
+  .hero-grit { transform: none; }
   .js .rev, .js .layers .l { opacity: 1; transform: none; transition: none; }
-  .btn, .type, .gal img, .pphoto img { transition: none; }
+  .btn, .type, .gal img, .pphoto img, .callbar { transition: none; }
 }
+/* drawings and logo use the color variables */
+[fill="#2B2D30"] { fill: var(--ink); } [fill="#D9A441"] { fill: var(--sand); } [fill="#F2D58F"] { fill: var(--sandlt); }
 </style>
 </head>
 <body>
 <a class="skip" href="#projects">Skip to project types</a>
 <div class="draft">Draft design made for T &amp; T Concrete, Inc. Not published.</div>
 
-<header class="hdr"><div class="wrap bar">
+<header class="hdr dark"><div class="wrap bar">
   <a class="logo" href="#top">
     <svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="6" fill="#2B2D30"/><rect x="6" y="28" width="34" height="12" rx="2" fill="#B9B4AA"/><g fill="#8E897F"><circle cx="11" cy="32" r="1.4"/><circle cx="19" cy="36" r="1.2"/><circle cx="27" cy="31" r="1.3"/><circle cx="35" cy="35" r="1.4"/></g><text x="23" y="23" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-weight="900" font-size="17" fill="#D9A441">T&amp;T</text></svg>
     <span><b>T &amp; T Concrete</b><small>Lackawanna, NY</small></span>
@@ -239,24 +282,23 @@ footer a { color: #fff; }
 
 <main id="top">
 
-<section class="hero"><div class="wrap hero-grid">
-  <div>
-    <p class="tag"><b>Decorative</b> and conventional concrete</p>
-    <h1>Don&rsquo;t let anyone tell you <span>concrete is concrete.</span></h1>
-    <p class="lead">Custom decorative concrete patios, driveways and pavement, plus conventional floors, driveways, patios, steps and curbs. Installed by a crew trained and certified by the American Concrete Institute.</p>
+<section class="hero">
+  <div class="hero-photo" aria-hidden="true"><img src="img/patio-stamped.jpg" width="800" height="533" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-grit" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="tag"><i aria-hidden="true"></i>Patios, driveways, steps, curbs and floors</p>
+    <h1><span class="w"><span style="--i:0">Decorative</span></span> <span class="w"><span style="--i:1">concrete</span></span> <span class="w"><span style="--i:2">in</span></span> <span class="w"><span style="--i:3">Lackawanna.</span></span></h1>
     <div class="actions">
-      <a class="btn btn-big" href="tel:+17168245292">Call for a quote</a>
-      <a class="btn btn-big btn-line" href="#work">See the work</a>
+      <a class="btn btn-big btn-sand" href="tel:+17168245292">Call (716) 824-5292</a>
+      <a class="btn btn-big btn-teal" href="#eform">Get a quote</a>
     </div>
-    <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>2560 Hamburg Turnpike (Route 5), Lackawanna, NY 14218</span></p>
+    <div class="hero-foot">
+      <p><em>&ldquo;Don&rsquo;t let anyone tell you concrete is concrete.&rdquo;</em> Crew trained and certified by the American Concrete Institute.</p>
+      <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>2560 Hamburg Turnpike (Route 5), Lackawanna, NY 14218</span></p>
+    </div>
   </div>
-  <div class="slab">
-    <div class="ph"><img src="img/patio-stamped.jpg" alt="A large decorative concrete patio with steps behind a house, by T and T Concrete" width="800" height="533"></div>
-    <div class="ph2"><img src="img/steps-stamped.jpg" alt="Decorative concrete steps up to a porch" width="800" height="533"></div>
-    <svg class="trowel" viewBox="0 0 160 110" aria-hidden="true"><path d="M8 70l100-40 40 30-100 40z" fill="#B8BEC6" stroke="#6C737D" stroke-width="3" stroke-linejoin="round"/><path d="M20 72l92-36" stroke="#fff" stroke-width="3" opacity=".6"/><path d="M80 56l18-26" stroke="#6C737D" stroke-width="6" stroke-linecap="round"/><rect x="84" y="8" width="56" height="20" rx="10" fill="#0F6E6E" transform="rotate(-18 112 18)"/></svg>
-    <div class="aci"><b>ACI trained</b><span>Crew trained and certified by the American Concrete Institute</span></div>
-  </div>
-</div></section>
+</section>
 
 <div class="strip" aria-hidden="true"><div class="track"><span>Decorative patios</span><span>Driveways</span><span>Color stained borders</span><span>Exposed aggregate</span><span>Steps</span><span>Curbs</span><span>Floors</span><span>Decorative patios</span><span>Driveways</span><span>Color stained borders</span><span>Exposed aggregate</span><span>Steps</span><span>Curbs</span><span>Floors</span></div></div>
 
@@ -271,7 +313,7 @@ footer a { color: #fff; }
       </div>
       <div class="types" id="types"></div>
       <div class="pinfo" aria-live="polite"><h3 id="pt"></h3><p id="pp"></p></div>
-      <a class="btn btn-big" href="#contact">Ask for a quote on this</a>
+      <a class="btn btn-big" href="#f-type" id="ask">Ask for a quote on this</a>
     </div>
     <figure class="pphoto rev"><img id="pimg" src="img/patio-curved.jpg" alt="" width="800" height="600"><figcaption id="pcap"></figcaption></figure>
   </div>
@@ -314,13 +356,13 @@ footer a { color: #fff; }
   <div class="rev"><h2>Our work</h2>
   <p class="sub">Patios, driveways, steps and pool surrounds by T &amp; T Concrete.</p></div>
   <div class="gal">
-    <figure class="w2 h2 rev"><img src="img/patio-backyard.jpg" alt="Backyard decorative patio with outdoor furniture" loading="lazy" width="800" height="533"><figcaption>Backyard patio</figcaption></figure>
-    <figure class="rev"><img src="img/driveway-border.jpg" alt="Driveway with a contrasting border in front of a garage" loading="lazy" width="800" height="777"><figcaption>Driveway with border</figcaption></figure>
-    <figure class="rev"><img src="img/porch-steps.jpg" alt="Decorative concrete porch steps" loading="lazy" width="800" height="600"><figcaption>Porch and steps</figcaption></figure>
-    <figure class="w2 rev"><img src="img/pool-natural.jpg" alt="Decorative concrete around a pond and patio" loading="lazy" width="800" height="449"><figcaption>Pool with natural features</figcaption></figure>
-    <figure class="w2 rev"><img src="img/driveway-curve.jpg" alt="New curved concrete driveway" loading="lazy" width="800" height="600"><figcaption>Driveway</figcaption></figure>
-    <figure class="rev"><img src="img/walk-border.jpg" alt="Walkway with a colored border along a garden bed" loading="lazy" width="800" height="449"><figcaption>Walk with color border</figcaption></figure>
-    <figure class="rev"><img src="img/pool-deck.jpg" alt="Concrete deck around an in-ground pool" loading="lazy" width="800" height="449"><figcaption>Pool deck</figcaption></figure>
+    <figure class="w2 h2 rev"><img src="img/patio-backyard.jpg" alt="Brick-colored patio behind a house with red umbrellas, a dining table, cushioned chairs and a grill" loading="lazy" width="800" height="533"><figcaption>Backyard patio</figcaption></figure>
+    <figure class="rev"><img src="img/driveway-border.jpg" alt="Tan pebbled driveway with dark brown stripes in front of a white garage door with stone trim" loading="lazy" width="800" height="777"><figcaption>Driveway with border</figcaption></figure>
+    <figure class="rev"><img src="img/porch-steps.jpg" alt="Brown steps with a brick pattern leading up to a wooden front door, with bare dirt around them" loading="lazy" width="800" height="600"><figcaption>Porch and steps</figcaption></figure>
+    <figure class="w2 rev"><img src="img/pool-natural.jpg" alt="Backyard pool with rocks and plants along its edge and a concrete deck behind it, in front of a gray house" loading="lazy" width="800" height="449"><figcaption>Pool with natural features</figcaption></figure>
+    <figure class="w2 rev"><img src="img/driveway-curve.jpg" alt="Curved light gray concrete driveway leading to a house, with yellow tape along its edges and mailboxes in the foreground" loading="lazy" width="800" height="600"><figcaption>Driveway</figcaption></figure>
+    <figure class="rev"><img src="img/walk-border.jpg" alt="Light concrete walk with a tan border curving around a bed of shrubs and pumpkins" loading="lazy" width="800" height="449"><figcaption>Walk with color border</figcaption></figure>
+    <figure class="rev"><img src="img/pool-deck.jpg" alt="Gray concrete deck with straight joints around an in-ground pool and a small hot tub" loading="lazy" width="800" height="449"><figcaption>Pool deck</figcaption></figure>
   </div>
 </div></section>
 
@@ -370,7 +412,7 @@ footer a { color: #fff; }
     <label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name">
     <label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
     <label for="f-type">Project</label>
-    <select id="f-type" name="project"><option>Decorative patio</option><option>Decorative driveway</option><option>Decorative pavement</option><option>Driveway</option><option>Patio</option><option>Steps</option><option>Curbs</option><option>Floor</option><option>Something else</option></select>
+    <select id="f-type" name="project"><option value="" selected>Choose one</option><option>Decorative patio</option><option>Decorative driveway</option><option>Decorative pavement</option><option>Driveway</option><option>Patio</option><option>Steps</option><option>Curbs</option><option>Floor</option><option>Something else</option></select>
     <label for="f-msg">Project details and your availability</label><textarea id="f-msg" name="message" rows="4"></textarea>
     <button class="btn btn-big" type="submit">Send request</button>
     <p class="msg" id="fmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to T &amp; T Concrete.</p>
@@ -379,8 +421,15 @@ footer a { color: #fff; }
 
 </main>
 
+<dialog class="lb" id="lb" aria-label="Photo viewer"><div class="box">
+  <div class="top"><p class="n" id="lbn" role="status"></p><button class="x" type="button" id="lbx" aria-label="Close photo viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <img id="lbi" alt="" width="800" height="533">
+  <p class="cap" id="lbc"></p>
+  <div class="row"><button class="nav" type="button" id="lbp">Previous</button><button class="nav" type="button" id="lbnx">Next</button></div>
+</div></dialog>
+
 <footer><div class="wrap">&copy; 2026 T &amp; T Concrete, Inc. 2560 Hamburg Turnpike (Route 5), Lackawanna, NY 14218. <a href="tel:+17168245292">(716) 824-5292</a></div></footer>
-<div class="callbar"><a class="btn btn-big" href="tel:+17168245292">Call for a quote (716) 824-5292</a></div>
+<div class="callbar"><a class="btn btn-big" href="tel:+17168245292" aria-label="Call (716) 824-5292">Call</a><a class="btn btn-big btn-line" href="#eform">Quote</a></div>
 
 <script>
 (function () {
@@ -398,25 +447,79 @@ footer a { color: #fff; }
     ]
   };
   var style = 'dec', types = document.getElementById('types'), pt = document.getElementById('pt'), pp = document.getElementById('pp'), img = document.getElementById('pimg'), cap = document.getElementById('pcap'), lastImg = 'img/patio-curved.jpg', lastCap = 'Curved decorative patio';
+  /* all 10 photos: file, short caption, what the photo shows (used by the picker and the photo viewer) */
+  var PH = [
+    ['img/patio-stamped.jpg', 'Patio with steps', 'Gray patio with a fan pattern and a border, with a round table and chairs and a flight of steps up to the back of a house'],
+    ['img/steps-stamped.jpg', 'Corner steps', 'Corner steps with a tile pattern leading up to a porch with wicker chairs and a glass table'],
+    ['img/patio-curved.jpg', 'Curved decorative patio', 'Tan patio with a rounded edge next to gravel and lawn, with a table and chairs under a canopy and two round steps at the doors'],
+    ['img/patio-backyard.jpg', 'Backyard patio', 'Brick-colored patio behind a house with red umbrellas, a dining table, cushioned chairs and a grill'],
+    ['img/driveway-border.jpg', 'Driveway with border', 'Tan pebbled driveway with dark brown stripes in front of a white garage door with stone trim'],
+    ['img/porch-steps.jpg', 'Porch and steps', 'Brown steps with a brick pattern leading up to a wooden front door, with bare dirt around them'],
+    ['img/pool-natural.jpg', 'Pool with natural features', 'Backyard pool with rocks and plants along its edge and a concrete deck behind it, in front of a gray house'],
+    ['img/driveway-curve.jpg', 'Driveway', 'Curved light gray concrete driveway leading to a house, with yellow tape along its edges and mailboxes in the foreground'],
+    ['img/walk-border.jpg', 'Walk with color border', 'Light concrete walk with a tan border curving around a bed of shrubs and pumpkins'],
+    ['img/pool-deck.jpg', 'Pool deck', 'Gray concrete deck with straight joints around an in-ground pool and a small hot tub']
+  ];
+  function altOf(src) { for (var i = 0; i < PH.length; i++) { if (PH[i][0] === src) return PH[i][2]; } return ''; }
+  var sel = document.getElementById('f-type'), curKey = 'dec:patio', lastSet = null;
+  /* picker choice and the matching option in the form's Project box ("Floors, steps and curbs" has none, so it leaves the box alone) */
+  var FORM = { 'dec:patio': 'Decorative patio', 'dec:drive': 'Decorative driveway', 'dec:pave': 'Decorative pavement', 'dec:steps': 'Steps', 'con:drive': 'Driveway', 'con:patio': 'Patio', 'con:more': '' };
+  function fill() {
+    var v = FORM[curKey] || '';
+    if (v) { sel.value = v; lastSet = v; } else if (lastSet && sel.value === lastSet) { sel.value = ''; lastSet = null; }
+  }
   function show(item) {
+    curKey = style + ':' + item[0];
     pt.textContent = item[1]; pp.textContent = item[2];
     var src = item[3] || lastImg, c = item[4] || lastCap;
     if (item[3]) { lastImg = item[3]; lastCap = item[4]; }
-    if (img.getAttribute('src') !== src) { img.classList.add('fade'); setTimeout(function () { img.src = src; img.alt = c; cap.textContent = c; img.classList.remove('fade'); }, 200); } else { img.alt = c; cap.textContent = c; }
+    if (img.getAttribute('src') !== src) { img.classList.add('fade'); setTimeout(function () { img.src = src; img.alt = altOf(src); cap.textContent = c; img.classList.remove('fade'); }, 200); } else { img.alt = altOf(src); cap.textContent = c; }
   }
   function build() {
     types.innerHTML = '';
     P[style].forEach(function (item, i) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'type'; b.textContent = item[1].replace(/^Decorative |^Custom /, ''); b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
-      b.addEventListener('click', function () { types.querySelectorAll('.type').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); show(item); });
+      b.addEventListener('click', function () { types.querySelectorAll('.type').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); show(item); fill(); });
       types.appendChild(b);
     });
     show(P[style][0]);
   }
   document.querySelectorAll('.seg button').forEach(function (b) {
-    b.addEventListener('click', function () { style = b.getAttribute('data-s'); document.querySelectorAll('.seg button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); build(); });
+    b.addEventListener('click', function () { style = b.getAttribute('data-s'); document.querySelectorAll('.seg button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); build(); if (lastSet && sel.value === lastSet) fill(); });
   });
   build();
+  /* "Ask for a quote on this" fills the Project box and puts it in the middle of the screen, no keyboard */
+  document.getElementById('ask').addEventListener('click', function (e) { e.preventDefault(); fill(); sel.scrollIntoView({ block: 'center' }); });
+
+  /* Photo viewer: every photo opens in a native dialog */
+  var dlg = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbc = document.getElementById('lbc'), lbn = document.getElementById('lbn'), cur = 0, opener = null;
+  function go(i) { cur = (i + PH.length) % PH.length; lbi.src = PH[cur][0]; lbi.alt = PH[cur][2]; lbc.textContent = PH[cur][1]; lbn.textContent = 'Photo ' + (cur + 1) + ' of ' + PH.length; }
+  function openLb(src, btn) {
+    for (var i = 0; i < PH.length; i++) { if (PH[i][0] === src) { go(i); break; } }
+    opener = btn; dlg.showModal(); document.documentElement.classList.add('lock');
+  }
+  if (typeof dlg.showModal === 'function') {
+    document.querySelectorAll('.slab img, .gal img, #pimg').forEach(function (im) {
+      var b = document.createElement('button'), s = document.createElement('span');
+      b.type = 'button'; b.className = 'zoom'; b.setAttribute('aria-haspopup', 'dialog'); s.className = 'sr'; s.textContent = 'Enlarge photo: ';
+      im.parentNode.insertBefore(b, im); b.appendChild(s); b.appendChild(im);
+      b.addEventListener('click', function () { openLb(im.getAttribute('src'), b); });
+    });
+    document.getElementById('lbp').addEventListener('click', function () { go(cur - 1); });
+    document.getElementById('lbnx').addEventListener('click', function () { go(cur + 1); });
+    document.getElementById('lbx').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } else if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } });
+    dlg.addEventListener('close', function () {
+      document.documentElement.classList.remove('lock');
+      /* back to the photo that was opened; if the viewer moved on, to the page's button for the photo last shown */
+      var back = opener, all = document.querySelectorAll('.zoom');
+      if (!back || back.querySelector('img').getAttribute('src') !== PH[cur][0]) {
+        for (var i = 0; i < all.length; i++) { if (all[i].querySelector('img').getAttribute('src') === PH[cur][0]) { back = all[i]; break; } }
+      }
+      if (back) back.focus();
+    });
+  }
 
   document.getElementById('eform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('fmsg').hidden = false; });
 
@@ -424,6 +527,45 @@ footer a { color: #fff; }
   if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .1 });
   els.forEach(function (e) { io.observe(e); });
+
+  /* Call and Quote bar: steps aside while the form is on screen, back at the footer */
+  var bar = document.querySelector('.callbar'), formIn = false, footIn = false;
+  function sync() { bar.classList.toggle('off', formIn && !footIn); }
+  new IntersectionObserver(function (en) { formIn = en[en.length - 1].isIntersecting; sync(); }).observe(document.getElementById('eform'));
+  new IntersectionObserver(function (en) { footIn = en[en.length - 1].isIntersecting; sync(); }, { rootMargin: '0px 0px -110px 0px' }).observe(document.querySelector('footer'));
+})();
+</script>
+<script>
+/* Hero: the patio photo tilts toward the mouse like you're looking across the slab; on phones touch and scroll tilt it. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cur = { x: .7, y: -.6, z: .3 }, to = { x: 0, y: 0, z: 0 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function frame() {
+    var d = 0;
+    for (var k in to) { cur[k] += (to[k] - cur[k]) * .06; d += Math.abs(to[k] - cur[k]); }
+    hero.style.setProperty('--px', cur.x.toFixed(3));
+    hero.style.setProperty('--py', cur.y.toFixed(3));
+    hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    running = d > .003;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () {
+    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
+    to.z = Math.min(1, scrollY / h); if (!fine) to.y = to.z; go();
+  }, { passive: true });
+  go();
 })();
 </script>
 </body>

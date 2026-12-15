@@ -13,11 +13,13 @@
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/aprils-cleaning-service/">
 <meta property="og:image" content="https://mariofiorella17.github.io/wny-site-demos/aprils-cleaning-service/images/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#073A40">
+<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root { --cream: #FFFBF4; --mint: #DDF3EE; --mint2: #BFE8DF; --teal: #0E7C86; --teald: #0A5C64; --coral: #FF7A66; --cored: #D8503C; --butter: #FFE7A3; --ink: #1F3436; --muted: #536C6E; --line: #E4EDE9; --head: "Fredoka", ui-rounded, "Segoe UI", system-ui, sans-serif; --body: "Nunito", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
+:root { --cream: #FFFBF4; --mint: #DDF3EE; --mint2: #BFE8DF; --teal: #0E7C86; --teald: #0A5C64; --coral: #FF7A66; --cored: #D8503C; --butter: #FFE7A3; --ink: #1F3436; --muted: #536C6E; --line: #E4EDE9; --base-rgb: 7,58,64; --tint: #6FBFC4; --tint-m: #8FD0D3; --cta: #C4402B; --cta-ink: #fff; --cta-sh: #8F2A1B; --cta-sh2: #5E1C11; --cta-text: #C4402B; --on-base: #FFFBF4; --on-soft: #D5EEEB; --foot: #CBEAE6; --butter-ink: #5A3E00; --ico3: #F2B705; --ico3-ink: #4A3500; --ico4: #6CC1B4; --spark2: #FF9C8A; --glow: rgba(255,231,163,.55); --field: #6F8E90; --cream-rgb: 255,251,244; --head: "Fredoka", ui-rounded, "Segoe UI", system-ui, sans-serif; --body: "Nunito", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--cream); overflow-x: hidden; }
@@ -25,32 +27,41 @@ a { color: var(--teald); }
 .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
 .draft { background: var(--teald); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
-.hdr { position: sticky; top: 0; z-index: 30; background: rgba(255,251,244,.95); backdrop-filter: blur(10px); border-bottom: 2px solid var(--mint); }
+.hdr { position: sticky; top: 0; z-index: 30; background: rgba(var(--base-rgb),.97); backdrop-filter: blur(10px); border-bottom: 2px solid rgba(255,255,255,.1); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 80px; }
-.logo { display: flex; align-items: center; gap: 10px; font-family: var(--head); font-weight: 700; font-size: 1.55rem; color: var(--teal); text-decoration: none; }
-.logo svg { width: 34px; height: 34px; color: var(--coral); }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 28px; border-radius: 999px; font: inherit; font-family: var(--head); font-weight: 600; font-size: 1.1rem; text-decoration: none; background: var(--coral); color: #fff; border: 3px solid var(--coral); white-space: nowrap; box-shadow: 0 8px 0 var(--cored); transform: translateY(-4px); transition: transform .12s ease, box-shadow .12s ease; }
-.btn:hover { transform: translateY(0); box-shadow: 0 4px 0 var(--cored); }
+.logo { display: flex; align-items: center; gap: 10px; font-family: var(--head); font-weight: 700; font-size: 1.55rem; color: #fff; text-decoration: none; white-space: nowrap; }
+.logo svg { width: 34px; height: 34px; color: var(--butter); }
+.hdr .btn { box-shadow: 0 8px 0 var(--cta-sh2); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 28px; border-radius: 999px; font: inherit; font-family: var(--head); font-weight: 600; font-size: 1.1rem; text-decoration: none; background: var(--cta); color: var(--cta-ink); border: 3px solid var(--cta); white-space: nowrap; box-shadow: 0 8px 0 var(--cta-sh); transform: translateY(-4px); transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translateY(0); box-shadow: 0 4px 0 var(--cta-sh); }
 .btn-big { min-height: 62px; font-size: 1.25rem; padding: 0 34px; }
 .btn-line { background: #fff; color: var(--teald); border-color: var(--teal); box-shadow: 0 8px 0 var(--mint2); }
-.hero { position: relative; padding: 56px 0 90px; overflow: hidden; background: linear-gradient(180deg, var(--mint) 0%, var(--cream) 100%); }
-.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; position: relative; z-index: 1; }
-.blob1 { position: absolute; width: 360px; height: 360px; border-radius: 50%; background: var(--butter); right: -90px; top: -90px; opacity: .8; }
-.blob2 { position: absolute; width: 180px; height: 180px; border-radius: 50%; background: var(--mint2); left: -60px; bottom: 30px; }
-h1 { font-family: var(--head); font-weight: 700; font-size: clamp(2.6rem, 6.2vw, 4.6rem); line-height: 1.02; margin: 0 0 20px; color: var(--teal); letter-spacing: -0.015em; }
-h1 span { color: var(--coral); }
-.lead { font-size: 1.35rem; color: var(--muted); max-width: 30em; margin: 0 0 30px; }
+/* hero: one deep teal base, a huge rounded headline, the kitchen photo washed in teal that drifts with pointer, touch or scroll, and sparkles that float at different depths */
+.hero { --base: var(--base-rgb); --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: rgb(var(--base)); color: #fff; min-height: calc(100svh - 126px); display: flex; }
+.hero-photo { position: absolute; inset: 0 0 0 36%; z-index: -3; isolation: isolate; background: var(--tint); -webkit-mask-image: linear-gradient(90deg, transparent, #000 32%); mask-image: linear-gradient(90deg, transparent, #000 32%); transform-origin: 60% 30%; transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -10px), 0) scale(calc(1.06 + var(--zoom) * .08)); will-change: transform; }
+/* the picture box is 125% tall and pinned to the top, so the bottom fifth (an appliance maker's badge) is always cut away */
+.hero-photo img { position: absolute; left: 0; top: 0; width: 100%; height: 125%; object-fit: cover; object-position: 50% 0; mix-blend-mode: multiply; filter: saturate(.7); }
+.hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(var(--base),.97) 0%, rgba(var(--base),.93) 44%, rgba(var(--base),.6) 60%, rgba(var(--base),.12) 78%, rgba(var(--base),.3) 100%), linear-gradient(0deg, rgba(var(--base),.75) 0%, rgba(var(--base),0) 32%); }
+.sparks { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.sparks svg { position: absolute; width: var(--s); height: var(--s); left: var(--x); top: var(--y); color: var(--c, var(--butter)); transform: translate3d(calc(var(--px) * var(--d) * 22px), calc(var(--py) * var(--d) * 14px - var(--zoom) * var(--d) * 40px), 0); filter: drop-shadow(0 0 10px var(--glow)); }
+.sparks svg path { transform-origin: 12px 10px; animation: glint 3.6s ease-in-out infinite both; animation-delay: var(--t, 0s); }
+@keyframes glint { 0% { transform: scale(0) rotate(-40deg); opacity: 0; } 18% { transform: scale(1.1) rotate(0); opacity: 1; } 55% { transform: scale(.82) rotate(10deg); opacity: .9; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+.hero-in { width: 100%; max-width: 1140px; margin: 0 auto; padding: clamp(26px, 5vh, 58px) 24px 34px; display: flex; flex-direction: column; align-items: flex-start; }
+.stars { display: inline-flex; align-items: center; gap: 12px; background: #fff; color: var(--ink); border-radius: 999px; padding: 7px 20px 7px 8px; font-weight: 800; margin: 0 0 clamp(16px, 3vh, 28px); }
+.stars i { background: var(--butter); border-radius: 999px; padding: 5px 14px; font-style: normal; font-family: var(--head); font-weight: 700; color: var(--butter-ink); }
+h1 { font-family: var(--head); font-weight: 700; font-size: clamp(3.4rem, 8.4vw, 8.2rem); line-height: .92; letter-spacing: -0.03em; margin: 0 0 clamp(24px, 4.5vh, 44px); color: var(--on-base); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
+h1 .w { display: inline-block; animation: pop .8s cubic-bezier(.2,.9,.25,1.25) both; animation-delay: calc(var(--i) * 70ms); }
+h1 .br { display: block; }
+@keyframes pop { from { transform: translateY(.35em) scale(.86); opacity: 0; } }
 .actions { display: flex; flex-wrap: wrap; gap: 16px; }
-.stars { display: inline-flex; align-items: center; gap: 12px; background: #fff; border: 2px solid var(--mint2); border-radius: 999px; padding: 8px 20px 8px 10px; font-weight: 800; margin: 0 0 22px; }
-.stars i { background: var(--butter); border-radius: 999px; padding: 6px 14px; font-style: normal; font-family: var(--head); font-weight: 700; color: #5A3E00; }
-.pic { position: relative; width: 100%; max-width: 480px; margin: 0 auto; }
-.pic-img { aspect-ratio: 1 / 1.05; background: url("images/hero.jpg") 42% 50% / cover no-repeat; border-radius: 62% 38% 55% 45% / 48% 56% 44% 52%; border: 8px solid #fff; box-shadow: 0 26px 60px rgba(14,124,134,.28); }
-.spark { position: absolute; color: var(--coral); animation: tw 3.4s ease-in-out infinite; }
-.spark.a { width: 56px; height: 56px; left: -14px; top: 8%; } .spark.b { width: 36px; height: 36px; right: 2%; top: 4%; color: var(--teal); animation-delay: 1s; } .spark.c { width: 44px; height: 44px; right: -10px; bottom: 18%; color: #F2B705; animation-delay: 2s; }
-@keyframes tw { 0%, 100% { transform: scale(.8) rotate(0); opacity: .75; } 50% { transform: scale(1.12) rotate(12deg); opacity: 1; } }
-.sticker { position: absolute; left: -6px; bottom: 10%; background: var(--coral); color: #fff; border-radius: 22px; padding: 14px 22px; transform: rotate(-5deg); box-shadow: 0 12px 28px rgba(216,80,60,.4); font-family: var(--head); text-align: center; }
-.sticker b { display: block; font-size: 2.2rem; line-height: 1; }
-.sticker span { font-size: 1.05rem; }
+.hero .btn-big { min-height: 66px; font-size: 1.3rem; padding: 0 36px; }
+.hero .btn-big:not(.btn-line) { box-shadow: 0 8px 0 var(--cta-sh2); }
+.hero .btn-line { box-shadow: 0 8px 0 rgba(0,0,0,.3); }
+.hero-foot { margin-top: auto; padding-top: 34px; width: 100%; max-width: 820px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; }
+.hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(255,251,244,.22); font-size: 1.05rem; line-height: 1.5; color: var(--on-soft); }
+.where { display: flex; align-items: flex-start; gap: 10px; }
+.where .ic { color: var(--butter); margin-top: 3px; }
+.hero :focus-visible, .hdr :focus-visible { outline: 3px solid var(--butter) !important; outline-offset: 3px; }
 section.block { padding: 80px 0; }
 h2 { font-family: var(--head); font-weight: 700; font-size: clamp(2.1rem, 4.6vw, 3.1rem); line-height: 1.06; margin: 0 0 12px; color: var(--teal); letter-spacing: -0.01em; }
 .sub { font-size: 1.25rem; color: var(--muted); max-width: 34em; margin: 0 0 40px; }
@@ -59,7 +70,7 @@ h2 { font-family: var(--head); font-weight: 700; font-size: clamp(2.1rem, 4.6vw,
 .room { background: #fff; border: 3px solid var(--line); border-radius: 30px; padding: 28px 24px; text-align: left; transition: transform .2s ease, border-color .2s ease; }
 .room:hover { transform: translateY(-6px) rotate(-.8deg); border-color: var(--coral); }
 .room .ico { width: 62px; height: 62px; border-radius: 20px; display: grid; place-items: center; color: #fff; margin-bottom: 16px; }
-.room:nth-child(1) .ico { background: var(--teal); } .room:nth-child(2) .ico { background: var(--coral); } .room:nth-child(3) .ico { background: #F2B705; color: #4A3500; } .room:nth-child(4) .ico { background: #6CC1B4; }
+.room:nth-child(1) .ico { background: var(--teal); } .room:nth-child(2) .ico { background: var(--coral); } .room:nth-child(3) .ico { background: var(--ico3); color: var(--ico3-ink); } .room:nth-child(4) .ico { background: var(--ico4); }
 .room .ico .ic { width: 30px; height: 30px; }
 .room h3 { font-family: var(--head); font-size: 1.5rem; margin: 0 0 6px; color: var(--ink); }
 .room p { margin: 0; color: var(--muted); font-size: 1.12rem; }
@@ -67,7 +78,7 @@ h2 { font-family: var(--head); font-weight: 700; font-size: clamp(2.1rem, 4.6vw,
 .fresh::before { content: ""; position: absolute; width: 380px; height: 380px; border-radius: 50%; background: rgba(255,255,255,.08); left: -110px; top: -140px; }
 .fresh .grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
 .fresh h2 { color: #fff; }
-.fresh .sub { color: #D4F0EC; }
+.fresh .sub { color: #fff; }
 .paper { background: #fff; color: var(--ink); border-radius: 30px; padding: 30px 30px 26px; transform: rotate(1.4deg); box-shadow: 0 24px 50px rgba(0,0,0,.2); }
 .paper h3 { font-family: var(--head); font-size: 1.6rem; margin: 0 0 12px; color: var(--teal); }
 .paper ul { list-style: none; margin: 0; padding: 0; font-size: 1.2rem; font-weight: 600; }
@@ -77,32 +88,56 @@ h2 { font-family: var(--head); font-weight: 700; font-size: clamp(2.1rem, 4.6vw,
 .paper .ck .ic { width: 18px; height: 18px; }
 .book { background: linear-gradient(180deg, var(--cream), var(--mint)); }
 .book-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 48px; align-items: start; }
-.phone { display: inline-block; font-family: var(--head); font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.1rem); color: var(--coral); text-decoration: none; margin: 0 0 14px; }
+.phone { display: inline-block; font-family: var(--head); font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.1rem); color: var(--cta-text); text-decoration: none; margin: 0 0 14px; }
 .book p { font-size: 1.25rem; color: var(--muted); margin: 0 0 14px; }
 .form { background: #fff; border: 3px solid var(--mint2); border-radius: 32px; padding: 30px; box-shadow: 0 22px 50px rgba(14,124,134,.16); }
 .form h3 { font-family: var(--head); font-size: 1.7rem; margin: 0 0 4px; color: var(--teal); }
 .form label { display: block; font-weight: 800; margin: 16px 0 6px; }
-.form input[type=text], .form input[type=tel], .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--cream); border: 3px solid var(--line); border-radius: 18px; }
+.form input[type=text], .form input[type=tel], .form input[type=date], .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--cream); border: 3px solid var(--field); border-radius: 18px; }
+.form input[type=date] { text-align: left; }
+.form .derr { margin: 6px 0 0; font-weight: 700; color: #A3271B; }
+.form .derr:empty { display: none; }
+.form .hint { margin: 6px 0 0; font-size: 1rem; color: var(--muted); }
+.form blockquote { margin: 22px 0 0; padding-left: 14px; border-left: 4px solid var(--teal); }
+.form blockquote p { margin: 0; font-style: italic; }
+.form cite { font-style: normal; color: var(--muted); font-size: 1rem; }
 .form textarea { min-height: 100px; resize: vertical; }
-.form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--teal); background: #fff; }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--teal); background: #fff; }
 .form .btn { width: 100%; margin-top: 24px; }
 .msg { margin: 18px 0 0; padding: 14px 16px; border-radius: 16px; background: var(--butter); font-size: 1.08rem; }
 details { background: #fff; border: 3px solid var(--line); border-radius: 22px; margin-bottom: 12px; }
 details[open] { border-color: var(--coral); }
 summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-family: var(--head); font-size: 1.3rem; font-weight: 600; }
 summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 2rem; line-height: 1; color: var(--coral); }
+summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 2rem; line-height: 1; color: var(--cta-text); }
 details[open] summary::after { content: "\2212"; }
 .ans { padding: 0 24px 20px; color: var(--muted); font-size: 1.12rem; }
 .ans p { margin: 0; }
-footer { background: var(--teald); color: #CBEAE6; padding: 26px 0 30px; text-align: center; font-size: 1.05rem; }
+footer { background: var(--teald); color: var(--foot); padding: 26px 0 30px; text-align: center; font-size: 1.05rem; }
 .callbar { display: none; }
-@media (max-width: 980px) { .hero-grid, .fresh .grid, .book-grid { grid-template-columns: 1fr; gap: 40px; } .rooms { grid-template-columns: repeat(2, 1fr); } .pic { max-width: 400px; } }
-@media (max-width: 640px) { section.block { padding: 56px 0; } .hero { padding: 36px 0 64px; } .hide-m { display: none; } .rooms { grid-template-columns: 1fr; } .actions .btn { width: 100%; } .logo { font-size: 1.3rem; }
-  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 12px 14px calc(14px + env(safe-area-inset-bottom, 0px)); background: rgba(255,251,244,.97); border-top: 2px solid var(--mint2); } .callbar .btn { width: 100%; } body { padding-bottom: 92px; } }
-@media (prefers-reduced-motion: reduce) { .spark { animation: none; } .btn, .room { transition: none; } }
+@media (max-width: 980px) { .fresh .grid, .book-grid { grid-template-columns: 1fr; gap: 40px; } .rooms { grid-template-columns: repeat(2, 1fr); } }
+/* phones: the kitchen sits in a clear window across the top of the hero, then melts into the teal behind the text */
+@media (max-width: 760px) {
+  .hero { min-height: calc(100svh - 152px); }
+  .hero-photo { inset: 0 0 auto 0; height: 300px; -webkit-mask-image: none; mask-image: none; background: var(--tint-m); }
+  .hero-photo img { filter: saturate(.85); }
+  .hero-shade { background: linear-gradient(180deg, rgba(var(--base),.05) 0, rgba(var(--base),.12) 120px, rgba(var(--base),.7) 185px, rgba(var(--base),.95) 240px, rgb(var(--base)) 300px); }
+  .hero-in { padding: 150px 24px 30px; }
+  .stars { font-size: .84rem; padding: 5px 14px 5px 5px; gap: 6px; white-space: nowrap; margin-bottom: 18px; }
+  .stars i { padding: 4px 10px; }
+  .stars .rp-hint { margin-left: .2em; }
+  h1 { font-size: min(14.2vw, 4.6rem); line-height: .94; margin-bottom: 24px; }
+  h1 .br { display: none; }
+  .hero .btn-big { min-height: 62px; font-size: 1.2rem; }
+  .actions { gap: 14px; }
+  .hero-foot { grid-template-columns: 1fr; gap: 14px; padding-top: 30px; }
+  .sparks { bottom: auto; height: 190px; }
+}
+@media (max-width: 640px) { section.block { padding: 56px 0; } .hide-m { display: none; } .rooms { grid-template-columns: 1fr; } .actions .btn { width: 100%; } .logo { font-size: 1.3rem; }
+  .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 12px 14px calc(14px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--cream-rgb),.97); border-top: 2px solid var(--mint2); } .callbar .btn { width: 100%; } body { padding-bottom: 92px; } }
+@media (prefers-reduced-motion: reduce) { h1 .w, .sparks svg path { animation: none; } .hero-photo { transform: scale(1.06); will-change: auto; } .btn, .room { transition: none; } }
 /*rp-start*/
-#rpdlg { --bg: #FFFBF4; --card: #FFFFFF; --ink: #1F3436; --muted: #536C6E; --line: #E4EDE9; --ac: #0E7C86; --acink: #FFFFFF; --star: #D99A00; --rbg: #DDF3EE; border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
+#rpdlg { --bg: var(--cream); --card: #FFFFFF; --ink: #1F3436; --muted: #536C6E; --line: #E4EDE9; --ac: var(--teal); --acink: #FFFFFF; --star: #D99A00; --rbg: var(--mint); border: 0; padding: 0; width: min(780px, 94vw); max-height: 90vh; border-radius: 26px; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.55; box-shadow: 0 30px 80px rgba(0,0,0,.5); overflow: hidden; }
 #rpdlg[open] { display: flex; flex-direction: column; }
 #rpdlg::backdrop { background: rgba(8,10,14,.68); }
 body.rp-lock { overflow: hidden; }
@@ -133,10 +168,15 @@ body.rp-lock { overflow: hidden; }
 #rpdlg .reply p { font-size: 1.05rem; }
 #rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
 #rpdlg .rp-foot a { color: var(--ac); }
+#rpdlg .rp-chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
+#rpdlg .rp-chip { font: inherit; font-weight: 800; font-size: 1.05rem; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 3px solid var(--ac); background: var(--card); color: var(--ink); cursor: pointer; }
+#rpdlg .rp-chip[aria-pressed="true"] { background: var(--ac); color: var(--acink); }
+#rpdlg .rp-chip:focus-visible, #rpdlg .rp-x:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+#rpdlg .rp-status { margin: 0 0 16px; color: var(--muted); font-weight: 800; }
 [data-rp] { cursor: pointer; }
-[data-rp]:focus-visible { outline: 3px solid #0E7C86; outline-offset: 3px; }
+[data-rp]:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
 .rp-hint { text-decoration: underline; text-underline-offset: 4px; font-weight: 800; margin-left: .5em; }
-.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--head); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid #0E7C86; background: #0E7C86; color: #FFFFFF; cursor: pointer; }
+.rp-btn { display: block; margin: 28px auto 0; font: inherit; font-family: var(--head); font-weight: 800; font-size: 1.2rem; min-height: 62px; padding: 0 34px; border-radius: 999px; border: 3px solid var(--teal); background: var(--teal); color: #FFFFFF; cursor: pointer; }
 .rp-btn:hover { filter: brightness(1.1); }
 @media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
 /*rp-end*/</style>
@@ -148,21 +188,25 @@ body.rp-lock { overflow: hidden; }
   <a class="btn" href="tel:+17164307814">Call <span class="hide-m">(716) 430-7814</span></a>
 </div></header>
 <main id="top">
-<section class="hero"><span class="blob1" aria-hidden="true"></span><span class="blob2" aria-hidden="true"></span><div class="wrap hero-grid">
-  <div>
+<section class="hero">
+  <div class="hero-photo" aria-hidden="true"><img src="images/hero.jpg" width="1600" height="1066" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="sparks" aria-hidden="true">
+    <svg style="--x:72%;--y:16%;--s:58px;--d:1.6;--t:.3s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
+    <svg style="--x:88%;--y:38%;--s:34px;--d:2.4;--t:1.2s;--c:#fff" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
+    <svg style="--x:63%;--y:56%;--s:26px;--d:3;--t:2s;--c:var(--spark2)" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
+    <svg style="--x:80%;--y:70%;--s:44px;--d:1.1;--t:.8s" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
+  </div>
+  <div class="hero-in">
     <p class="stars"><i>5.0</i> from 42 Google reviews</p>
-    <h1>A cleaner space, <span>without the work.</span></h1>
-    <p class="lead">April's Cleaning Service cleans homes and workplaces in Lackawanna and Buffalo, and customers have given it a perfect 5.0 rating.</p>
-    <div class="actions"><a class="btn btn-big" href="#book">Book a cleaning</a><a class="btn btn-big btn-line" href="tel:+17164307814">Call (716) 430-7814</a></div>
+    <h1><span class="w" style="--i:0">Home</span> <span class="w" style="--i:1">&amp;</span> <span class="w" style="--i:2">office</span><span class="br"></span> <span class="w" style="--i:3">cleaning</span> <span class="w" style="--i:4">in</span><span class="br"></span> <span class="w" style="--i:5">Lackawanna.</span></h1>
+    <div class="actions"><a class="btn btn-big" href="tel:+17164307814">Call (716) 430-7814</a><a class="btn btn-big btn-line" href="#book">Book a cleaning</a></div>
+    <div class="hero-foot">
+      <p>Houses, offices and shops, deep cleans, move in and move out. Commercial estimates are free.</p>
+      <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>60 Grant Blvd, Lackawanna, NY. Serving Lackawanna and Buffalo.</span></p>
+    </div>
   </div>
-  <div class="pic">
-    <div class="pic-img" role="img" aria-label="A bright, clean kitchen"></div>
-    <svg class="spark a" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
-    <svg class="spark b" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
-    <svg class="spark c" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7z"/></svg>
-    <div class="sticker"><b>5.0</b><span>on Google</span></div>
-  </div>
-</div></section>
+</section>
 <section class="block center"><div class="wrap">
   <h2>Room by room, spotless</h2>
   <p class="sub">Here is what a fresh clean covers in a typical home. Tell April what matters most to you.</p>
@@ -213,8 +257,11 @@ body.rp-lock { overflow: hidden; }
     <label for="b-phone">Phone number</label><input id="b-phone" type="tel" autocomplete="tel">
     <label for="b-type">What kind of clean?</label>
     <select id="b-type"><option>House cleaning</option><option>Office or commercial cleaning</option><option>Deep cleaning</option><option>Move in or move out</option><option>Not sure yet</option></select>
-    <label for="b-day">Best day for you</label><input id="b-day" type="text" placeholder="For example, Friday morning">
+    <label for="b-day">Preferred day (optional)</label><input id="b-day" type="date" aria-describedby="b-day-h">
+    <p class="hint" id="b-day-h">This is the day you would like, not a confirmed booking. We will call you to set the day.</p>
+    <p class="derr" id="b-day-e" role="alert"></p>
     <label for="b-notes">Anything we should know?</label><textarea id="b-notes"></textarea>
+    <blockquote><p>&ldquo;&hellip;She does a great job!&rdquo;</p><cite>Patricia Q., Google review</cite></blockquote>
     <button class="btn btn-big" type="submit">Send request</button>
     <p class="msg" id="formmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to April.</p>
   </form>
@@ -230,7 +277,35 @@ body.rp-lock { overflow: hidden; }
 </main>
 <footer><div class="wrap">&copy; 2026 April's Cleaning Service. 60 Grant Blvd, Lackawanna, NY. (716) 430-7814</div></footer>
 <div class="callbar"><a class="btn btn-big" href="tel:+17164307814">Call (716) 430-7814</a></div>
-<script>document.getElementById('bookform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('formmsg').hidden = false; });</script>
+<script>document.getElementById('bookform').addEventListener('submit', function (e) { e.preventDefault(); var d = document.getElementById('b-day'), er = document.getElementById('b-day-e'), bad = !d.validity.valid; er.textContent = bad ? 'Please pick today or a later day, or leave this blank.' : ''; if (bad) { d.setAttribute('aria-invalid', 'true'); d.focus(); } else { d.removeAttribute('aria-invalid'); } document.getElementById('formmsg').hidden = bad; });</script>
+<script>(function () { var d = document.getElementById('b-day'), n = new Date(), p = function (x) { return (x < 10 ? '0' : '') + x; }; d.min = n.getFullYear() + '-' + p(n.getMonth() + 1) + '-' + p(n.getDate()); })();</script>
+<script>
+/* Hero: the kitchen photo and sparkles drift with the mouse; on phones they follow touch and lift as you scroll. Still when reduced motion is on. */
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var cur = { x: .4, y: .5, z: .3 }, to = { x: 0, y: 0, z: 0 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function frame() {
+    cur.x += (to.x - cur.x) * .06; cur.y += (to.y - cur.y) * .06; cur.z += (to.z - cur.z) * .08;
+    hero.style.setProperty('--px', cur.x.toFixed(3)); hero.style.setProperty('--py', cur.y.toFixed(3)); hero.style.setProperty('--zoom', cur.z.toFixed(3));
+    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) > .003;
+    if (running) requestAnimationFrame(frame);
+  }
+  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); });
+  } else {
+    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
+    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+  }
+  addEventListener('scroll', function () { var h = hero.offsetHeight; if (scrollY > h * 1.5) return; to.z = Math.min(1, scrollY / h); go(); }, { passive: true });
+  go();
+})();
+</script>
 <!--rp-start-->
 <dialog id="rpdlg" aria-labelledby="rph">
   <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
@@ -239,6 +314,8 @@ body.rp-lock { overflow: hidden; }
       <div class="rp-big"><b>5.0</b><span class="rp-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">42 Google reviews</span></div>
       <div class="rp-bars" id="rpbars"></div>
     </div>
+    <div class="rp-chips" id="rpchips" role="group" aria-label="Show reviews about a topic"></div>
+    <p class="rp-status" id="rpstat" role="status"></p>
     <div id="rplist"></div>
     <p class="rp-foot" id="rpfoot"></p>
   </div>
@@ -247,7 +324,7 @@ body.rp-lock { overflow: hidden; }
 (function () {
   var D = [["Edward R.","a month ago",5,"April was great to work with. I had several different things I needed done, and she was able to take care of all of them. She was friendly, hardworking, dependable, and very thorough with everything she did. She took her time, paid attention to the little details, and made sure I was happy with everything before she was finished. I was very impressed with her work and would definitely recommend her to anyone looking for someone reliable and trustworthy. I’ll absolutely be using her services again.",""],["Kritika D.","a month ago",5,"Great experience! April was punctual, professional, and did a nice job. The house was spotless and she paid great attention to detail. Very happy with the service and would definitely recommend",""],["Rathi Y.","a month ago",5,"April is easy to contact and schedule with. She\u0027s done an excellent job everytime we\u0027ve had her here to clean our home and is always mindful of what we need done. I highly recommend you give her a call if you\u0027re looking for trustworthy and professional help with keeping your home looking great!",""],["Dean P.","a month ago",5,"April did an amazing job cleaning our home! She was so nice, punctual and has a keen eye for detail. We will definitely be having her back and I would recommend her to anyone",""],["Roland R.","a month ago",5,"April is very professional and responsive. Price is also very competitive. She’s the first I think of for any cleaning needs. Whether it’s a deep clean after a tenant moves out or just a little help around the house. She can do it all!",""],["Gregory G.","a month ago",5,"April is punctual and dependable. She works quickly and efficiently and does a nice job checking her own work before completing the job. I ask her each time to focus on specific items and she is always more than happy to accommodate.","Thank you so much"],["Kelley A.","a month ago",5,"April made herself available when I needed her to clean an entire house before selling it. She did a wonderful job. I would recommend April",""],["Sarena G.","2 months ago",5,"April is like our family. She’s very thorough and makes our home beautiful every time! She’s also very affordable and brings all her own supplies!",""],["Kayla B.","2 months ago",5,"She is amazing! Reliable and always squeezes us in when we need her. Exceptional cleaning skills. I love coming home to my sparkling house after April cleans.",""],["Mona J.","a month ago",5,"April was great. She was very particular on every detail\nVery professional and kind\nEven did extra. Highly recommended",""],["Angela","a month ago",5,"April did a solid job cleaning our home. She was reliable, showed up as scheduled, and covered everything I asked for. The house was clean and tidy when she finished. A dependable option if you\u0027re looking for regular cleaning help.",""],["Patricia Q.","a month ago",5,"April is always prompt, brings her own supplies and works very hard with attention to detail. She does a great job!","Thanks so much !!"],["Rosanne R.","3 weeks ago",4,"She did an excellent job of cleaning. Only suggestion, please use paper towels and mirrors so they don\u0027t streak. Otherwise everything was beautiful.",""],["Heidi K.","2 months ago",5,"April has cleaned our house bi-weekly for the past several months. She is hard-working, reliable, and trustworthy. She is willing to adapt her methods to meet our particular requests. We love coming home to a clean house!",""],["David R.","a month ago",5,"Called April on a Saturday and she was able to accommodate me for the very next day. She did a really great job and left my new apartment in great shape!",""],["Lynda P.","a month ago",5,"April is fantastic!! She’s thorough and fast and leaves my house looking great everytime.",""],["Asif K.","a month ago",5,"April did a fantastic job with a deep clean of my house, which had been vacant for several months and sorely needed this. She came with her own equipment and got right to work.",""],["Janell L.","a month ago",5,"Prompt with perfect attention to detail! Wish I could have her come more often! My home was sparkling, she’s absolutely amazing!",""],["Deborah P.","3 weeks ago",5,"First time having April but not the last! She did a great job \u0026 went above \u0026 beyond! Thank you April!!",""],["Ann C.","a month ago",5,"April is dependable, efficient, friendly and respectful. I recommend her for cleaning services.","Thanks so much"],["Julie C.","a month ago",5,"Glad to book April again. On short notice she agreed to clean my parents’ house again. She was also super helpful when I had a broken foot and couldn’t clean my own house earlier this year.",""],["Monica A.","a month ago",5,"Reliable and punctual . April cleaned the house as asked to do . Was confident of its cleanliness with the open house the next day ! She did an awesome job in the kitchen with the tiles . Would recommend her work","Thanks so much"],["Lauren D.","a month ago",5,"April was great! She cleaned my home so well!",""],["Dee N.","a month ago",5,"Very thouroghtook her time dis a great job deff have her again for bi weekly cleaning",""],["Brooklyn M.","a month ago",5,"April is my favorite for all my cleaning needs! She is responsive and has an amazing staff.",""],["Bob P.","a month ago",5,"April is very nice and friendly. Does a very thorough cleaning .",""],["Amanda R.","a month ago",5,"She did a great job! Very happy! Will reach out again :)",""],["Linda L.","a month ago",5,"Honest /on time /Excellent results....would recommend her anytime ...very reasonable !!",""],["Dawn","a month ago",5,"This service was on time and professional. Cleaning was done well at a reasonable rate Very pleased",""],["Kathleen P.","a month ago",5,"Does a great job very thorough she\u0027s a great person to","Thank you so much"],["Gail G.","2 months ago",5,"April does a great job and always comes on time!",""],["Randy W.","a week ago",5,"Great job!! Highly recommend.",""],["Yolanda M.","2 months ago",5,"Very reliable and great service! Highly recommend!",""],["Leibert C.","3 weeks ago",5,"April was phenomenal, efficient, industrious and thorough.",""],["Tundra T.","a month ago",5,"Great service",""],["Amanda H.","a month ago",5,"Thanks April!",""],["Elyse R.","2 weeks ago",5,"",""],["Brent S.","a month ago",5,"",""],["Zachary B.","2 months ago",5,"",""],["Gena Y.","2 months ago",5,"",""],["Nathan S.","2 months ago",5,"",""],["Jose C.","2 months ago",5,"",""]];
   var M = { total: 42, counts: {"5":41,"4":1,"3":0,"2":0,"1":0}, url: 'https://www.google.com/maps/place/Aprils+Cleaning+Service/@42.8084621,-78.7961515,17z', asof: 'November 29, 2026' };
-  var dlg = document.getElementById('rpdlg'), list = document.getElementById('rplist'), bars = document.getElementById('rpbars'), last = null;
+  var dlg = document.getElementById('rpdlg'), list = document.getElementById('rplist'), bars = document.getElementById('rpbars'), last = null, cards = [];
   function stars(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return s; }
   D.forEach(function (r, i) {
     var d = document.createElement('div'); d.className = 'rv';
@@ -258,12 +335,32 @@ body.rp-lock { overflow: hidden; }
     var st = document.createElement('span'); st.className = 'rp-st'; st.setAttribute('aria-label', r[2] + ' out of 5 stars'); st.textContent = stars(r[2]); d.appendChild(st);
     var p = document.createElement('p'); if (r[3]) { p.textContent = r[3]; } else { p.className = 'none'; p.textContent = 'Rated without a written review.'; } d.appendChild(p);
     if (r[4]) { var rp = document.createElement('div'); rp.className = 'reply'; var b = document.createElement('b'); b.textContent = 'Response from the owner'; var q = document.createElement('p'); q.textContent = r[4]; rp.appendChild(b); rp.appendChild(q); d.appendChild(rp); }
-    list.appendChild(d);
+    list.appendChild(d); cards.push(d);
   });
   [5, 4, 3, 2, 1].forEach(function (n) { var c = M.counts[n] || 0, row = document.createElement('div'); row.className = 'rp-row'; row.innerHTML = '<span>' + n + '</span><span class="tr"><i style="width:' + (c / M.total * 100) + '%"></i></span><span>' + c + '</span>'; bars.appendChild(row); });
   var foot = document.getElementById('rpfoot');
-  foot.appendChild(document.createTextNode('Showing ' + D.length + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. '));
+  var footTxt = document.createTextNode('Showing ' + D.length + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. '); foot.appendChild(footTxt);
   var a = document.createElement('a'); a.href = M.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
+
+  /* Topic chips. Each review was read and tagged by hand (not by keyword). A topic chip only shows with 3 or more reviews. The rating and total above never change. */
+  var TOPICS = [['ontime', 'On time'], ['thorough', 'Thorough'], ['friendly', 'Friendly'], ['price', 'Price']];
+  var TAG = { 'Edward R.': ['thorough', 'friendly'], 'Kritika D.': ['ontime', 'thorough'], 'Dean P.': ['ontime', 'thorough', 'friendly'], 'Roland R.': ['price'], 'Gregory G.': ['ontime'], 'Sarena G.': ['thorough', 'price'], 'Mona J.': ['thorough', 'friendly'], 'Angela': ['ontime'], 'Patricia Q.': ['ontime', 'thorough'], 'Lynda P.': ['thorough'], 'Janell L.': ['ontime', 'thorough'], 'Ann C.': ['friendly'], 'Monica A.': ['ontime'], 'Dee N.': ['thorough'], 'Bob P.': ['friendly', 'thorough'], 'Linda L.': ['ontime', 'price'], 'Dawn': ['ontime', 'price'], 'Kathleen P.': ['thorough'], 'Gail G.': ['ontime'], 'Leibert C.': ['thorough'] };
+  var chipBox = document.getElementById('rpchips'), stat = document.getElementById('rpstat');
+  function has(r, k) { return (TAG[r[0]] || []).indexOf(k) > -1; }
+  function apply(k) {
+    var n = 0, label = '';
+    D.forEach(function (r, i) { var on = !k || has(r, k); cards[i].hidden = !on; if (on) n++; });
+    chipBox.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-k') === k ? 'true' : 'false'); });
+    TOPICS.forEach(function (t) { if (t[0] === k) label = ': ' + t[1]; });
+    stat.textContent = 'Showing ' + n + ' of ' + M.total + ' reviews' + label;
+    footTxt.data = 'Showing ' + n + ' of ' + M.total + ' Google reviews, copied as of ' + M.asof + '. ';
+  }
+  [['', 'All']].concat(TOPICS.filter(function (t) { return D.filter(function (r) { return has(r, t[0]); }).length >= 3; })).forEach(function (t) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'rp-chip'; b.setAttribute('data-k', t[0]); b.setAttribute('aria-pressed', 'false'); b.textContent = t[1];
+    b.addEventListener('click', function () { apply(t[0] && b.getAttribute('aria-pressed') === 'true' ? '' : t[0]); });
+    chipBox.appendChild(b);
+  });
+  apply('');
   function open(e) { if (e && e.preventDefault) e.preventDefault(); last = e && e.currentTarget; if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rp-lock'); dlg.querySelector('.rp-body').scrollTop = 0; }
   function close() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
   var sels = ['.stars','.sticker'];
