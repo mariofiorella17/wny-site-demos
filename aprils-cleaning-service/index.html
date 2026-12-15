@@ -251,19 +251,22 @@ body.rp-lock { overflow: hidden; }
     <a class="phone" href="tel:+17164307814">(716) 430-7814</a>
     <p style="margin-bottom:0">60 Grant Blvd, Lackawanna, NY</p>
   </div>
-  <form class="form" id="bookform" novalidate>
+  <form class="form" id="bookform" action="https://api.web3forms.com/submit" method="POST" novalidate>
+    <input type="hidden" name="access_key" value="5a6672cf-c2f4-45e3-9a10-6afd53822abf">
+    <input type="hidden" name="subject" value="New cleaning request from the April's Cleaning Service website">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
     <h3>Request a cleaning</h3>
-    <label for="b-name">Your name</label><input id="b-name" type="text" autocomplete="name">
-    <label for="b-phone">Phone number</label><input id="b-phone" type="tel" autocomplete="tel">
+    <label for="b-name">Your name</label><input id="b-name" name="name" type="text" autocomplete="name" required>
+    <label for="b-phone">Phone number</label><input id="b-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
     <label for="b-type">What kind of clean?</label>
-    <select id="b-type"><option>House cleaning</option><option>Office or commercial cleaning</option><option>Deep cleaning</option><option>Move in or move out</option><option>Not sure yet</option></select>
-    <label for="b-day">Preferred day (optional)</label><input id="b-day" type="date" aria-describedby="b-day-h">
+    <select id="b-type" name="type_of_clean"><option>House cleaning</option><option>Office or commercial cleaning</option><option>Deep cleaning</option><option>Move in or move out</option><option>Not sure yet</option></select>
+    <label for="b-day">Preferred day (optional)</label><input id="b-day" name="preferred_day" type="date" aria-describedby="b-day-h">
     <p class="hint" id="b-day-h">This is the day you would like, not a confirmed booking. We will call you to set the day.</p>
     <p class="derr" id="b-day-e" role="alert"></p>
-    <label for="b-notes">Anything we should know?</label><textarea id="b-notes"></textarea>
+    <label for="b-notes">Anything we should know?</label><textarea id="b-notes" name="notes"></textarea>
     <blockquote><p>&ldquo;&hellip;She does a great job!&rdquo;</p><cite>Patricia Q., Google review</cite></blockquote>
     <button class="btn btn-big" type="submit">Send request</button>
-    <p class="msg" id="formmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to April.</p>
+    <p class="msg" id="formmsg" role="status" hidden></p>
   </form>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:860px">
@@ -277,7 +280,27 @@ body.rp-lock { overflow: hidden; }
 </main>
 <footer><div class="wrap">&copy; 2026 April's Cleaning Service. 60 Grant Blvd, Lackawanna, NY. (716) 430-7814</div></footer>
 <div class="callbar"><a class="btn btn-big" href="tel:+17164307814">Call (716) 430-7814</a></div>
-<script>document.getElementById('bookform').addEventListener('submit', function (e) { e.preventDefault(); var d = document.getElementById('b-day'), er = document.getElementById('b-day-e'), bad = !d.validity.valid; er.textContent = bad ? 'Please pick today or a later day, or leave this blank.' : ''; if (bad) { d.setAttribute('aria-invalid', 'true'); d.focus(); } else { d.removeAttribute('aria-invalid'); } document.getElementById('formmsg').hidden = bad; });</script>
+<script>
+(function () {
+  var f = document.getElementById('bookform'), msg = document.getElementById('formmsg');
+  function say(t) { msg.textContent = t; msg.hidden = false; }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = document.getElementById('b-day'), er = document.getElementById('b-day-e'), bad = !d.validity.valid;
+    er.textContent = bad ? 'Please pick today or a later day, or leave this blank.' : '';
+    if (bad) { d.setAttribute('aria-invalid', 'true'); d.focus(); return; }
+    d.removeAttribute('aria-invalid');
+    var missing = null;
+    ['b-name', 'b-phone'].forEach(function (id) { var el = document.getElementById(id), no = !el.value.trim(); el.setAttribute('aria-invalid', no ? 'true' : 'false'); if (no && !missing) missing = el; });
+    if (missing) { say('Please add your name and phone number so we can call you back.'); missing.focus(); return; }
+    var btn = f.querySelector('button[type=submit]'); btn.disabled = true; say('Sending...');
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (r) {
+      say(r.success ? 'Thanks! We got your request and will call you back to set a day.' : 'Something went wrong. Please call (716) 430-7814.');
+      if (r.success) f.reset();
+    }).catch(function () { say('Something went wrong. Please call (716) 430-7814.'); }).then(function () { btn.disabled = false; });
+  });
+})();
+</script>
 <script>(function () { var d = document.getElementById('b-day'), n = new Date(), p = function (x) { return (x < 10 ? '0' : '') + x; }; d.min = n.getFullYear() + '-' + p(n.getMonth() + 1) + '-' + p(n.getDate()); })();</script>
 <script>
 /* Hero: the kitchen photo and sparkles drift with the mouse; on phones they follow touch and lift as you scroll. Still when reduced motion is on. */
