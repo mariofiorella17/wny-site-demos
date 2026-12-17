@@ -1,0 +1,14 @@
+Photo and image credits (hero v2 test, 2026-12-16)
+
+images/storefront-cutout.webp, images/storefront-cutout-800.webp
+  Cut out with Pillow (polygon mask, sky, tree and pavement removed) from images/skulski-motors-storefront.jpg,
+  the business's own storefront photo already in this folder (Skulski Motors, 3244 South Park Avenue).
+  Source: the business. Used with the rest of the demo; ask Dak for a larger daylight photo before launch.
+
+assets/skulski-horizontal-mono-navy.svg
+  One-colour navy copy of the business's own logo (assets/skulski-horizontal.svg), bolt and second line recoloured to #0A2A5E so it reads on the amber ground in v-c.
+
+v-b gear and bolt
+  Inline SVG paths copied from the business's own logo (assets/skulski-horizontal.svg).
+
+No stock photos are used in v-a, v-b or v-c.

@@ -2,3 +2,12 @@ hero-photo-800.jpg and hero-photo-1800.jpg: "A barber in black gloves cutting a 
 Unsplash License (free for commercial use): https://unsplash.com/license. Downloaded 2026-12-14.
 Stock photo for mood only, NOT this business or its work. Replace with the owner's real photos when available.
 hero-cut-800.jpg and hero-cut-1800.jpg: the same photo, top trimmed and the small maker's print on the comb smoothed out so no brand shows, made 2026-12-14.
+
+Hero v2 test (v-a, v-b, v-c), downloaded 2026-12-16. All three are "Free to use under the Unsplash License" (https://unsplash.com/license), checked on each photo page (not Unsplash+). Stock objects for mood only, NOT this business, its tools or its work. Backgrounds removed locally with rembg (isnet-general-use model, Apache 2.0).
+clippers.webp and clippers-800.webp: the hair clippers from "Stainless steel scissors and hair comb" by Sinval Carvalho, Unsplash, https://unsplash.com/photos/WbEibGKHBMY. Cut out; the maker's name plate, stars and script lettering painted out so no brand shows; orange edge spill removed.
+razor.webp and razor-800.webp: "Brown handle knife on blue textile" (a straight razor) by Erik Mclean, Unsplash, https://unsplash.com/photos/gOS7gg6P9PA. Cut out. The raised mark on the blade is a plain thumb grip, not a logo.
+pole.webp and pole-800.webp: "White red and blue metal post" (a barber pole) by Nick Fewings, Unsplash, https://unsplash.com/photos/VfWpvJAshN0. Cut out, wall removed, outline made symmetric; colour taken out of the clear glass at the sides. In v-c the striped insert is drawn by the page (CSS) on top of the photo so it can turn.
+pole-shade.png and pole-spec.png: tiny light strips made by script for the turning stripes (no source photo).
+
+final.html (polish, 2026-12-17): clippers-clean.webp and clippers-clean-800.webp are made from clippers.webp (same Unsplash photo by Sinval Carvalho, Unsplash License). Edits (_build/clip-final.py): the clear plastic guard on top cut off (it read as a smudge) and the blue cast taken out of the chrome plate. No maker marks.
+final.html also uses razor-800.webp (credited above) in the story panel, mood only.

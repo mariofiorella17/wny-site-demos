@@ -1,3 +1,13 @@
 hero-photo-800.jpg and hero-photo-1800.jpg: "A man with a paint roller painting a wall", Unsplash, https://unsplash.com/photos/f1UwaROA2UQ
 Unsplash License (free for commercial use): https://unsplash.com/license. Downloaded 2026-12-14.
 Stock photo for mood only, NOT this business or its work. Replace with the owner's real photos when available.
+
+Hero v2 test cut-outs (v-a, v-b, v-c), added 2026-12-16:
+can-green-1200.webp, can-green-800.webp: "Stainless steel round container with handle" by Benjamin Lehman, Unsplash, https://unsplash.com/photos/w6slclJPb9M
+roller-blue-986.webp, roller-blue-800.webp, roller-green-side-1200.webp, roller-green-side-800.webp: "White paint roller" by Yoann Siloine, Unsplash, https://unsplash.com/photos/LiDVw7tZPfY
+Both pages say "Free to use under the Unsplash License" (not Unsplash+), checked 2026-12-16: https://unsplash.com/license. Downloaded 2026-12-16.
+Edits: background removed with rembg isnet-general-use (Apache 2.0); the empty can was filled with flat green paint and one drip; the roller nap was tinted (harbor blue / green) and the red handle turned charcoal; the green roller is turned 90 degrees. No brand labels in either photo.
+Stock objects for mood only, NOT this business's tools or work.
+
+final.html (polish, 2026-12-17): roller-clean-1200.webp, roller-clean-800.webp are made from roller-green-side-1200.webp (same Unsplash photo by Yoann Siloine, Unsplash License).
+Edits (_build/roller.py): paint spots on the handle filled and the handle recolored blue, the speckled wire frame smoothed to clean metal, the green nap darkened and shaded so it reads against the green band. Mood only, not this business's tools.

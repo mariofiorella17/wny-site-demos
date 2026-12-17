@@ -14,8 +14,8 @@
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/village-collision/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 46 46%27%3E%3Crect width=%2746%27 height=%2746%27 rx=%2712%27 fill=%27%231F4D3A%27/%3E%3Cpath d=%27M9 33l14-20 14 20%27 fill=%27none%27 stroke=%27%23F2B705%27 stroke-width=%274.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="images/hero-photo-800.jpg" media="(max-width: 800px)">
-<link rel="preload" as="image" href="images/hero-photo.jpg" media="(min-width: 801px)">
+<link rel="preload" as="image" href="images/car-cutout-800.webp" media="(max-width: 800px)">
+<link rel="preload" as="image" href="images/car-cutout.webp" media="(min-width: 801px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
@@ -30,308 +30,372 @@
 </script>
 <script>document.documentElement.className += " js";</script>
 <style>
-:root { --base: #163A2B; --green: #1F4D3A; --green2: #163A2B; --greenlt: #2F6B52; --cream: #F7F3E8; --cream2: #ECE5D2; --card: #FFFFFF; --ink: #1B241F; --muted: #56605A; --line: #DAD2BD; --yellow: #F2B705; --yellow2: #C48F00; --display: "Saira Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif; --body: "Nunito Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif; --base-rgb: 22,58,43; --cream-rgb: 247,243,232; --green-rgb: 31,77,58; --card-rgb: 255,255,255; --on-dark-mute: #A9C2B4; --on-dark: #D6E4DC; --star: #B58500; --field: #86806F; --msg: #FFF6D6; --msg-line: #F0D98A; --foot: #C5D6CC; }
+/* Village Collision, final (2026-12-17). Built from hero v-b.
+   One world from top to bottom: a cream back wall, a flat garage-green floor, Saira Condensed set very large
+   against small Nunito Sans, hairline rules instead of cards, 3px corners, no shadows except the car's own. */
+:root {
+  --base: #163A2B; --green: #1F4D3A; --green-hover: #163A2B; --cream: #F7F3E8; --cream2: #ECE5D2; --paper: #FFFFFF;
+  --ink: #1B241F; --muted: #56605A; --line: #DAD2BD; --line-strong: #163A2B; --yellow: #F2B705; --yellow-hover: #FFC72C;
+  --on-dark: #D6E4DC; --on-dark-mute: #A9C2B4; --line-dark: #3C6553; --star: #8A6400; --field: #86806F; --msg: #FFF6D6; --msg-line: #E0C25E; --foot: #C5D6CC;
+  --display: "Saira Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
+  --body: "Nunito Sans", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif;
+  --t-huge: clamp(2.889rem, 1.4rem + 5.2vw, 6rem);
+  --t-big: clamp(2rem, 1.3rem + 2.4vw, 3.333rem);
+  --t-row: clamp(1.667rem, 1.3rem + 1.2vw, 2.222rem);
+  --r: 3px;
+  --gut: 40px;
+  --sec: clamp(72px, 4rem + 5vw, 144px);
+  --ease: cubic-bezier(.23, 1, .32, 1);
+}
 * { box-sizing: border-box; }
 html { font-size: 112.5%; scroll-behavior: smooth; }
 body { margin: 0; font-family: var(--body); line-height: 1.6; color: var(--ink); background: var(--cream); overflow-x: hidden; }
-a { color: var(--green); }
-h1, h2, h3 { font-family: var(--display); text-transform: uppercase; }
-.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+::selection { background: var(--yellow); color: var(--ink); }
+a { color: var(--green); text-underline-offset: .25em; }
+h1, h2, h3 { font-family: var(--display); text-transform: uppercase; margin: 0; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--gut); }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--green); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 99; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--green); color: #fff; padding: 10px 16px; border-radius: var(--r); z-index: 99; }
 .skip:focus { left: 12px; }
-a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; box-shadow: 0 0 0 3px var(--green2); }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; box-shadow: 0 0 0 3px var(--base); }
 .draft { background: var(--ink); color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
 
-.hdr { position: sticky; top: 0; z-index: 30; background: rgba(var(--base-rgb),.96); backdrop-filter: blur(10px); border-bottom: 2px solid rgba(var(--cream-rgb),.1); }
-.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 78px; }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--cream); }
-.logo svg { width: 46px; height: 46px; flex: none; }
-.logo b { display: block; font-family: var(--display); font-weight: 800; font-size: 1.75rem; line-height: .9; text-transform: uppercase; }
-.logo small { display: block; font-weight: 800; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--on-dark-mute); margin-top: 4px; }
-nav.links { display: flex; gap: 26px; font-weight: 700; font-size: 1.05rem; margin-left: auto; }
-nav.links a { color: var(--cream); text-decoration: none; white-space: nowrap; }
-nav.links a:hover { color: var(--yellow); }
-
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 12px; font: inherit; font-weight: 800; font-size: 1.1rem; text-decoration: none; background: var(--green); color: #fff; border: 3px solid var(--green); white-space: nowrap; cursor: pointer; box-shadow: 0 5px 0 var(--green2); transition: transform .12s ease, box-shadow .12s ease; }
-.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--green2); }
+/* buttons: flat, 3px corners, press answers the hand */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 56px; padding: 0 28px; border-radius: var(--r); font: inherit; font-weight: 800; font-size: 1.1rem; text-decoration: none; background: var(--green); color: #fff; border: 2px solid var(--green); white-space: nowrap; cursor: pointer; transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .12s var(--ease); }
+.btn:active { transform: scale(.98); }
 .btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
-.btn-y { background: var(--yellow); border-color: var(--yellow); color: var(--ink); box-shadow: 0 5px 0 var(--yellow2); }
-.btn-y:hover { box-shadow: 0 3px 0 var(--yellow2); }
-.btn-line { background: transparent; color: var(--green); border-color: var(--green); box-shadow: 0 5px 0 rgba(var(--green-rgb),.25); }
+.btn-y { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
+.btn-line { background: transparent; color: var(--green); border-color: var(--green); }
+.btn-line-d { background: transparent; color: var(--cream); border-color: var(--cream); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--green-hover); border-color: var(--green-hover); }
+  .btn-y:hover { background: var(--yellow-hover); border-color: var(--yellow-hover); }
+  .btn-line:hover { background: var(--green); color: #fff; }
+  .btn-line-d:hover { background: var(--cream); border-color: var(--cream); color: var(--green); }
+}
 
-/* hero: one deep base color, a huge headline, a mood photo that drifts with the pointer, scroll or touch */
-.hero { --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--base); color: #fff; min-height: calc(100svh - 124px); display: flex; }
-.hero-photo { position: absolute; inset: 0 0 0 22%; z-index: -2; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); transform-origin: 50% 70%; transform: translate3d(calc(var(--px) * -18px), calc(var(--py) * -10px), 0) scale(calc(1.08 + var(--zoom) * .1)); will-change: transform; }
-/* the photo box is 125% of the hero and pinned to its bottom, so the top fifth of the picture (where a shirt print sits) is always cropped away */
-.hero-photo img { position: absolute; left: 0; bottom: 0; width: 100%; height: 125%; object-fit: cover; object-position: 70% 100%; transform: scaleX(-1); }
-.hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(var(--base-rgb),.95) 0%, rgba(var(--base-rgb),.9) 45%, rgba(var(--base-rgb),.8) 64%, rgba(var(--base-rgb),.5) 78%, rgba(var(--base-rgb),.6) 90%, rgba(var(--base-rgb),.9) 100%), linear-gradient(0deg, rgba(var(--base-rgb),.7) 0%, rgba(var(--base-rgb),0) 30%); }
-/* a soft light that glides over the polished paint: sweeps in on load, then follows the pointer, touch or scroll */
-.hero-sheen { position: absolute; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
-.hero-sheen::before { content: ""; position: absolute; top: -40%; bottom: -40%; left: 0; width: 24%; background: linear-gradient(90deg, rgba(255,250,235,0), rgba(255,250,235,.22) 40%, rgba(255,250,235,.5) 50%, rgba(255,250,235,.22) 60%, rgba(255,250,235,0)); transform: translateX(calc(var(--sx, 2.6) * 100%)) skewX(-20deg); }
-.hero-in { width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(26px, 5vh, 56px) 40px 34px; display: flex; flex-direction: column; align-items: flex-start; }
-.stars { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--base-rgb),.6); border: 2px solid rgba(var(--card-rgb),.22); border-radius: 999px; padding: 7px 18px; font-weight: 800; margin: 0 0 clamp(16px, 3vh, 28px); }
-.stars i { color: var(--yellow); font-style: normal; letter-spacing: .1em; }
-h1 { transform: translate3d(calc(var(--px) * 7px), calc(var(--py) * 4px), 0); font-weight: 800; font-size: clamp(4rem, 10vw, 9rem); line-height: .86; letter-spacing: -.01em; margin: 0 0 clamp(24px, 4.5vh, 44px); color: var(--cream); }
-h1 .w { display: inline-block; overflow: hidden; padding: .06em .02em .04em; margin: -.06em -.02em -.04em; vertical-align: top; }
-h1 .w > span { display: inline-block; animation: rise .9s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 80ms); }
-h1 .br { display: block; }
-@keyframes rise { from { transform: translateY(105%); } }
-.actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
-.btn-yo { background: rgba(var(--base-rgb),.82); color: var(--yellow); border-color: var(--yellow); box-shadow: 0 5px 0 rgba(0,0,0,.35); }
-.btn-yo:hover { background: rgba(var(--base-rgb),.95); box-shadow: 0 3px 0 rgba(0,0,0,.35); }
-.hero-foot { margin-top: auto; padding-top: 34px; width: 100%; max-width: 860px; display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; }
-.hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(var(--cream-rgb),.22); font-size: 1.05rem; line-height: 1.5; color: var(--on-dark); }
-.where { display: flex; align-items: flex-start; gap: 10px; }
-.where .ic { color: var(--yellow); margin-top: 3px; }
+/* header */
+.hdr { position: sticky; top: 0; z-index: 30; background: var(--cream); border-bottom: 1px solid var(--line); }
+.hx-bar { display: flex; align-items: center; gap: 28px; min-height: 64px; padding: 0 var(--gut); }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--base); }
+.logo svg { width: 34px; height: 34px; flex: none; }
+.logo svg rect { fill: var(--green); }
+.logo svg path:first-of-type { stroke: var(--yellow); }
+.logo b { display: block; font-family: var(--display); font-weight: 800; font-size: 1.25rem; line-height: .9; text-transform: uppercase; }
+.logo small { display: block; font-weight: 800; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+nav.links { display: flex; gap: 30px; margin-left: auto; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+nav.links a { color: var(--base); text-decoration: none; white-space: nowrap; padding: 10px 0; }
+nav.links a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .5em; }
+.hx-call { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; padding: 0 18px; margin-left: auto; background: var(--base); color: var(--cream); font-weight: 800; font-size: .95rem; text-decoration: none; border-radius: var(--r); white-space: nowrap; }
+nav.links + .hx-call { margin-left: 0; }
 
-.strip { overflow: hidden; padding: 6px 0 14px; }
-.track { display: flex; gap: 40px; width: max-content; animation: slide 34s linear infinite; font-family: var(--display); font-weight: 800; font-size: 1.5rem; text-transform: uppercase; white-space: nowrap; color: var(--green); }
-.track span::before { content: "\25C6"; color: var(--yellow2); margin-right: 40px; font-size: .9em; }
-@keyframes slide { to { transform: translateX(-50%); } }
+/* ---- HERO: the car stands at the line where the cream wall meets the green floor ---- */
+.hx { position: relative; overflow: hidden; overflow: clip; isolation: isolate; min-height: calc(100svh - 108px); display: flex; flex-direction: column; background: var(--cream); color: var(--base);
+  --cw: min(60vw, 880px, calc((100svh - 400px) * 1.9)); --dip: .085; }
+.hx p { margin: 0; }
+.lbl { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; line-height: 1.7; }
+.lbl .m, .lbl.m { color: var(--muted); }
+.hx-top { display: flex; justify-content: space-between; align-items: start; gap: 24px; padding: 28px var(--gut) 0; }
+.hline { border-top: 1px solid rgba(22,58,43,.32); padding-top: 12px; min-width: 240px; }
+.hx-list { list-style: none; margin: 0; padding: 12px 0 0; }
+.hx-list li { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; line-height: 2.1; }
+.hx .n { font-family: var(--display); font-size: 1.05em; letter-spacing: .06em; margin-right: .9em; color: var(--muted); }
+.hx-addr { text-align: right; }
+.hx-stage { flex: 1; position: relative; z-index: 2; display: flex; align-items: flex-end; justify-content: center; padding-top: 12px; }
+.car-wrap { position: relative; isolation: isolate; width: var(--cw); margin-bottom: calc(var(--cw) * var(--dip) * -1); }
+.car { position: relative; aspect-ratio: 1101 / 417; will-change: transform; }
+.car-img { display: block; width: 100%; height: auto; }
+.whl { position: absolute; width: 11.989%; height: auto; will-change: transform; }
+.whl-r { left: 16.803%; top: 63.789%; }
+.whl-f { left: 74.659%; top: 61.151%; }
+/* the car's own shadow on the green floor: a soft pool plus a dark contact patch under each tire, so it reads as weight, not a hovering toy */
+.car-shadow { position: absolute; z-index: -1; left: 6%; right: 4%; bottom: 1%; height: 9%; border-radius: 50%; background: rgba(0,0,0,.42); filter: blur(10px); }
+.car-shadow::before, .car-shadow::after { content: ""; position: absolute; top: 28%; width: 15%; height: 48%; border-radius: 50%; background: rgba(0,0,0,.8); filter: blur(3px); }
+.car-shadow::before { left: 11%; }
+.car-shadow::after { left: 76%; }
+.js .car-wrap { animation: carin 1s var(--ease) .1s both; }
+@keyframes carin { from { opacity: 0; transform: translateX(-60px); } }
+.hx-floor { position: relative; background: var(--base); color: var(--cream); padding: calc(var(--cw) * var(--dip) + 40px) var(--gut) 40px; }
+.hx-floor-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px 64px; align-items: end; }
+.hx h1 { font-size: clamp(2.667rem, 1.2rem + 4.4vw, 5.6rem); font-weight: 800; line-height: .86; letter-spacing: 0; color: var(--cream); max-width: 15ch; margin-bottom: 18px; }
+.hx .sm { font-size: 1.05rem; line-height: 1.5; color: var(--on-dark); max-width: 36ch; }
+.hx-act { display: grid; justify-items: end; gap: 10px; }
+.hx-btn { display: inline-flex; align-items: center; justify-content: center; gap: .55em; min-height: 64px; padding: 0 32px; background: var(--yellow); color: var(--ink); font-weight: 800; font-size: 1.2rem; text-decoration: none; border-radius: var(--r); white-space: nowrap; transition: background-color .18s ease, transform .12s var(--ease); }
+.hx-btn:active { transform: scale(.98); }
+@media (hover: hover) and (pointer: fine) { .hx-btn:hover { background: var(--yellow-hover); } }
+.hx-link { display: inline-flex; align-items: center; gap: .4em; min-height: 44px; color: var(--cream); font-weight: 800; font-size: 1rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .35em; }
+.hx-link span { transition: transform .2s var(--ease); }
+.hx-link:hover span { transform: translateX(4px); }
+.hx-proof { text-align: right; color: var(--cream); margin-top: 8px !important; }
+.hx-proof .m { color: var(--on-dark-mute); }
+.st { color: var(--yellow); letter-spacing: .14em; margin-right: .6em; }
 
-section.block { padding: 78px 0; }
-h2 { font-weight: 800; font-size: clamp(2.5rem, 5.2vw, 3.9rem); line-height: .95; margin: 0 0 14px; color: var(--green); }
-.sub { font-size: 1.22rem; color: var(--muted); max-width: 36em; margin: 0 0 40px; }
-.center { text-align: center; } .center .sub { margin-left: auto; margin-right: auto; }
+/* ---- sections ---- */
+section.block { padding: var(--sec) 0; }
+h2 { font-weight: 800; font-size: var(--t-huge); line-height: .86; color: var(--base); max-width: 12ch; }
+.sub { font-size: 1.15rem; color: var(--muted); max-width: 34ch; margin: 0; }
+.sec-top { display: grid; gap: 20px; margin-bottom: 56px; }
+@media (min-width: 900px) { .sec-top { grid-template-columns: 7fr 5fr; column-gap: 64px; align-items: end; } .sec-top .sub { justify-self: end; text-align: left; } }
+.paper { background: var(--paper); }
 
-/* what happened */
-.what { background: #fff; border-block: 2px solid var(--line); }
-.opts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 0 0 24px; }
-.opt { font: inherit; font-weight: 800; font-size: 1.1rem; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 12px; border-radius: 18px; border: 3px solid var(--line); background: var(--cream); color: var(--ink); cursor: pointer; transition: transform .15s ease, border-color .15s ease, background .15s ease; }
-.opt svg { width: 76px; height: 76px; margin: -8px 0; }
-.opt:hover { transform: translateY(-3px); border-color: var(--green); }
-.opt[aria-pressed="true"] { background: var(--green); color: #fff; border-color: var(--green); }
-.res { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; background: var(--cream); border: 3px dashed var(--line); border-radius: 24px; padding: 26px 30px; text-align: left; }
-.res h3 { margin: 0 0 6px; font-size: 2rem; line-height: 1; color: var(--green); }
-.res p { margin: 0; font-size: 1.15rem; color: var(--muted); }
-.res blockquote { margin: 12px 0 0; padding-left: 14px; border-left: 4px solid var(--yellow); font-style: italic; color: var(--ink); }
+/* what happened: a ruled row of choices, the answer set large */
+.opts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--line-strong); border-bottom: 1px solid var(--line); }
+.opt { font: inherit; font-weight: 800; font-size: 1.05rem; line-height: 1.25; display: flex; align-items: center; gap: 14px; min-height: 88px; padding: 18px 20px; border: 0; border-right: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink); text-align: left; cursor: pointer; transition: background-color .18s ease, color .18s ease; }
+.opt:last-child { border-right: 0; }
+.opt svg { width: 40px; height: 40px; flex: none; }
+@media (hover: hover) and (pointer: fine) { .opt:hover { background: var(--cream); } }
+.opt[aria-pressed="true"] { background: var(--base); color: var(--cream); }
+.res { display: grid; gap: 20px; padding-top: 48px; }
+.res h3 { font-size: var(--t-big); line-height: .9; color: var(--base); }
+.res p { margin: 0; font-size: 1.1rem; color: var(--muted); max-width: 52ch; }
+.res blockquote { margin: 16px 0 0; font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; text-transform: uppercase; color: var(--base); }
 .res blockquote:empty { display: none; }
+.res .btn { margin-top: 24px; }
+@media (min-width: 900px) { .res { grid-template-columns: 5fr 7fr; column-gap: 64px; align-items: start; } }
 
-/* services */
-.svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.card { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 28px 26px; transition: transform .2s ease, box-shadow .2s ease; }
-.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(var(--green-rgb),.14); }
-.card .ico { width: 58px; height: 58px; border-radius: 16px; background: var(--yellow); color: var(--ink); display: grid; place-items: center; margin: 0 0 16px; }
-.card .ico .ic { width: 30px; height: 30px; }
-.card h3 { margin: 0 0 6px; font-size: 1.8rem; line-height: 1; color: var(--green); }
-.card p { margin: 0; color: var(--muted); font-size: 1.08rem; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
-.stat { background: var(--green); color: #fff; border-radius: 22px; padding: 24px 26px; }
-.stat b { display: block; font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--yellow); text-transform: uppercase; }
-.stat span { font-size: 1.08rem; color: var(--on-dark); }
+/* what we do: three columns that carry the hero's 01 02 03 */
+.svc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
+.svc li { border-top: 2px solid var(--line-strong); padding-top: 18px; }
+.svc .n { display: block; font-family: var(--display); font-weight: 700; font-size: 1.1rem; letter-spacing: .06em; color: var(--muted); margin-bottom: 40px; }
+.svc h3 { font-size: var(--t-row); line-height: .95; color: var(--base); margin-bottom: 12px; }
+.svc p { margin: 0; color: var(--muted); font-size: 1.05rem; max-width: 34ch; }
+.facts { margin: 96px 0 0; border-top: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 4fr 8fr; gap: 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--display); font-weight: 700; font-size: var(--t-row); line-height: 1.05; text-transform: uppercase; color: var(--base); }
+.facts dd .star { color: var(--star); }
 
-/* reviews */
-.quotes { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; }
-.q { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 32px 30px 26px; }
-.q .st { color: var(--star); letter-spacing: .14em; font-size: 1.15rem; margin: 0 0 8px; }
-.q p { margin: 0 0 16px; font-size: 1.22rem; line-height: 1.5; font-weight: 600; }
-.q b { font-size: 1.05rem; } .q span { display: block; color: var(--muted); }
-.q.big { background: var(--green); color: #fff; border-color: var(--green); }
-.q.big p { font-size: 1.35rem; } .q.big span { color: var(--on-dark); } .q.big .st { color: var(--yellow); }
+/* reviews: on the green floor, one quote large, one beside it, rules not cards */
+.dark { background: var(--base); color: var(--cream); }
+.dark h2 { color: var(--cream); }
+.dark .sub { color: var(--on-dark); }
+.quotes { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: start; }
+.q { border-top: 2px solid var(--cream); padding-top: 24px; }
+.q .st { color: var(--yellow); letter-spacing: .14em; font-size: 1.05rem; margin: 0 0 14px; }
+.q p { margin: 0 0 20px; font-size: 1.2rem; line-height: 1.5; font-weight: 600; color: var(--on-dark); }
+.q.big p { font-size: clamp(1.333rem, 1.1rem + .7vw, 1.778rem); line-height: 1.4; font-weight: 700; color: var(--cream); }
+.q b { font-size: 1rem; color: var(--cream); } .q span { display: block; color: var(--on-dark-mute); font-size: .95rem; }
+.q:not(.big) { border-top-width: 1px; border-top-color: var(--line-dark); }
 
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 14px; }
-.step { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 34px 26px 26px; }
-.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 50%; background: var(--yellow); color: var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.7rem; box-shadow: 0 5px 0 var(--yellow2); }
-.step h3 { margin: 0 0 6px; font-size: 1.7rem; color: var(--green); }
-.step p { margin: 0; color: var(--muted); font-size: 1.1rem; }
+/* getting an estimate: a real sequence, so big numbers */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
+.step { border-top: 1px solid var(--line); padding-top: 22px; }
+.sn { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(4rem, 2.6rem + 4vw, 6rem); line-height: .8; color: var(--base); margin-bottom: 28px; }
+.step h3 { font-size: var(--t-row); line-height: .95; color: var(--base); margin-bottom: 10px; }
+.step p { margin: 0; color: var(--muted); font-size: 1.05rem; }
 .step a { color: var(--ink); font-weight: 800; }
 
-.faq { max-width: 860px; }
-details { background: #fff; border: 2px solid var(--line); border-radius: 16px; margin-bottom: 12px; }
-details[open] { border-color: var(--green); }
-summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-weight: 800; font-size: 1.18rem; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 1.9rem; line-height: 1; color: var(--green); }
-details[open] summary::after { content: "\2212"; }
-.ans { padding: 0 24px 20px; color: var(--muted); font-size: 1.12rem; }
+/* questions */
+.faq-grid { display: grid; gap: 40px; }
+@media (min-width: 900px) { .faq-grid { grid-template-columns: 5fr 7fr; column-gap: 64px; align-items: start; } .faq-grid h2 { position: sticky; top: 104px; } }
+.faq { border-top: 2px solid var(--line-strong); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; padding: 22px 52px 22px 0; position: relative; font-weight: 800; font-size: 1.15rem; line-height: 1.35; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before, .faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 18px; height: 2px; margin-top: -1px; background: var(--base); transition: transform .2s var(--ease); }
+.faq summary::after { transform: rotate(90deg); }
+.faq details[open] summary::after { transform: rotate(0deg); }
+@media (hover: hover) and (pointer: fine) { .faq summary:hover { color: var(--green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; } }
+.ans { padding: 0 52px 24px 0; color: var(--muted); font-size: 1.08rem; }
 .ans p { margin: 0; }
 
-.contact { background: linear-gradient(180deg, var(--cream), var(--cream2)); }
-.cgrid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 48px; align-items: start; }
-.contact p.lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 8px; }
-.phone { display: inline-block; font-family: var(--display); font-weight: 800; font-size: clamp(3rem, 6.4vw, 4.2rem); color: var(--green); text-decoration: none; margin: 0 0 18px; }
-.loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 18px 20px; }
-.loc h3 { margin: 0 0 2px; font-size: 1.5rem; color: var(--green); }
-.loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
-.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 26px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--green-rgb),.12); border-top: 10px solid var(--yellow); }
-.form h3 { margin: 0 0 4px; font-size: 2.1rem; color: var(--green); }
+/* contact: back on the green floor */
+.contact { background: var(--green); color: var(--cream); }
+.contact h2 { color: var(--cream); }
+.cgrid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
+.contact p.lede { font-size: 1.15rem; color: var(--on-dark); margin: 20px 0 12px; max-width: 32ch; }
+.phone { display: inline-block; font-family: var(--display); font-weight: 800; font-size: clamp(2.889rem, 2rem + 3vw, 4.444rem); line-height: 1; color: var(--yellow); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; margin: 0 0 40px; white-space: nowrap; }
+.loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--line-dark); border-bottom: 1px solid var(--line-dark); padding: 20px 0; }
+.loc h3 { margin: 0 0 4px; font-size: 1.5rem; color: var(--cream); }
+.loc address { font-style: normal; color: var(--on-dark); font-size: 1.05rem; }
+.loc .btn { min-height: 48px; padding: 0 20px; font-size: 1rem; }
+.form { background: var(--cream); color: var(--ink); border-radius: var(--r); padding: 36px; }
+.form h3 { margin: 0 0 6px; font-size: var(--t-big); line-height: .9; color: var(--base); }
 .form > p { margin: 0; color: var(--muted); }
-.form label { display: block; font-weight: 800; margin: 16px 0 6px; }
-.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--cream); border: 2px solid var(--field); border-radius: 12px; }
+.form label { display: block; font-weight: 800; margin: 18px 0 6px; }
+.form input, .form select, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--field); border-radius: var(--r); caret-color: var(--green); }
 .form ::placeholder { color: var(--muted); opacity: 1; }
 .form textarea { min-height: 110px; resize: vertical; }
-.form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--green); background: #fff; }
-.form .btn { width: 100%; margin-top: 22px; }
-.form blockquote { margin: 22px 0 0; padding-left: 14px; border-left: 4px solid var(--yellow); }
-.form blockquote p { margin: 0; font-style: italic; }
-.form cite { font-style: normal; color: var(--muted); font-size: 1rem; }
-.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--msg); border: 2px solid var(--msg-line); font-size: 1.05rem; }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--green); }
+.form .two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; }
+.form .btn { width: 100%; margin-top: 24px; }
+.form blockquote { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.form blockquote p { margin: 0; font-weight: 700; color: var(--base); }
+.form cite { font-style: normal; color: var(--muted); font-size: .95rem; }
+.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: var(--r); background: var(--msg); border: 1px solid var(--msg-line); font-size: 1.05rem; }
 
-footer { background: var(--green2); color: var(--foot); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
+footer { background: var(--base); color: var(--foot); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
 footer a { color: #fff; }
 .callbar { display: none; }
-.js .rev { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
-.js .rev.in { opacity: 1; transform: none; }
 
 @media (max-width: 1080px) { nav.links { display: none; } }
 @media (max-width: 1020px) {
-  .hero-photo { left: 0; -webkit-mask-image: none; mask-image: none; }
-  .hero-shade { background: linear-gradient(180deg, rgba(var(--base-rgb),.9) 0%, rgba(var(--base-rgb),.8) 50%, rgba(var(--base-rgb),.9) 100%); }
-  .cgrid, .quotes { grid-template-columns: 1fr; gap: 48px; }
-  .quotes { gap: 22px; }
-  .svc { grid-template-columns: 1fr 1fr; }
-  .opts { grid-template-columns: 1fr 1fr; }
-  .steps, .stats { grid-template-columns: 1fr; gap: 34px 18px; } .stats { gap: 14px; }
-  .res { grid-template-columns: 1fr; }
+  .cgrid, .quotes { grid-template-columns: 1fr; gap: 56px; }
+  .quotes { gap: 40px; }
+  .svc, .steps { grid-template-columns: 1fr; row-gap: 40px; }
+  .svc .n { margin-bottom: 16px; }
+  .sn { margin-bottom: 18px; }
+}
+@media (max-width: 899px) {
+  .hx { --cw: min(92vw, 640px); }
+  .hx-floor-in { grid-template-columns: 1fr; }
+  .hx-act { justify-items: start; }
+  .hx-proof { text-align: left; }
 }
 @media (max-width: 640px) {
-  html { font-size: 106.25%; }
-  section.block { padding: 56px 0; }
-  .hero { min-height: calc(100svh - 140px); }
-  .hero-in { padding: 20px 24px 30px; }
-  .hero-photo img { object-position: 44% 100%; }
-  .hero-sheen::before { width: 40%; }
-  .stars { font-size: .9rem; padding: 6px 14px; gap: 8px; white-space: nowrap; }
-  h1 { font-size: min(17.5vw, 5.4rem); }
-  h1 .br { display: none; }
-  .hero .btn-big { min-height: 62px; }
-  .hero-foot { grid-template-columns: 1fr; gap: 14px; padding-top: 28px; }
+  html { font-size: 106.25%; scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  :root { --gut: 20px; }
   .hide-m { display: none; }
-  .logo b { font-size: 1.45rem; } .logo svg { width: 40px; height: 40px; }
-  .actions .btn { width: 100%; }
-  .svc { grid-template-columns: 1fr; }
-  .opts { gap: 10px; } .opt { font-size: 1rem; padding: 14px 8px; } .opt svg { width: 44px; height: 44px; }
-  .res { padding: 20px; } .res .btn { width: 100%; }
+  .hx-bar { padding: 0 16px; gap: 12px; min-height: 60px; }
+  .logo b { font-size: 1.15rem; }
+  .hx { min-height: calc(100svh - 128px); --cw: calc(100vw - 16px); --dip: .09; }
+  .hx-top { padding: 16px var(--gut) 0; }
+  .hx-top .hx-list { display: none; }
+  .hx-addr { text-align: left; }
+  .hline { min-width: 0; }
+  .hx-floor { padding: calc(var(--cw) * var(--dip) + 24px) var(--gut) 28px; }
+  .hx h1 { font-size: 2.6rem; margin-bottom: 12px; }
+  .hx-act { justify-items: stretch; gap: 4px; }
+  .hx-btn { width: 100%; }
+  .hx-link { justify-content: center; }
+  .hx-proof { margin-top: 10px !important; }
+  .opts { grid-template-columns: 1fr 1fr; }
+  .opt { min-height: 76px; padding: 14px 12px; font-size: 1rem; gap: 10px; border-bottom: 1px solid var(--line); }
+  .opt:nth-child(2n) { border-right: 0; }
+  .opt:nth-child(n+3) { border-bottom: 0; }
+  .opt svg { width: 32px; height: 32px; }
+  .res .btn { width: 100%; }
+  .facts { margin-top: 64px; }
+  .facts > div { grid-template-columns: 1fr; gap: 4px; }
   .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
-  .form { padding: 24px 20px; }
-  .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--cream-rgb),.97); border-top: 2px solid var(--line); }
+  .phone { font-size: 2.6rem; }
+  .form { padding: 24px 20px; scroll-margin-top: 122px; }
+  .form .two { grid-template-columns: 1fr; }
+  .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--cream); border-top: 1px solid var(--line); transition: transform .25s var(--ease), visibility .25s; }
   .callbar .btn { flex: 1; min-width: 0; padding: 0 12px; }
-  .callbar { transition: transform .25s ease, visibility .25s; }
   .callbar.off { transform: translateY(100%); visibility: hidden; }
-  .form { scroll-margin-top: 122px; }
-  html { scroll-padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
   footer { padding-bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, h1 .w > span { animation: none; }
-  .hero-photo { transform: scale(1.08); will-change: auto; }
-  .js .rev { opacity: 1; transform: none; transition: none; }
-  .btn, .opt, .card, .callbar { transition: none; }
+  .js .car-wrap { animation: none; }
+  .btn, .opt, .hx-btn, .callbar, .hx-link span, .faq summary::after { transition: none; }
 }
-/* logo mark uses the color variables */
-.logo svg rect { fill: var(--green); }
-.logo svg path:first-of-type { stroke: var(--yellow); }
-
 </style>
 </head>
 <body>
 <a class="skip" href="#what">Skip to what happened</a>
 <div class="draft">Draft design made for Village Collision. Not published.</div>
 
-<header class="hdr"><div class="wrap bar">
+<header class="hdr"><div class="hx-bar">
   <a class="logo" href="#top">
     <svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="12" fill="#1F4D3A"/><path d="M9 33l14-20 14 20" fill="none" stroke="#F2B705" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 33V25h14v8" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
     <span><b>Village Collision</b><small>Clark St &middot; Hamburg</small></span>
   </a>
   <nav class="links" aria-label="Page sections"><a href="#what">What happened</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Estimate</a></nav>
-  <a class="btn btn-y" href="tel:+17166483371"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 648-3371</span></a>
+  <a class="hx-call" href="tel:+17166483371"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 648-3371</span></a>
 </div></header>
 
 <main id="top">
 
-<section class="hero">
-  <div class="hero-photo" aria-hidden="true"><picture><source media="(min-width: 801px)" srcset="images/hero-photo.jpg"><img src="images/hero-photo-800.jpg" width="800" height="450" alt="" fetchpriority="high" decoding="async"></picture></div>
-  <div class="hero-sheen" aria-hidden="true"></div>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-in">
-    <p class="stars"><i aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</i> 5.0 from 14 Google reviews</p>
-    <h1><span class="w"><span style="--i:0">Collision</span></span> <span class="w"><span style="--i:1">repair</span></span><span class="br"></span> <span class="w"><span style="--i:2">in</span></span> <span class="w"><span style="--i:3">Hamburg.</span></span></h1>
-    <div class="actions">
-      <a class="btn btn-big btn-y" href="tel:+17166483371">Call (716) 648-3371</a>
-      <a class="btn btn-big btn-yo" href="#contact">Request an estimate</a>
-    </div>
-    <div class="hero-foot">
-      <p>Collision repair, body work and paint. Hit a deer, got backed into, or just a dent? Call the shop or request an estimate.</p>
-      <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>4258 Clark St, Hamburg, NY 14075</span></p>
+<!-- HERO: cream wall, green floor, the car standing on the line between them -->
+<section class="hx" aria-labelledby="hx-h">
+  <div class="hx-top">
+    <ol class="hx-list hline" aria-label="Services"><li><span class="n">01</span>Collision repair</li><li><span class="n">02</span>Body work and paint</li><li><span class="n">03</span>Mechanical repairs</li></ol>
+    <p class="lbl hx-addr hline">Hamburg, NY<br><span class="m">4258 Clark St</span></p>
+  </div>
+  <div class="hx-stage">
+    <div class="car-wrap"><div class="car-shadow" aria-hidden="true"></div><div class="car-float"><div class="car" aria-hidden="true"><picture><source media="(min-width: 801px)" srcset="images/car-cutout.webp"><img class="car-img" src="images/car-cutout-800.webp" width="1101" height="417" alt="" fetchpriority="high" decoding="async"></picture><img class="whl whl-r" src="images/wheel-rear.webp" width="132" height="132" alt="" decoding="async"><img class="whl whl-f" src="images/wheel-front.webp" width="132" height="132" alt="" decoding="async"></div></div></div>
+  </div>
+  <div class="hx-floor">
+    <div class="hx-floor-in">
+      <div>
+        <h1 id="hx-h">Collision repair in Hamburg.</h1>
+        <p class="sm">Hit a deer, got backed into, or just a dent? Call the shop or request an estimate.</p>
+      </div>
+      <div class="hx-act">
+        <a class="hx-btn" href="tel:+17166483371"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (716) 648-3371</a>
+        <a class="hx-link" href="#contact">Request an estimate <span aria-hidden="true">&rarr;</span></a>
+        <p class="lbl hx-proof"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>5.0 from 14 Google reviews<br><span class="m">NYS DMV registered body shop</span></p>
+      </div>
     </div>
   </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div class="track"><span>Collision repair</span><span>Body work</span><span>Paint</span><span>Deer damage</span><span>Mechanical repairs</span><span>Estimates</span><span>Collision repair</span><span>Body work</span><span>Paint</span><span>Deer damage</span><span>Mechanical repairs</span><span>Estimates</span></div></div>
-
-<section class="block what" id="what"><div class="wrap center">
-  <div class="rev"><h2>What happened?</h2>
+<section class="block paper" id="what"><div class="wrap">
+  <div class="sec-top"><h2>What happened?</h2>
   <p class="sub">Pick the closest one. We add it to your estimate request below.</p></div>
-  <div class="opts rev">
+  <div class="opts">
     <button class="opt" type="button" data-k="deer" aria-pressed="true"><svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 8v8l-5 4M20 12l-5-4M34 8v8l5 4M34 12l5-4"/><path d="M21 18h12l3 8-4 6v10h-10V32l-4-6z"/><circle cx="24" cy="25" r="1" fill="currentColor"/><circle cx="30" cy="25" r="1" fill="currentColor"/></svg>Hit a deer</button>
     <button class="opt" type="button" data-k="backed" aria-pressed="false"><svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 34l4-9c1-2 2-3 4-3h12c2 0 3 1 4 3l3 9v6H6z"/><circle cx="13" cy="40" r="3"/><circle cx="27" cy="40" r="3"/><path d="M40 26h9M44 22l5 4-5 4"/></svg>Got backed into</button>
     <button class="opt" type="button" data-k="bender" aria-pressed="false"><svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 36l4-9c1-2 2-3 4-3h10l3 6v12H4z"/><path d="M50 36l-4-9c-1-2-2-3-4-3H32l-3 6v12h21z"/><path d="M27 18l-2 5 4-1-2 5"/></svg>Fender bender</button>
     <button class="opt" type="button" data-k="other" aria-pressed="false"><svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="27" cy="27" r="18"/><path d="M22 22a5 5 0 1 1 7 5c-1.5.8-2 1.7-2 3.5M27 36v.5"/></svg>Something else</button>
   </div>
-  <div class="res rev" aria-live="polite">
-    <div><h3 id="rt">Deer damage</h3><p id="rp">A deer strike can damage more than the paint. One customer brought their car here after hitting a deer, and the shop handled both the body and the mechanical repairs.</p><blockquote id="rq">&ldquo;The car is driving better than ever.&rdquo;</blockquote></div>
-    <a class="btn btn-big" href="#contact">Request an estimate</a>
+  <div class="res" aria-live="polite">
+    <h3 id="rt">Deer damage</h3>
+    <div><p id="rp">A deer strike can damage more than the paint. One customer brought their car here after hitting a deer, and the shop handled both the body and the mechanical repairs.</p><blockquote id="rq">&ldquo;The car is driving better than ever.&rdquo;</blockquote>
+    <a class="btn btn-big" href="#contact">Request an estimate</a></div>
   </div>
 </div></section>
 
 <section class="block" id="services"><div class="wrap">
-  <div class="rev"><h2>What we do</h2>
+  <div class="sec-top"><h2>What we do</h2>
   <p class="sub">An auto body repairing and painting shop, registered with the New York State DMV.</p></div>
-  <div class="svc">
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15l2-5c.4-1 1.3-2 2.6-2h8.8c1.3 0 2.2 1 2.6 2l2 5v3H3z"/><circle cx="7.5" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/></svg></div><h3>Collision repair</h3><p>Body work after an accident, from a deer strike to being backed into in a parking lot.</p></article>
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h10v6H4z"/><path d="M14 7h3v4h-6v3"/><path d="M11 14h2v7h-2z"/></svg></div><h3>Body work and paint</h3><p>Auto body repairing and painting, so the damage is gone and the car looks right again.</p></article>
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Mechanical repairs</h3><p>When an accident damages more than the body. One customer says the shop handled both after a deer strike.</p></article>
-  </div>
-  <div class="stats rev">
-    <div class="stat"><b>5.0&#9733;</b><span>from 14 Google reviews</span></div>
-    <div class="stat"><b>NYS DMV</b><span>registered auto body repair shop</span></div>
-    <div class="stat"><b>Clark St</b><span>Hamburg, NY 14075</span></div>
-  </div>
+  <ol class="svc">
+    <li><span class="n" aria-hidden="true">01</span><h3>Collision repair</h3><p>Body work after an accident, from a deer strike to being backed into in a parking lot.</p></li>
+    <li><span class="n" aria-hidden="true">02</span><h3>Body work and paint</h3><p>Auto body repairing and painting, so the damage is gone and the car looks right again.</p></li>
+    <li><span class="n" aria-hidden="true">03</span><h3>Mechanical repairs</h3><p>When an accident damages more than the body. One customer says the shop handled both after a deer strike.</p></li>
+  </ol>
+  <dl class="facts">
+    <div><dt>Google rating</dt><dd>5.0<span class="star" aria-hidden="true">&#9733;</span> from 14 Google reviews</dd></div>
+    <div><dt>Registration</dt><dd>NYS DMV registered auto body repair shop</dd></div>
+    <div><dt>Where</dt><dd>Clark St, Hamburg, NY 14075</dd></div>
+  </dl>
 </div></section>
 
-<section class="block" id="reviews" style="padding-top:0"><div class="wrap">
-  <div class="rev"><h2>What customers say</h2>
+<section class="block dark" id="reviews"><div class="wrap">
+  <div class="sec-top"><h2>What customers say</h2>
   <p class="sub">From Google reviews.</p></div>
   <div class="quotes">
-    <div class="q big rev"><div class="st" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>I brought my car to Village Collision in Hamburg after an unfortunate deer strike, and from start to finish, the service was exceptional. &hellip; The car is driving better than ever. If you want professional, trustworthy work folks you can count on, Village Collision is the shop.</p><b>Derrick H.</b><span>Google review</span></div>
-    <div class="q rev"><div class="st" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>I was so bummed when my car was backed into and &hellip; made it look brand new! Great service!</p><b>Carolyn M.</b><span>Google review</span></div>
+    <div class="q big"><div class="st" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>I brought my car to Village Collision in Hamburg after an unfortunate deer strike, and from start to finish, the service was exceptional. &hellip; The car is driving better than ever. If you want professional, trustworthy work folks you can count on, Village Collision is the shop.</p><b>Derrick H.</b><span>Google review</span></div>
+    <div class="q"><div class="st" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>I was so bummed when my car was backed into and &hellip; made it look brand new! Great service!</p><b>Carolyn M.</b><span>Google review</span></div>
   </div>
 </div></section>
 
-<section class="block what"><div class="wrap">
-  <div class="rev center"><h2>Getting an estimate</h2>
+<section class="block paper"><div class="wrap">
+  <div class="sec-top"><h2>Getting an estimate</h2>
   <p class="sub">Three steps from the phone call to the repair.</p></div>
-  <div class="steps">
-    <div class="step rev"><h3>Call or send the form</h3><p><a href="tel:+17166483371">(716) 648-3371</a>, or tell us what happened below.</p></div>
-    <div class="step rev"><h3>Bring the car by</h3><p>4258 Clark St in Hamburg, so the shop can look at the damage.</p></div>
-    <div class="step rev"><h3>Talk through the repair</h3><p>Find out what the body, paint and any mechanical work involve.</p></div>
-  </div>
+  <ol class="steps">
+    <li class="step"><span class="sn" aria-hidden="true">1</span><h3>Call or send the form</h3><p><a href="tel:+17166483371">(716) 648-3371</a>, or tell us what happened below.</p></li>
+    <li class="step"><span class="sn" aria-hidden="true">2</span><h3>Bring the car by</h3><p>4258 Clark St in Hamburg, so the shop can look at the damage.</p></li>
+    <li class="step"><span class="sn" aria-hidden="true">3</span><h3>Talk through the repair</h3><p>Find out what the body, paint and any mechanical work involve.</p></li>
+  </ol>
 </div></section>
 
-<section class="block"><div class="wrap faq">
-  <h2 class="rev">Questions</h2>
-  <details><summary>Do you fix deer damage?</summary><div class="ans"><p>Yes. One customer brought their car here after a deer strike, and the shop handled both the body and the mechanical repairs.</p></div></details>
-  <details><summary>Is it Village Collision or Paul&rsquo;s Village Collision?</summary><div class="ans"><p>Same shop. Some listings still use the name Paul&rsquo;s Village Collision. It is at 4258 Clark St in Hamburg.</p></div></details>
-  <details><summary>Is the shop registered with the DMV?</summary><div class="ans"><p>Yes. Village Collision is registered with the New York State DMV as an auto body repair shop.</p></div></details>
-  <details><summary>How do I get an estimate?</summary><div class="ans"><p>Call (716) 648-3371, or use the form on this page to tell us what happened.</p></div></details>
+<section class="block"><div class="wrap faq-grid">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Do you fix deer damage?</summary><div class="ans"><p>Yes. One customer brought their car here after a deer strike, and the shop handled both the body and the mechanical repairs.</p></div></details>
+    <details><summary>Is it Village Collision or Paul&rsquo;s Village Collision?</summary><div class="ans"><p>Same shop. Some listings still use the name Paul&rsquo;s Village Collision. It is at 4258 Clark St in Hamburg.</p></div></details>
+    <details><summary>Is the shop registered with the DMV?</summary><div class="ans"><p>Yes. Village Collision is registered with the New York State DMV as an auto body repair shop.</p></div></details>
+    <details><summary>How do I get an estimate?</summary><div class="ans"><p>Call (716) 648-3371, or use the form on this page to tell us what happened.</p></div></details>
+  </div>
 </div></section>
 
 <section class="block contact" id="contact"><div class="wrap cgrid">
-  <div class="rev">
+  <div>
     <h2>Call the shop</h2>
     <p class="lede">Call the number below, or send the estimate request.</p>
     <a class="phone" href="tel:+17166483371">(716) 648-3371</a>
-    <div class="loc"><div><h3>Village Collision</h3><address>4258 Clark St<br>Hamburg, NY 14075</address></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=4258+Clark+St%2C+Hamburg%2C+NY+14075" target="_blank" rel="noopener">Directions</a></div>
+    <div class="loc"><div><h3>Village Collision</h3><address>4258 Clark St<br>Hamburg, NY 14075</address></div><a class="btn btn-line-d" href="https://www.google.com/maps/dir/?api=1&amp;destination=4258+Clark+St%2C+Hamburg%2C+NY+14075" target="_blank" rel="noopener">Directions</a></div>
   </div>
-  <form class="form rev" id="eform" novalidate>
+  <form class="form" id="eform" novalidate>
     <h3>Request an estimate</h3>
     <p>Tell us about the car and what happened.</p>
-    <label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name">
-    <label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+    <div class="two">
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name"></div>
+      <div><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
     <label for="f-car">Year, make and model</label><input id="f-car" name="car" type="text" placeholder="For example: 2019 Ford Escape">
     <label for="f-what">What happened?</label>
     <select id="f-what" name="what"><option value="deer">Hit a deer</option><option value="backed">Got backed into</option><option value="bender">Fender bender</option><option value="other">Something else</option></select>
@@ -364,11 +428,7 @@ footer a { color: #fff; }
 
   document.getElementById('eform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('fmsg').hidden = false; });
 
-  var els = document.querySelectorAll('.rev');
-  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .1 });
-  els.forEach(function (e) { io.observe(e); });
-
+  if (!('IntersectionObserver' in window)) return;
   /* Call and Quote bar: steps aside while the form is on screen */
   var bar = document.querySelector('.callbar'), formIn = false, footIn = false;
   function sync() { bar.classList.toggle('off', formIn && !footIn); }
@@ -377,37 +437,31 @@ footer a { color: #fff; }
 })();
 </script>
 <script>
-/* Hero photo: drifts with the mouse; on phones it follows touch and zooms slowly as you scroll. Still when reduced motion is on. */
+/* Hero car: drives a little along the floor line with the pointer and its wheels roll with it. On phones, scrolling rolls it forward. Still when reduced motion is on. */
 (function () {
-  var hero = document.querySelector('.hero');
+  var hero = document.querySelector('.hx');
   if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var car = hero.querySelector('.car'), sh = hero.querySelector('.car-shadow'), wh = hero.querySelectorAll('.whl');
   var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var cur = { x: .5, y: .6, z: .35, s: -1.6 }, to = { x: 0, y: 0, z: 0, s: 2.6 }, running = false;
-  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  var cur = { x: 0 }, to = { x: 0 }, run = false, W = car.offsetWidth;
+  addEventListener('resize', function () { W = car.offsetWidth; });
   function frame() {
-    var k = .06;
-    cur.x += (to.x - cur.x) * k; cur.y += (to.y - cur.y) * k; cur.z += (to.z - cur.z) * k; cur.s += (to.s - cur.s) * .045;
-    hero.style.setProperty('--px', cur.x.toFixed(3));
-    hero.style.setProperty('--py', cur.y.toFixed(3));
-    hero.style.setProperty('--zoom', cur.z.toFixed(3));
-    hero.style.setProperty('--sx', cur.s.toFixed(3));
-    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) + Math.abs(to.s - cur.s) > .003;
-    if (running) requestAnimationFrame(frame);
+    cur.x += (to.x - cur.x) * .05;
+    var dx = cur.x * Math.min(56, W * .07), lean = (to.x - cur.x) * -2.5;
+    car.style.transform = 'translate3d(' + dx.toFixed(2) + 'px,0,0) rotate(' + Math.max(-.8, Math.min(.8, lean)).toFixed(3) + 'deg)';
+    sh.style.transform = 'translate3d(' + dx.toFixed(2) + 'px,0,0)';
+    var deg = (dx / (W * .0767) * 57.2958).toFixed(2);
+    for (var i = 0; i < wh.length; i++) wh[i].style.transform = 'rotate(' + deg + 'deg)';
+    run = Math.abs(to.x - cur.x) > .002;
+    if (run) requestAnimationFrame(frame);
   }
-  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
-  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); to.s = -1.2 + (to.x + 1) * 2.7; go(); }
+  function go() { if (!run) { run = true; requestAnimationFrame(frame); } }
   if (fine) {
-    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
-    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; to.s = 2.6; go(); });
+    hero.addEventListener('pointermove', function (e) { var r = hero.getBoundingClientRect(); to.x = Math.max(-1, Math.min(1, (e.clientX - r.left) / r.width * 2 - 1)); go(); });
+    hero.addEventListener('pointerleave', function () { to.x = 0; go(); });
   } else {
-    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
-    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+    addEventListener('scroll', function () { var h = hero.offsetHeight; if (scrollY > h * 1.5) return; to.x = Math.min(1, scrollY / h * 1.6); go(); }, { passive: true });
   }
-  addEventListener('scroll', function () {
-    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
-    to.z = Math.min(1, scrollY / h); if (!fine) { to.y = -to.z; to.s = 2.6 - to.z * 3.6; } go();
-  }, { passive: true });
-  go();
 })();
 </script>
 </body>

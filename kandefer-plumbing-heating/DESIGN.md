@@ -4,3 +4,9 @@
 - Motion in plain CSS and JS: the window settles in, the lines rise, the water runs round the ring, and the window photo and backdrop drift in opposite directions with the pointer (touch and scroll on phones). Reduced motion keeps it still; nothing needs JS.
 - The pipe drawing left the hero; the motto now sits inside the window (desktop and phone). "Family owned and operated" is the pill on desktop and a fact line on phones. The phone logo subline no longer wraps. Everything below the hero is unchanged.
 - Palette: Steel and cyan (#161D24, #0B7B98, accent #4FD1E6, page #F1F4F6).
+
+## Polish (final.html, from v-c)
+- Hero: the "01 The Kandefer motto" label above the motto is gone (the motto is theirs: old site header and Alignable). Nav and logo line in sentence case. On phones the motto sits left in four lines beside the tap, so the tap no longer covers "your", and the drop falls past the text to just above the headline (desktop: to the floor line).
+- Below the hero, one language: the hero's 40px (phones 18px) edges carry down, flat teal/ink/paper/white fields, hairlines instead of cards, huge condensed Archivo headings, buttons nearly square with no offset shadows, no fade-in on every section.
+- Picker: heading left, flat option grid and the result under a rule (no badge tile). Services: numbered spec-sheet rows in two columns (no icon tiles, no colored top borders). Stats: one ruled row. Basement: square toggle, flat frame. Recommendations: two big quotes on rules. Steps: three ruled rows with big numbers. FAQ: ruled list with drawn plus marks. Contact: flat paper, giant phone number, locations as ruled rows, flat form panel.
+- Detector pass: the scrolling services strip is removed (the same services are listed in full just below). The pull quote in the form reads at line-height 1.5. Hero padding, stats and the basement toggle got proper insets.

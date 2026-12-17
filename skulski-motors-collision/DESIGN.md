@@ -404,3 +404,15 @@ Container 1200px with 24px gutters (18px on phones). Section padding 76px deskto
 - Header and hero are now one solid navy (--c-navy #0A2A5E) at about 100svh, with the reversed logo, white nav links and a much larger Archivo headline, "Collision repair in Lackawanna & Buffalo." (matches the page title). Call repairs (amber) and Call used cars (white outline) stay visible at 375px.
 - The 3D storefront is kept as it was (turns with the mouse on desktop, with scroll on phones, still under reduced motion). Its back panel became a 2px amber line, since a navy panel disappears on a navy hero. On phones the photo now sits above the headline so it is clearly visible.
 - The intro line moved under the buttons and now names both towns. The stylesheet links carry ?v=hero5f so browsers fetch the new CSS. Everything below the hero is unchanged.
+
+## Hero v2 final (final.html, 2026-12-17)
+Applies to final.html only. Where it differs from the rules above, this section wins for that page.
+- **Colors:** no new colors. The header and hero hairline use Hairline Dark (#2B3D57); the hero's name, step numbers and door numbers use Signal Amber on Racing Navy (about 7.6:1).
+- **Type, new roles** (Archivo at width 62, weight 800, all caps; the Sentence Case Rule is lifted for these only):
+  - **Giant** (30 to 33vw): the hero name "SKULSKI", once, aria-hidden.
+  - **Section display** (52 to 108px, line height 0.86): every section h2 and the insurance line.
+  - **Row** (30 to 48px, weight 700, line height 0.95): service names in the ruled service list.
+  - **Number** (64 to 108px, line height 0.78, tabular): repair steps 1 to 4, the ratings 5.0 and 4.1, the door numbers 3228 and 3244.
+- **Hero h1** uses the Headline size (32 to 48px), not Display, because the giant name is the display element on this screen.
+- **Hero corner labels** (13px, caps, 0.08em tracking) are an exception to the Eighteen Rule: short location and hours labels in the corners, all repeated in 18px text lower on the page.
+- **Hairlines:** sections use rules instead of cards: a 2px Racing Navy rule on top of each list, 1px Hairline between rows, 1px Hairline Dark on navy.

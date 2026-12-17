@@ -1,3 +1,7 @@
 hero-photo.jpg and hero-photo-800.jpg: "A person polishes a dark car with an electric polisher", from Unsplash, https://unsplash.com/photos/a-person-polishes-a-dark-car-with-an-electric-polisher-z6o7bOvvalU
 Unsplash License (free for commercial use, no permission needed): https://unsplash.com/license. Downloaded 2026-12-14.
 Stock photo for mood only. It is NOT a photo of Village Collision or its work. Replace it with the owner's real photos when available.
+
+car-cutout.webp, car-cutout-800.webp, wheel-front.webp, wheel-rear.webp (hero v2 test): cut out from "White sedan on white background" by Milad Fakurian, Unsplash, https://unsplash.com/photos/white-sedan-on-white-background-XVXLq42VIlI
+Unsplash License (free for commercial use, no permission needed): https://unsplash.com/license. Downloaded 2026-12-15. Background removed locally with rembg isnet-general-use (Apache 2.0). The wheel files are the two rims cropped from the same cut-out so they can turn.
+It is a scale model car, used as a mood object only. It is NOT Village Collision's work, shop or a customer car. No maker badge is visible.

@@ -1,3 +1,11 @@
 hero-photo-800.jpg and hero-photo-1800.jpg: "A man fixing a water heater in a room", Unsplash, https://unsplash.com/photos/kxuz4YrLxSc
 Unsplash License (free for commercial use): https://unsplash.com/license. Downloaded 2026-12-14.
 Stock photo for mood only, NOT this business or its work. Replace with the owner's real photos when available.
+
+Hero v2 test cut-outs (v-a, v-b, v-c), added 2026-12-16:
+wrench-1591.webp, wrench-800.webp: "Two black adjustable pipe wrenches" by Matt Artz, Unsplash, https://unsplash.com/photos/dod-BrjbRhY
+faucet-826.webp: "A brass faucet on a wooden table" by Chandrakiran Gunesh, Unsplash, https://unsplash.com/photos/_0WBAgKKet0
+tap-679.webp: "Grey metal faucet in close up photography" by Jonathan delange, Unsplash, https://unsplash.com/photos/8o_ScTTpfNw
+All say "Free to use under the Unsplash License" (not Unsplash+), checked 2026-12-16: https://unsplash.com/license. Downloaded 2026-12-16.
+Edits: background removed with rembg isnet-general-use (Apache 2.0); the wrench mask was cleaned with a brightness threshold (dark tool on black), the second wrench in the photo was removed, and the stamped maker name and patent text were smoothed out so no brand shows; the tap was cut straight where it met the wall. No other brand marks.
+Stock objects for mood only, NOT this business's tools or work.
