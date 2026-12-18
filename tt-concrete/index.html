@@ -501,7 +501,9 @@ summary::after { right: 4px; }
     <a class="phone" href="tel:+17168245292">(716) 824-5292</a>
     <div class="loc"><div><h3>T &amp; T Concrete, Inc.</h3><address>2560 Hamburg Turnpike (Route 5)<br>Lackawanna, NY 14218</address></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=2560+Hamburg+Turnpike%2C+Lackawanna%2C+NY+14218" target="_blank" rel="noopener">Directions</a></div>
   </div>
-  <form class="form rev" id="eform" novalidate>
+  <form class="form rev" id="eform" action="https://api.web3forms.com/submit" method="POST" novalidate>
+    <input type="hidden" name="access_key" value="5a6672cf-c2f4-45e3-9a10-6afd53822abf">
+    <input type="hidden" name="subject" value="New estimate request from the T &amp; T Concrete website">
     <h3>Request an estimate</h3>
     <p>Tell us about the project and when you are available.</p>
     <label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name">
@@ -510,7 +512,7 @@ summary::after { right: 4px; }
     <select id="f-type" name="project"><option value="" selected>Choose one</option><option>Decorative patio</option><option>Decorative driveway</option><option>Decorative pavement</option><option>Driveway</option><option>Patio</option><option>Steps</option><option>Curbs</option><option>Floor</option><option>Something else</option></select>
     <label for="f-msg">Project details and your availability</label><textarea id="f-msg" name="message" rows="4"></textarea>
     <button class="btn btn-big" type="submit">Send request</button>
-    <p class="msg" id="fmsg" role="status" hidden>This is a draft design, so the form does not send yet. In the finished site it goes straight to T &amp; T Concrete.</p>
+    <p class="msg" id="fmsg" role="status" aria-live="polite" hidden></p>
   </form>
 </div></section>
 
@@ -616,7 +618,17 @@ summary::after { right: 4px; }
     });
   }
 
-  document.getElementById('eform').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('fmsg').hidden = false; });
+  document.getElementById('eform').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = this, m = document.getElementById('fmsg'), n = f.querySelector('[name=name]'), ph = f.querySelector('[name=phone]');
+    function say(t) { m.textContent = t; m.hidden = false; }
+    if (!n.value.trim() || !ph.value.trim()) { say('Please add your name and phone number so we can call you back.'); (n.value.trim() ? ph : n).focus(); return; }
+    var key = f.querySelector('[name=access_key]').value;
+    if (key === 'YOUR_WEB3FORMS_KEY') { say('This is a demo, so the form is not connected yet. For now, call (716) 824-5292.'); return; }
+    fetch(f.action, { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (d) {
+      say(d.success ? 'Thanks! We will call you back soon.' : 'Something went wrong. Please call (716) 824-5292.'); if (d.success) f.reset();
+    }).catch(function () { say('Something went wrong. Please call (716) 824-5292.'); });
+  });
 
   var els = document.querySelectorAll('.rev');
   if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }

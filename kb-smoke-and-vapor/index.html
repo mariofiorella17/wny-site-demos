@@ -354,17 +354,19 @@ body.rp-lock { overflow: hidden; }
       <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=3270%20Lake%20Shore%20Rd%2C%20Buffalo%2C%20NY%2014219" target="_blank" rel="noopener">Get directions<span class="sr"> (opens Google Maps in a new tab)</span></a>
     </div>
   </div>
-  <form class="form" id="orderform" novalidate>
+  <form class="form" id="orderform" action="https://api.web3forms.com/submit" method="POST" novalidate>
+    <input type="hidden" name="access_key" value="5a6672cf-c2f4-45e3-9a10-6afd53822abf">
+    <input type="hidden" name="subject" value="New order request from the KB Smoke &amp; Vapor website">
     <h3>Order request</h3>
     <label for="o-name">Your name</label><input id="o-name" name="name" type="text" autocomplete="name">
     <label for="o-phone">Phone number</label><input id="o-phone" name="phone" type="tel" autocomplete="tel">
     <label for="o-pickup">Pickup</label>
     <select id="o-pickup" name="pickup"><option>Curbside pickup</option><option>In-store pickup</option></select>
     <label for="o-items">What would you like?</label><textarea id="o-items" name="items" rows="4"></textarea>
-    <label class="check"><input id="o-age" type="checkbox"><span>I am 21 or older and will show a valid ID at pickup.</span></label>
+    <label class="check"><input id="o-age" name="age_21_plus" value="Yes, 21 or older" type="checkbox"><span>I am 21 or older and will show a valid ID at pickup.</span></label>
     <figure class="fq"><p>&ldquo;Very friendly and helpful&rdquo;</p><figcaption>Jonathan H., Google review</figcaption></figure>
     <button class="btn btn-big" type="submit">Send order request</button>
-    <p class="msg" id="formmsg" role="status" hidden>This is a draft design, so the form does not send orders yet. In the finished site it goes straight to the shop.</p>
+    <p class="msg" id="formmsg" role="status" aria-live="polite" hidden></p>
   </form>
 </div></section>
 <section class="block"><div class="wrap" style="max-width:860px">
@@ -380,7 +382,15 @@ body.rp-lock { overflow: hidden; }
 <script>
 document.getElementById('orderform').addEventListener('submit', function (e) {
   e.preventDefault();
-  document.getElementById('formmsg').hidden = false;
+  var f = this, m = document.getElementById('formmsg'), n = f.querySelector('[name=name]'), ph = f.querySelector('[name=phone]'), age = document.getElementById('o-age');
+  function say(t) { m.textContent = t; m.hidden = false; }
+  if (!n.value.trim() || !ph.value.trim()) { say('Please add your name and phone number so the shop can call you back.'); (n.value.trim() ? ph : n).focus(); return; }
+  if (!age.checked) { say('You must be 21 or older to order. Please check the box to confirm.'); age.focus(); return; }
+  var key = f.querySelector('[name=access_key]').value;
+  if (key === 'YOUR_WEB3FORMS_KEY') { say('This is a demo, so the form is not connected yet. For now, call (716) 919-5874.'); return; }
+  fetch(f.action, { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (d) {
+    say(d.success ? 'Thanks! The shop will call you when your order is ready. Bring a valid ID.' : 'Something went wrong. Please call (716) 919-5874.'); if (d.success) f.reset();
+  }).catch(function () { say('Something went wrong. Please call (716) 919-5874.'); });
 });
 </script>
 <script>
