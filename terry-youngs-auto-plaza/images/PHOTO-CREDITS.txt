@@ -2,3 +2,5 @@ hero-photo-800.jpg and hero-photo-1800.jpg: "Mechanic working on car engine", Un
 Unsplash License (free for commercial use): https://unsplash.com/license. Downloaded 2026-12-14.
 Stock photo for mood only, NOT this business or its work. Replace with the owner's real photos when available.
 hero-engine-800.jpg and hero-engine-1800.jpg: the same photo with the top half cut off (so the shirt print never shows), made 2026-12-14.
+
+Hero v2 test (v-a, v-b, v-c), 2026-12-17: no new images. The wheel is an original inline SVG drawing made for this demo (no stock photo, no brand marks). The hero-photo/hero-engine files above are not used by the variants.

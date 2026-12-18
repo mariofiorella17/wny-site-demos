@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0B2440">
+<meta name="theme-color" content="#F26B1D">
 <link rel="icon" href="data:,">
 <title>Terry Young's Auto Plaza | Orchard Park Auto Repair</title>
 <meta name="description" content="Family-owned auto repair in Orchard Park, NY. Maintenance, state inspections, brakes, tires and towing for all makes. Call (716) 662-3160.">
@@ -16,8 +16,6 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="images/hero-engine-800.jpg" media="(max-width: 800px)">
-<link rel="preload" as="image" href="images/hero-engine-1800.jpg" media="(min-width: 801px)">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
@@ -53,12 +51,12 @@ nav.links { display: flex; gap: 26px; font-weight: 600; font-size: 1.05rem; marg
 nav.links a { color: var(--ink); text-decoration: none; white-space: nowrap; }
 nav.links a:hover { color: var(--orange2); }
 
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 10px; font: inherit; font-weight: 700; font-size: 1.1rem; text-decoration: none; background: var(--orange); color: #fff; border: 3px solid var(--orange); white-space: nowrap; cursor: pointer; box-shadow: 0 5px 0 var(--orange2); transition: transform .12s ease, box-shadow .12s ease; }
-.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--orange2); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 10px; font: inherit; font-weight: 700; font-size: 1.1rem; text-decoration: none; background: var(--orange); color: #fff; border: 3px solid var(--orange); white-space: nowrap; cursor: pointer; transition: transform .12s ease, box-shadow .12s ease; }
+.btn:hover { transform: translateY(2px); }
 .btn-big { min-height: 62px; font-size: 1.2rem; padding: 0 32px; }
-.btn-line { background: transparent; color: #fff; border-color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.3); }
+.btn-line { background: transparent; color: #fff; border-color: #fff; }
 .btn-line:hover { background: #fff; color: var(--blue); }
-.btn-blue { background: var(--blue); border-color: var(--blue); box-shadow: 0 5px 0 var(--blue2); }
+.btn-blue { background: var(--blue); border-color: var(--blue); }
 
 /* first screen: one deep navy, a huge headline, and a work light that sweeps over the engine with the pointer, touch or scroll */
 .hdr.dark { background: var(--blue2); backdrop-filter: none; border-bottom: 1px solid rgba(var(--card-rgb),.12); }
@@ -74,7 +72,7 @@ nav.links a:hover { color: var(--orange2); }
 .hero-lamp { position: absolute; inset: 0; z-index: -1; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(circle 20rem at var(--lx) var(--ly), rgba(255,186,102,.24), rgba(255,186,102,.08) 45%, rgba(255,186,102,0) 75%); }
 .hero-in { width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(26px, 5.5vh, 60px) 40px 34px; display: flex; flex-direction: column; align-items: flex-start; }
 .fam { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--blue2-rgb),.6); border: 2px solid rgba(var(--card-rgb),.22); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 600; margin: 0 0 clamp(16px, 3vh, 28px); }
-.fam i { width: 12px; height: 12px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px rgba(var(--amber-rgb),.25); }
+.fam i { width: 12px; height: 12px; border-radius: 50%; background: var(--amber); }
 h1 { font-size: clamp(4rem, 9.6vw, 8.8rem); line-height: .9; letter-spacing: -.005em; margin: 0 0 clamp(24px, 4.5vh, 44px); color: #fff; max-width: 9.6em; transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
 h1 .w { display: inline-block; overflow: hidden; padding: .05em .02em .03em; margin: -.05em -.02em -.03em; vertical-align: top; }
 h1 .w > span { display: inline-block; animation: rise .85s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 75ms); }
@@ -84,15 +82,15 @@ h1 .rule { display: block; width: 1.4em; height: .09em; margin-top: .16em; backg
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
 .hero .btn-call { color: var(--blue2); }
-.btn-wo { background: rgba(var(--blue2-rgb),.8); color: #fff; border-color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.35); }
-.btn-wo:hover { background: #fff; color: var(--blue2); box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+.btn-wo { background: rgba(var(--blue2-rgb),.8); color: #fff; border-color: #fff; }
+.btn-wo:hover { background: #fff; color: var(--blue2); }
 .hero-foot { margin-top: auto; padding-top: 34px; width: 100%; max-width: 880px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; }
 .hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(var(--card-rgb),.2); font-size: 1.05rem; line-height: 1.5; color: var(--on-dark); }
 .where { display: flex; align-items: flex-start; gap: 10px; }
 .where .ic { color: var(--amber); margin-top: 3px; }
 
 .strip { overflow: hidden; background: var(--orange); padding: 14px 0; }
-.track { display: flex; gap: 40px; width: max-content; animation: slide 32s linear infinite; font-family: var(--display); font-weight: 700; font-size: 1.4rem; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #fff; }
+.track { display: flex; gap: 40px; width: max-content; font-family: var(--display); font-weight: 700; font-size: 1.4rem; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #fff; }
 .track span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--blue2); margin-right: 40px; vertical-align: middle; }
 @keyframes slide { to { transform: translateX(-50%); } }
 
@@ -104,12 +102,12 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; co
 /* dash picker */
 .dash { background: #fff; border-block: 2px solid var(--line); }
 .dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: stretch; }
-.panel { background: var(--panel); border-radius: 26px; padding: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; box-shadow: inset 0 0 0 3px var(--panel-line), 0 20px 40px rgba(var(--blue-rgb),.2); }
+.panel { background: var(--panel); border-radius: 26px; padding: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .lamp { font: inherit; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 120px; border-radius: 16px; border: 2px solid var(--panel-line); background: var(--lamp-bg); color: var(--lamp-ink); cursor: pointer; font-weight: 600; font-size: 1rem; transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease; }
 .lamp svg { width: 56px; height: 56px; }
 .lamp:hover { color: var(--on-dark2); border-color: var(--lamp-line-hover); }
-.lamp[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); background: var(--lamp-on-bg); box-shadow: 0 0 24px rgba(var(--amber-rgb),.35); }
-.lamp[aria-pressed="true"] svg { filter: drop-shadow(0 0 6px rgba(var(--amber-rgb),.7)); }
+.lamp[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); background: var(--lamp-on-bg); }
+.lamp[aria-pressed="true"] svg { }
 .readout { background: var(--paper); border: 2px solid var(--line); border-radius: 26px; padding: 30px; display: flex; flex-direction: column; justify-content: center; }
 .readout small { font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--orange2); font-size: .82rem; }
 .readout h3 { margin: 6px 0 10px; font-size: 2.2rem; line-height: 1; color: var(--blue); }
@@ -118,7 +116,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; co
 .svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 28px 26px; position: relative; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
 .card::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--c, var(--orange)); }
-.card:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(var(--blue-rgb),.14); }
+.card:hover { transform: translateY(-5px); }
 .card .ico { width: 56px; height: 56px; border-radius: 14px; background: var(--paper2); color: var(--blue); display: grid; place-items: center; margin: 0 0 16px; }
 .card .ico .ic { width: 30px; height: 30px; }
 .card h3 { margin: 0 0 6px; font-size: 1.7rem; line-height: 1.05; color: var(--blue); }
@@ -139,7 +137,7 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; margin: 0 0 14px; co
 
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 14px; }
 .step { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 34px 26px 26px; }
-.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 12px; background: var(--orange); color: #fff; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 1.6rem; box-shadow: 0 5px 0 var(--orange2); }
+.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 12px; background: var(--orange); color: #fff; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 1.6rem; }
 .step h3 { margin: 0 0 6px; font-size: 1.55rem; color: var(--blue); }
 .step p { margin: 0; color: var(--muted); font-size: 1.1rem; }
 .step a { color: var(--ink); font-weight: 700; }
@@ -163,9 +161,9 @@ details[open] summary::after { content: "\2212"; }
 .loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 18px 20px; }
 .loc h3 { margin: 0 0 2px; font-size: 1.4rem; color: var(--blue); }
 .loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
-.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; background: var(--orange2); border-color: var(--orange2); box-shadow: 0 5px 0 var(--orange3); }
-.loc .btn:hover { box-shadow: 0 3px 0 var(--orange3); }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--blue-rgb),.12); border-top: 8px solid var(--orange); }
+.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; background: var(--orange2); border-color: var(--orange2); }
+.loc .btn:hover { }
+.form { background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 30px; }
 .form h3 { margin: 0 0 4px; font-size: 2rem; color: var(--blue); }
 .form > p { margin: 0; color: var(--muted); }
 .form label { display: block; font-weight: 600; margin: 16px 0 6px; }
@@ -236,45 +234,221 @@ footer a { color: #fff; }
 }
 /* logo mark uses the color variables */
 .logo svg [fill="#12355B"] { fill: var(--blue); } .logo svg [stroke="#F26B1D"] { stroke: var(--orange); }
+/* ===== hero v2 (shared) ===== */
+:root { --gut: clamp(20px, 3.2vw, 48px); }
+.hdr.hv-hdr { background: var(--g); backdrop-filter: none; border-bottom: 1px solid var(--hl); }
+.hv-bar { display: flex; align-items: center; gap: 28px; min-height: 64px; padding: 0 var(--gut); }
+.hv-hdr .logo { color: var(--t); } .hv-hdr .logo svg { width: 38px; height: 38px; } .hv-hdr .logo b { font-size: 1.15rem; } .hv-hdr .logo small { color: var(--t2); font-size: .62rem; letter-spacing: .26em; }
+.hv-hdr nav.links { gap: 30px; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; }
+.hv-hdr nav.links a { color: var(--t); } .hv-hdr nav.links a:hover { color: var(--t); text-decoration: underline; text-underline-offset: 5px; }
+.hv-call { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; padding: 0 18px; margin-left: auto; background: var(--btn); color: var(--btnt); font-weight: 700; font-size: .95rem; text-decoration: none; border-radius: 6px; white-space: nowrap; }
+nav.links + .hv-call { margin-left: 0; }
+.hv { position: relative; overflow: hidden; overflow: clip; isolation: isolate; background: var(--g); color: var(--t); min-height: calc(100svh - 111px); }
+.hv p { margin: 0; }
+.lbl { font-size: .72rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; line-height: 1.7; color: var(--t); }
+.lbl .n { color: var(--acc); margin-right: .9em; font-weight: 700; }
+.hv-btn { display: inline-flex; align-items: center; gap: .55em; min-height: 56px; padding: 0 26px; background: var(--btn); color: var(--btnt); font-weight: 700; font-size: 1.1rem; text-decoration: none; border-radius: 6px; white-space: nowrap; transition: transform .15s ease; }
+.hv-btn:hover { transform: translateY(-2px); }
+.hv-link { color: var(--t); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; white-space: nowrap; }
+.hv-act { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.wheel { display: block; width: 100%; height: auto; overflow: visible; }
+.wheel .spin { transform-box: view-box; transform-origin: 50% 50%; rotate: calc(var(--rot, 0) * 1deg); }
+.hv-move { translate: var(--tx, 0px) var(--ty, 0px); }
+.hv-shadow { position: absolute; left: 12%; right: 12%; bottom: -3.5%; height: 7%; border-radius: 50%; background: var(--shadow); filter: blur(6px); }
+@media (max-width: 640px) {
+  .hv { min-height: calc(100svh - 137px); }
+  .hv-bar { gap: 12px; min-height: 60px; }
+  .hv-call { min-height: 44px; padding: 0 16px; }
+  .hv-btn { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hv-in, .wheel .spin { animation: none !important; }
+  .hv-btn { transition: none; }
+}
+.hv-a { --g: #F26B1D; --t: #0B2440; --t2: #0B2440; --hl: rgba(11,36,64,.22); --acc: #FFFFFF; --btn: #0B2440; --btnt: #FFFFFF; --shadow: rgba(11,36,64,.35); }
+body.hv-a .draft { background: #0B2440; }
+.hv-a .hdr.hv-hdr .logo small { color: #0B2440; }
+.hv-a .lbl .n { color: #0B2440; text-decoration: underline; text-underline-offset: 4px; }
+.hv-a .hv { display: grid; grid-template-rows: auto 1fr auto; --F: min(13.6vw, 26vh); --W: min(54vh, 36vw); }
+.hv-top, .hv-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 18px var(--gut); }
+.hv-top { border-bottom: 1px solid var(--hl); }
+.hv-foot { align-items: center; padding-bottom: 28px; }
+.r { text-align: right; }
+.hv-mid { display: grid; justify-items: center; align-items: start; padding-top: clamp(14px, 4vh, 44px); }
+.hv-mid > * { grid-area: 1 / 1; }
+.hv-a h1 { margin: 0; text-align: center; color: var(--t); line-height: .8; font-weight: 700; }
+.hv-a h1 .k { display: block; font-family: var(--body); font-size: .8rem; letter-spacing: .32em; font-weight: 600; margin-bottom: clamp(14px, 2.4vh, 26px); line-height: 1.4; }
+.hv-a h1 .big { display: block; font-size: var(--F); letter-spacing: -.01em; white-space: nowrap; }
+.hv-a .hv-stage { width: var(--W); margin-top: calc(var(--F) * .3 + 2.6rem); position: relative; z-index: 1; }
+.hv-in { position: relative; animation: rollA 1.5s cubic-bezier(.2,.8,.2,1) both; }
+.hv-in .spin { animation: spinA 1.5s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes rollA { from { transform: translateX(62vw); } }
+@keyframes spinA { from { transform: rotate(var(--spin-in, 260deg)); } }
+.hv-a + .strip, .strip { background: #0B2440; }
+.track span::before { background: #F26B1D; }
+@media (max-width: 1080px) { .hv-a .hv { --F: min(15.5vw, 24vh); --W: min(46vh, 44vw); } }
+@media (max-width: 640px) {
+  .hv-a .hv { --F: 25vw; --W: 62vw; --spin-in: 130deg; }
+  .hv-top { padding-block: 12px; } .hv-top .r { display: none; }
+  .hv-a h1 .big span { display: block; }
+  .hv-a h1 .k { font-size: .7rem; letter-spacing: .26em; }
+  .hv-a .hv-stage { margin-top: calc(var(--F) * 1.25 + 2.2rem); }
+  .hv-foot { flex-direction: column; align-items: stretch; gap: 14px; padding-bottom: 20px; }
+  .hv-foot .hv-act { flex-direction: column; align-items: stretch; gap: 12px; }
+  .hv-foot .hv-link { text-align: center; }
+  .hv-foot .r { text-align: center; }
+}
+/* ===== final polish (2026-12-17): one language top to bottom: flat color, huge vs tiny type, hairlines ===== */
+::selection { background: #F26B1D; color: #0B2440; }
+.track { width: auto; flex-wrap: wrap; justify-content: center; gap: 6px 26px; padding: 0 var(--gut); }
+.track span::before { margin-right: 26px; }
+.track span:first-child::before { display: none; }
+.hv-hdr .logo small { font-size: .72rem; letter-spacing: .2em; }
+input, select, textarea { caret-color: #B84A0B; accent-color: #F26B1D; }
+.hv-a h1 .k { font-family: var(--body); font-size: 1.35rem; font-weight: 500; letter-spacing: 0; text-transform: none; margin-bottom: clamp(8px, 1.6vh, 16px); }
+.hv-top .lbl, .hv-foot .lbl { letter-spacing: .16em; }
+
+/* buttons: flat, small radius, no block shadow */
+.btn { border-radius: 6px; border-width: 2px; box-shadow: none; color: #0B2440; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.btn:hover { transform: none; box-shadow: none; background: #0B2440; border-color: #0B2440; color: #fff; }
+.btn-blue, .loc .btn { background: #0B2440; border-color: #0B2440; color: #fff; box-shadow: none; }
+.btn-blue:hover, .loc .btn:hover { background: #F26B1D; border-color: #F26B1D; color: #0B2440; box-shadow: none; }
+
+/* one entrance only (the hero); sections are simply there */
+.js .rev { opacity: 1; transform: none; transition: none; }
+
+/* section heads: big heading left, short line right, hairline under */
+section.block { padding: clamp(64px, 10vw, 120px) 0; }
+h2 { font-size: clamp(2.6rem, 6.2vw, 5.4rem); line-height: .92; letter-spacing: -.01em; color: #0B2440; margin: 0; }
+.wrap { max-width: 1280px; padding: 0 var(--gut); }
+.sec-head { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px 56px; align-items: end; padding-bottom: 26px; margin-bottom: clamp(28px, 4vw, 48px); border-bottom: 1px solid var(--line); text-align: left; }
+.sec-head .sub, .center .sec-head .sub { margin: 0; max-width: 30em; font-size: 1.12rem; color: #536173; }
+
+/* what does your car need */
+.dash { background: var(--paper); border: 0; }
+.dgrid { grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
+.panel { background: #0B2440; border-radius: 12px; box-shadow: none; padding: clamp(14px, 2vw, 22px); gap: 10px; }
+.lamp { border-radius: 8px; border: 1px solid #22344A; background: #0B2440; color: #8FA3BA; min-height: 118px; }
+.lamp:hover { color: #E3EAF2; border-color: #3A5574; }
+.lamp[aria-pressed="true"] { color: #FFB000; border-color: #FFB000; background: #12263F; box-shadow: none; }
+.lamp[aria-pressed="true"] svg { filter: none; }
+.readout { background: none; border: 0; border-radius: 0; padding: 4px 0 0; }
+.readout h3 { font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: .95; margin: 0 0 16px; color: #0B2440; }
+.readout p { font-size: 1.15rem; color: #536173; max-width: 30em; }
+.readout .btn { align-self: flex-start; }
+
+/* services: a ruled list, icon leads the name */
+.svc { grid-template-columns: 1fr 1fr; gap: 0 clamp(32px, 5vw, 72px); }
+.card { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 24px 0 28px; overflow: visible; }
+.card::after { display: none; }
+.card:hover { transform: none; box-shadow: none; }
+.card h3 { display: flex; align-items: center; gap: 14px; font-size: clamp(1.7rem, 2.6vw, 2.2rem); color: #0B2440; margin: 0 0 8px; }
+.card h3 .ic { width: 30px; height: 30px; color: #B84A0B; }
+.card p { padding-left: 44px; max-width: 32em; }
+.facts { margin: 0; padding-top: 24px; border-top: 1px solid #0B2440; font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: clamp(1.4rem, 2.4vw, 2rem); line-height: 1.1; color: #0B2440; }
+.facts span { color: #B84A0B; margin: 0 .3em; }
+
+/* reviews: navy, no boxes, first quote large */
+.reviews { background: #0B2440; }
+.reviews .sec-head { border-color: rgba(255,255,255,.18); }
+.reviews h2 { color: #fff; } .reviews .sec-head .sub { color: #C9D6E6; }
+.quotes { grid-template-columns: 1.5fr 1fr 1fr; gap: 0 clamp(24px, 3.5vw, 48px); align-items: start; }
+.q { background: none; border: 0; border-top: 1px solid rgba(255,255,255,.18); border-radius: 0; padding: 22px 0 0; }
+.q h3 { font-size: 1.35rem; color: #FFB000; margin: 0 0 12px; }
+.q p { font-size: 1.1rem; color: #fff; }
+.q:first-child { border-top-color: #F26B1D; border-top-width: 2px; }
+.q:first-child p { font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.4; }
+.q span { color: #A9BBD0; }
+
+/* how it works: the sequence matters, so the numbers stay, as type not badges */
+.steps { margin-top: 0; gap: 0 clamp(24px, 3.5vw, 48px); }
+.step { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 18px 0 0; }
+.step::before { position: static; display: block; width: auto; height: auto; background: none; box-shadow: none; border-radius: 0; color: #B84A0B; font-size: clamp(4rem, 7vw, 6rem); line-height: .85; margin: 0 0 18px; }
+.step h3 { font-size: 1.7rem; color: #0B2440; }
+
+/* questions: ruled rows, no boxes */
+.faq { max-width: 1280px; display: grid; grid-template-columns: 1fr 1.6fr; gap: 0 clamp(32px, 6vw, 96px); align-items: start; }
+.faq > h2 { grid-row: span 5; }
+details { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; margin: 0; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+details[open] { border-color: var(--line); }
+summary { padding: 22px 52px 22px 0; font-size: 1.2rem; color: #0B2440; }
+summary::after { right: 4px; color: #B84A0B; font-weight: 400; }
+.ans { padding: 0 52px 22px 0; }
+
+/* contact: the hero's orange comes back to close the page */
+.contact { background: #F26B1D; }
+.contact h2 { color: #0B2440; }
+.contact p.lede { color: #0B2440; font-size: 1.15rem; margin: 18px 0 6px; }
+.phone { color: #0B2440; white-space: nowrap; font-size: clamp(2.6rem, 4.6vw, 4.4rem); line-height: 1; margin: 0 0 28px; }
+.tow { background: none; color: #0B2440; border-radius: 0; padding: 18px 0; margin: 0; border-top: 1px solid rgba(11,36,64,.35); font-size: 1.1rem; }
+.tow svg { width: 38px; height: 38px; }
+.loc { background: none; border: 0; border-top: 1px solid rgba(11,36,64,.35); border-bottom: 1px solid rgba(11,36,64,.35); border-radius: 0; padding: 18px 0; }
+.loc h3 { color: #0B2440; } .loc address { color: #0B2440; }
+.form { border: 0; border-top: 0; border-radius: 12px; box-shadow: none; padding: clamp(24px, 3vw, 36px); }
+.form h3 { font-size: 2.2rem; color: #0B2440; }
+.form input, .form select, .form textarea { border-width: 1px; border-radius: 6px; }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: #B84A0B; box-shadow: 0 0 0 1px #B84A0B; }
+.form blockquote { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 16px 0 0; }
+.form blockquote p { font-size: 1.1rem; }
+
+footer { text-align: left; }
+footer .wrap { padding-block: 0; }
+
+@media (max-width: 1020px) {
+  .sec-head { grid-template-columns: 1fr; }
+  .dgrid { grid-template-columns: 1fr; }
+  .quotes { grid-template-columns: 1fr; gap: 28px; }
+  .faq { grid-template-columns: 1fr; } .faq > h2 { grid-row: auto; margin-bottom: 24px; }
+}
+@media (max-width: 640px) {
+  .hv-a .hv { min-height: calc(100svh - 137px - 86px); --W: 50vw; --F: 24vw; }
+  .hv-top { display: none; }
+  .track { font-size: 1.05rem; gap: 2px 16px; } .track span::before { width: 7px; height: 7px; margin-right: 16px; }
+  .hv-a h1 .k { font-size: 1.1rem; }
+  .hv-a .hv-mid { padding-top: 20px; }
+  .hv-a .hv-stage { margin-top: calc(var(--F) * 1.32 + 1.5rem); }
+  .hv-foot { gap: 6px; padding-top: 10px; padding-bottom: 18px; }
+  .hv-foot .hv-act { gap: 2px; }
+  .hv-foot .hv-link { display: block; padding: 10px 0; }
+  .svc { grid-template-columns: 1fr; }
+  .card p { padding-left: 0; }
+  .quotes { display: grid; margin: 0; padding: 0; overflow: visible; }
+  .q { flex: none; }
+  .steps { gap: 30px; }
+  .lamp { min-height: 96px; }
+  .readout { padding: 0; }
+}
 </style>
 </head>
-<body>
+<body class="hv-a">
 <a class="skip" href="#dash">Skip to what your car needs</a>
 <div class="draft">Draft design made for Terry Young&rsquo;s Auto Plaza. Not published.</div>
 
-<header class="hdr dark"><div class="wrap bar">
+<header class="hdr hv-hdr"><div class="hv-bar">
   <a class="logo" href="#top">
     <svg viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="10" fill="#12355B"/><text x="23" y="30" text-anchor="middle" font-family="Oswald, Arial Narrow, sans-serif" font-weight="700" font-size="20" fill="#fff">TY</text><path d="M8 37h30" stroke="#F26B1D" stroke-width="4" stroke-linecap="round"/></svg>
     <span><b>Terry Young&rsquo;s</b><small>Auto Plaza</small></span>
   </a>
   <nav class="links" aria-label="Page sections"><a href="#dash">What do you need?</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="tel:+17166623160"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 662-3160</span></a>
+  <a class="hv-call" href="tel:+17166623160"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 662-3160</span></a>
 </div></header>
 
 <main id="top">
 
-<section class="hero">
-  <div class="hero-photo" aria-hidden="true"><picture><source media="(min-width: 801px)" srcset="images/hero-engine-1800.jpg"><img src="images/hero-engine-800.jpg" width="800" height="600" alt="" fetchpriority="high" decoding="async"></picture></div>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-lamp" aria-hidden="true"></div>
-  <div class="hero-in">
-    <p class="fam"><i aria-hidden="true"></i>Family owned and operated</p>
-    <h1><span class="w"><span style="--i:0">Honest</span></span> <span class="w"><span style="--i:1">repairs</span></span> <span class="w"><span style="--i:2">in</span></span> <span class="w"><span style="--i:3">Orchard</span></span> <span class="w"><span style="--i:4">Park.</span></span><span class="rule" aria-hidden="true"></span></h1>
-    <div class="actions">
-      <a class="btn btn-big btn-call" href="tel:+17166623160">Call (716) 662-3160</a>
-      <a class="btn btn-big btn-wo" href="#eform">Request service</a>
-    </div>
-    <div class="hero-foot">
-      <p>Maintenance and repairs for all makes and models, plus New York State inspections, brakes, tires and towing.</p>
-      <p class="where"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>4144 N Buffalo Rd, Orchard Park, NY 14127</span></p>
-    </div>
+<section class="hv" aria-labelledby="hv-h">
+  <div class="hv-top"><p class="lbl">NYS inspections &middot; Brakes &middot; Tires &middot; Towing</p><p class="lbl r">4144 N Buffalo Rd &middot; Orchard Park, NY 14127</p></div>
+  <div class="hv-mid">
+    <h1 id="hv-h"><span class="k">Honest repairs in</span> <span class="big"><span>Orchard</span> <span>Park.</span></span></h1>
+    <div class="hv-stage"><div class="hv-move"><div class="hv-in"><div class="hv-shadow" aria-hidden="true"></div><svg class="wheel" viewBox="-220 -220 440 440" aria-hidden="true" focusable="false"><g class="spin"><circle class="t0" r="198" fill="#17191C"/><circle class="t1" r="194" fill="none" stroke="#2C3138" stroke-width="3"/><circle class="t1" r="176" fill="none" stroke="#22262B" stroke-width="1.5"/><circle class="t1" r="151" fill="none" stroke="#262B31" stroke-width="5"/><circle r="141" fill="#1E242B"/><circle r="117" fill="#A3ACB6"/><circle r="117" fill="none" stroke="#7C8690" stroke-width="3"/><circle r="62" fill="none" stroke="#8E98A3" stroke-width="2"/><g fill="#5A636D"><circle cx="0" cy="-74" r="3.3"/><circle cx="25.3" cy="-69.5" r="3.3"/><circle cx="47.6" cy="-56.7" r="3.3"/><circle cx="64.1" cy="-37" r="3.3"/><circle cx="72.9" cy="-12.8" r="3.3"/><circle cx="72.9" cy="12.8" r="3.3"/><circle cx="64.1" cy="37" r="3.3"/><circle cx="47.6" cy="56.7" r="3.3"/><circle cx="25.3" cy="69.5" r="3.3"/><circle cx="0" cy="74" r="3.3"/><circle cx="-25.3" cy="69.5" r="3.3"/><circle cx="-47.6" cy="56.7" r="3.3"/><circle cx="-64.1" cy="37" r="3.3"/><circle cx="-72.9" cy="12.8" r="3.3"/><circle cx="-72.9" cy="-12.8" r="3.3"/><circle cx="-64.1" cy="-37" r="3.3"/><circle cx="-47.6" cy="-56.7" r="3.3"/><circle cx="-25.3" cy="-69.5" r="3.3"/><circle cx="10.2" cy="-88.4" r="3.3"/><circle cx="39.9" cy="-79.6" r="3.3"/><circle cx="64.7" cy="-61.2" r="3.3"/><circle cx="81.7" cy="-35.3" r="3.3"/><circle cx="88.8" cy="-5.3" r="3.3"/><circle cx="85.3" cy="25.4" r="3.3"/><circle cx="71.5" cy="53.1" r="3.3"/><circle cx="49" cy="74.3" r="3.3"/><circle cx="20.6" cy="86.6" r="3.3"/><circle cx="-10.2" cy="88.4" r="3.3"/><circle cx="-39.9" cy="79.6" r="3.3"/><circle cx="-64.7" cy="61.2" r="3.3"/><circle cx="-81.7" cy="35.3" r="3.3"/><circle cx="-88.8" cy="5.3" r="3.3"/><circle cx="-85.3" cy="-25.4" r="3.3"/><circle cx="-71.5" cy="-53.1" r="3.3"/><circle cx="-49" cy="-74.3" r="3.3"/><circle cx="-20.6" cy="-86.6" r="3.3"/><circle cx="23.7" cy="-101.3" r="3.3"/><circle cx="56.9" cy="-87" r="3.3"/><circle cx="83.3" cy="-62.3" r="3.3"/><circle cx="99.6" cy="-30.1" r="3.3"/><circle cx="103.8" cy="5.8" r="3.3"/><circle cx="95.6" cy="41" r="3.3"/><circle cx="75.8" cy="71.2" r="3.3"/><circle cx="46.9" cy="92.8" r="3.3"/><circle cx="12.3" cy="103.3" r="3.3"/><circle cx="-23.7" cy="101.3" r="3.3"/><circle cx="-56.9" cy="87" r="3.3"/><circle cx="-83.3" cy="62.3" r="3.3"/><circle cx="-99.6" cy="30.1" r="3.3"/><circle cx="-103.8" cy="-5.8" r="3.3"/><circle cx="-95.6" cy="-41" r="3.3"/><circle cx="-75.8" cy="-71.2" r="3.3"/><circle cx="-46.9" cy="-92.8" r="3.3"/><circle cx="-12.3" cy="-103.3" r="3.3"/></g><circle r="54" fill="#6A7480"/></g><g class="cal"><path d="M60.1,-113 A128,128 0 0,1 125.2,-26.6 L88,-18.7 A90,90 0 0,0 42.3,-79.5Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="10" stroke-linejoin="round"/><path d="M66,-97.8 A118,118 0 0,1 112.2,-36.5" fill="none" stroke="#B84A0B" stroke-width="3" stroke-linecap="round"/><circle cx="54.5" cy="-83.9" r="4.5" fill="#B84A0B"/><circle cx="95.6" cy="-29.2" r="4.5" fill="#B84A0B"/></g><g class="spin"><path class="s0" d="M3.2,-43.3 L-14,-140.1 L-34.6,-135.7 L-10.5,-40.4Z" fill="#8C97A3"/><path d="M3.2,-43.3 L-14,-140.1 L-27.7,-137.1 L-6.1,-41.3Z" fill="#DCE2E8"/><path class="s0" d="M10.5,-40.4 L34.6,-135.7 L14,-140.1 L-3.2,-43.3Z" fill="#8C97A3"/><path d="M10.5,-40.4 L34.6,-135.7 L20.9,-138.6 L1.2,-42.4Z" fill="#DCE2E8"/><path class="s0" d="M42.2,-10.4 L128.9,-56.6 L118.3,-74.8 L35.1,-22.5Z" fill="#8C97A3"/><path d="M42.2,-10.4 L128.9,-56.6 L121.9,-68.8 L37.4,-18.6Z" fill="#DCE2E8"/><path class="s0" d="M41.6,-2.5 L139.7,-9 L137.6,-29.9 L40.2,-16.4Z" fill="#8C97A3"/><path d="M41.6,-2.5 L139.7,-9 L138.3,-23 L40.7,-11.9Z" fill="#DCE2E8"/><path class="s0" d="M22.9,36.9 L93.7,105.1 L107.7,89.4 L32.2,26.5Z" fill="#8C97A3"/><path d="M22.9,36.9 L93.7,105.1 L103,94.6 L29.2,29.8Z" fill="#DCE2E8"/><path class="s0" d="M15.2,38.8 L51.8,130.1 L71,121.6 L28,33.2Z" fill="#8C97A3"/><path d="M15.2,38.8 L51.8,130.1 L64.6,124.4 L23.9,35Z" fill="#DCE2E8"/><path class="s0" d="M-28,33.2 L-71,121.6 L-51.8,130.1 L-15.2,38.8Z" fill="#8C97A3"/><path d="M-28,33.2 L-71,121.6 L-58.2,127.2 L-19.3,37Z" fill="#DCE2E8"/><path class="s0" d="M-32.2,26.5 L-107.7,89.4 L-93.7,105.1 L-22.9,36.9Z" fill="#8C97A3"/><path d="M-32.2,26.5 L-107.7,89.4 L-98.4,99.9 L-25.9,33.6Z" fill="#DCE2E8"/><path class="s0" d="M-40.2,-16.4 L-137.6,-29.9 L-139.7,-9 L-41.6,-2.5Z" fill="#8C97A3"/><path d="M-40.2,-16.4 L-137.6,-29.9 L-139,-16 L-41.2,-7Z" fill="#DCE2E8"/><path class="s0" d="M-35.1,-22.5 L-118.3,-74.8 L-128.9,-56.6 L-42.2,-10.4Z" fill="#8C97A3"/><path d="M-35.1,-22.5 L-118.3,-74.8 L-125.4,-62.7 L-39.9,-14.2Z" fill="#DCE2E8"/><circle r="141" fill="none" stroke="#C9D1D9" stroke-width="8"/><circle r="136.5" fill="none" stroke="#7E8893" stroke-width="1.6"/><circle r="145.5" fill="none" stroke="#EEF2F5" stroke-width="1.2"/><circle cx="-64" cy="131.2" r="4" fill="#3A414A"/><circle r="45" fill="#B9C2CB"/><circle r="41" fill="#DCE2E8"/><circle cx="17" cy="-23.5" r="5.6" fill="#7A848F" stroke="#5B646E" stroke-width="1.5"/><circle cx="27.6" cy="9" r="5.6" fill="#7A848F" stroke="#5B646E" stroke-width="1.5"/><circle cx="0" cy="29" r="5.6" fill="#7A848F" stroke="#5B646E" stroke-width="1.5"/><circle cx="-27.6" cy="9" r="5.6" fill="#7A848F" stroke="#5B646E" stroke-width="1.5"/><circle cx="-17" cy="-23.5" r="5.6" fill="#7A848F" stroke="#5B646E" stroke-width="1.5"/><circle r="17" fill="#12355B"/><circle r="17" fill="none" stroke="#F26B1D" stroke-width="2.5"/></g></svg></div></div></div>
   </div>
+  <div class="hv-foot"><div class="hv-act"><a class="hv-btn" href="tel:+17166623160"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (716) 662-3160</a><a class="hv-link" href="#eform">Request service <span aria-hidden="true">&rarr;</span></a></div><p class="lbl r">4.5 stars from 67 reviews<br>Family owned and operated</p></div>
 </section>
 
-<div class="strip" aria-hidden="true"><div class="track"><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span></div></div>
+<div class="strip" aria-hidden="true"><div class="track"><span>NYS inspections</span><span>Brakes</span><span>Tires</span><span>Towing</span><span>Maintenance</span><span>Repairs</span><span>All makes and models</span></div></div>
 
 <section class="block dash" id="dash"><div class="wrap">
-  <div class="rev"><h2>What does your car need?</h2>
+  <div class="rev sec-head"><h2>What does your car need?</h2>
   <p class="sub">Tap a light on the dash. Then call the shop or send the form.</p></div>
   <div class="dgrid">
     <div class="panel rev" role="group" aria-label="What your car needs">
@@ -286,7 +460,6 @@ footer a { color: #fff; }
       <button class="lamp" type="button" data-k="tow" aria-pressed="false"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 30V20h14v10M18 24h10l6 6"/><path d="M28 14l8 10"/><circle cx="10" cy="32" r="3"/><circle cx="34" cy="32" r="3"/></svg>Need a tow</button>
     </div>
     <div class="readout rev" aria-live="polite">
-      <small>The shop can help with</small>
       <h3 id="rt">NYS state inspection</h3>
       <p id="rp">Inspection sticker due? The shop does New York State inspections. Call to set a time.</p>
       <a class="btn btn-big btn-blue" href="tel:+17166623160">Call (716) 662-3160</a>
@@ -295,26 +468,22 @@ footer a { color: #fff; }
 </div></section>
 
 <section class="block" id="services"><div class="wrap">
-  <div class="rev"><h2>Services</h2>
+  <div class="rev sec-head"><h2>Services</h2>
   <p class="sub">Routine maintenance and repairs for all makes and models.</p></div>
   <div class="svc">
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 12l3 3 5-6"/></svg></div><h3>State inspections</h3><p>New York State inspections for your car.</p></article>
-    <article class="card cb rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M4 7a10 10 0 0 0 0 10M20 7a10 10 0 0 1 0 10"/></svg></div><h3>Brakes</h3><p>Brake service and repair.</p></article>
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></div><h3>Tires</h3><p>Tire replacement. You can even have tires you bought delivered to the shop for mounting.</p></article>
-    <article class="card cb rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h11l3-3h2v6H4z"/><path d="M6 14v-3h6l2 3"/></svg></div><h3>Maintenance</h3><p>Routine maintenance like oil changes and tire rotations.</p></article>
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Repairs</h3><p>Repairs for all makes and models, newer and older.</p></article>
-    <article class="card cb rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V11h8v5M10 13h5l3 3"/><path d="M15 8l4 5"/><circle cx="5.5" cy="17" r="1.8"/><circle cx="18" cy="17" r="1.8"/></svg></div><h3>Towing</h3><p>Towing to the shop on North Buffalo Road.</p></article>
+    <article class="card rev"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 12l3 3 5-6"/></svg>State inspections</h3><p>New York State inspections for your car.</p></article>
+    <article class="card rev"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M4 7a10 10 0 0 0 0 10M20 7a10 10 0 0 1 0 10"/></svg>Brakes</h3><p>Brake service and repair.</p></article>
+    <article class="card rev"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>Tires</h3><p>Tire replacement. You can even have tires you bought delivered to the shop for mounting.</p></article>
+    <article class="card rev"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h11l3-3h2v6H4z"/><path d="M6 14v-3h6l2 3"/></svg>Maintenance</h3><p>Routine maintenance like oil changes and tire rotations.</p></article>
+    <article class="card rev"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>Repairs</h3><p>Repairs for all makes and models, newer and older.</p></article>
+    <article class="card rev"><h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V11h8v5M10 13h5l3 3"/><path d="M15 8l4 5"/><circle cx="5.5" cy="17" r="1.8"/><circle cx="18" cy="17" r="1.8"/></svg>Towing</h3><p>Towing to the shop on North Buffalo Road.</p></article>
   </div>
-  <div class="stats rev">
-    <div class="stat"><b>4.5&#9733;</b><span>from 67 reviews on Google and other sites</span></div>
-    <div class="stat"><b>Family</b><span>owned and operated</span></div>
-    <div class="stat"><b>All makes</b><span>and models</span></div>
-  </div>
+  <p class="facts rev">Family owned and operated <span aria-hidden="true">/</span> All makes and models</p>
 </div></section>
 
 <section class="block reviews" id="reviews"><div class="wrap">
-  <div class="rev"><h2>What customers say</h2>
-  <p class="sub">From customer reviews on Citysearch.</p></div>
+  <div class="rev sec-head"><h2>What customers say</h2>
+  <p class="sub">Rated 4.5 stars from 67 reviews on Google and other sites. These three are from Citysearch.</p></div>
   <div class="quotes" role="group" aria-label="Customer reviews">
     <div class="q rev"><h3>Honest and thorough</h3><p>I&rsquo;ve been a customer for years!! &hellip; polite and explain what needs to be done. Their work is excellent and my car runs great.</p><span>Roberta S., Citysearch</span></div>
     <div class="q rev"><h3>Reliable</h3><p>I have never had to take my car back for them to repair their own work. &hellip; If it is an issue that is of an immediate nature they will get me in right away.</p><span>Rhonda B., Citysearch</span></div>
@@ -323,7 +492,7 @@ footer a { color: #fff; }
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="rev center"><h2>How it works</h2>
+  <div class="rev sec-head"><h2>How it works</h2>
   <p class="sub">Three steps, and you know what needs doing now and what can wait.</p></div>
   <div class="steps">
     <div class="step rev"><h3>Call or send the form</h3><p><a href="tel:+17166623160">(716) 662-3160</a>, or tell us what the car is doing.</p></div>
@@ -405,43 +574,24 @@ footer a { color: #fff; }
 })();
 </script>
 <script>
-/* Hero work light: the photo drifts and the light follows the mouse; on phones it follows touch and slides down as you scroll. Still when reduced motion is on. */
+/* Hero v2 A: the wheel rolls in, then rolls a little with the pointer and as you scroll. It turns by exactly the distance it moves. */
 (function () {
-  var hero = document.querySelector('.hero');
-  if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var home = fine ? { lx: 72, ly: 44 } : { lx: 70, ly: 42 };
-  var cur = { x: -.6, y: .4, z: .3, lx: fine ? 96 : 30, ly: fine ? 70 : 84 }, to = { x: 0, y: 0, z: 0, lx: home.lx, ly: home.ly }, running = false;
-  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  var hero = document.querySelector('.hv'), mv = document.querySelector('.hv-move');
+  if (!hero || !mv || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var fine = matchMedia('(hover: hover) and (pointer: fine)').matches, cur = 0, to = 0, px = 0, sy = 0, run = false;
   function frame() {
-    var d = 0;
-    for (var k in to) { cur[k] += (to[k] - cur[k]) * .06; d += Math.abs(to[k] - cur[k]); }
-    hero.style.setProperty('--px', cur.x.toFixed(3));
-    hero.style.setProperty('--py', cur.y.toFixed(3));
-    hero.style.setProperty('--zoom', cur.z.toFixed(3));
-    hero.style.setProperty('--lx', cur.lx.toFixed(1) + '%');
-    hero.style.setProperty('--ly', cur.ly.toFixed(1) + '%');
-    running = d > .02;
-    if (running) requestAnimationFrame(frame);
+    cur += (to - cur) * .07;
+    var R = mv.offsetWidth / 2 * .9 || 1;
+    mv.style.setProperty('--tx', cur.toFixed(1) + 'px');
+    mv.style.setProperty('--rot', (cur / R * 57.2958).toFixed(2));
+    run = Math.abs(to - cur) > .2; if (run) requestAnimationFrame(frame);
   }
-  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
-  function aim(x, y) {
-    var r = hero.getBoundingClientRect(), fx = (x - r.left) / r.width, fy = (y - r.top) / r.height;
-    to.x = c1(fx * 2 - 1); to.y = c1(fy * 2 - 1);
-    to.lx = fine ? Math.max(52, fx * 100) : fx * 100; to.ly = fy * 100; go();
-  }
+  function go() { to = px + sy; if (!run) { run = true; requestAnimationFrame(frame); } }
   if (fine) {
-    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
-    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; to.lx = home.lx; to.ly = home.ly; go(); });
-  } else {
-    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
-    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
+    hero.addEventListener('pointermove', function (e) { var r = hero.getBoundingClientRect(); px = ((e.clientX - r.left) / r.width - .5) * 180; go(); });
+    hero.addEventListener('pointerleave', function () { px = 0; go(); });
   }
-  addEventListener('scroll', function () {
-    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
-    to.z = Math.min(1, scrollY / h); if (!fine) { to.y = -to.z; to.ly = home.ly + to.z * 30; } go();
-  }, { passive: true });
-  go();
+  addEventListener('scroll', function () { var h = hero.offsetHeight; if (scrollY > h * 1.5) return; sy = Math.min(scrollY, h) * (fine ? .45 : .35); go(); }, { passive: true });
 })();
 </script>
 </body>

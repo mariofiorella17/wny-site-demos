@@ -1,3 +1,14 @@
 hero-photo-800.jpg and hero-photo-1800.jpg: "Cars being repaired in a workshop", Unsplash, https://unsplash.com/photos/VdXnpwrp1qc
 Unsplash License (free for commercial use): https://unsplash.com/license. Downloaded 2026-12-14.
 Stock photo for mood only, NOT this business or its work. Replace with the owner's real photos when available.
+
+car-final.webp, car-final-800.webp (final.html), car-grey.webp, car-grey-800.webp (v-a, v-b), car-red.webp, car-red-800.webp (v-c)
+Source: "Car parked", rawpixel image 6039287, CC0 photo: https://www.rawpixel.com/image/6039287/car-parked-free-public-domain-cc0-photo
+Openverse record: https://openverse.org/image/0eacb408-a4d5-4e13-8fa3-2101739616ec (API: https://api.openverse.org/v1/images/0eacb408-a4d5-4e13-8fa3-2101739616ec/), license field: CC0 1.0.
+License: CC0 1.0 Universal public domain dedication, https://creativecommons.org/publicdomain/zero/1.0/ (free for commercial use, no attribution needed).
+Not confirmed on the rawpixel page itself: it shows a browser check to scripts, so the license above comes from the Openverse record and the page address. A person should open the rawpixel page once and confirm it says CC0.
+Downloaded 2026-12-17 at 1024 px wide, the largest size served without an account.
+Edits: background removed locally with rembg isnet-general-use (Apache 2.0); alpha edges tightened with Pillow. car-final also fades the photo's black floor and the dark band under the rear bumper (wheels untouched). car-red is the same cut-out recoloured red with Pillow (body only) for the paint pass in v-c.
+Mood object only, not the shop's work. It is not Mike Skora's Collision's shop, a customer car or a repair they did. No maker badge is readable at the sizes used.
+
+License confirmed 2026-12-17 on the rawpixel page itself: page title "Car parked. Free public domain CC0 photo.", license meta https://creativecommons.org/publicdomain/zero/1.0/, "free for personal and business use".

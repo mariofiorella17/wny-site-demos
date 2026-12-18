@@ -1,0 +1,4 @@
+Hero v2 variants (v-a, v-b, v-c), 2026-12-17
+- No new photos. The trowel is an original drawing made for this demo (inline SVG, _build/trowel.py).
+- The fan pattern in v-c is an original hairline drawing.
+- All project photos in this folder are the business's own, from their website (see prospects/tt-concrete/audit.md).

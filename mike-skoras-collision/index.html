@@ -13,8 +13,8 @@
 <meta property="og:description" content="Auto body repair and painting at 3918 South Park Ave, Blasdell, NY. NYS DMV registered body shop. Call (716) 825-5117 for an estimate.">
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/mike-skoras-collision/">
 <meta name="twitter:card" content="summary">
-<link rel="preload" as="image" href="images/hero-photo-800.jpg" media="(max-width: 800px)">
-<link rel="preload" as="image" href="images/hero-photo-1800.jpg" media="(min-width: 801px)">
+<link rel="preload" as="image" href="images/car-final-800.webp" media="(max-width: 800px)">
+<link rel="preload" as="image" href="images/car-final.webp" media="(min-width: 801px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@ a { color: var(--red2); }
 h1, h2, h3 { font-family: var(--display); text-transform: uppercase; }
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
 .ic { width: 1.25em; height: 1.25em; flex: none; }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 99; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 2px; z-index: 99; }
 .skip:focus { left: 12px; }
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--redlt); outline-offset: 3px; box-shadow: 0 0 0 3px var(--ink); }
 .draft { background: #000; color: #fff; text-align: center; padding: 9px 16px; font-size: 1rem; }
@@ -59,32 +59,6 @@ nav.links a:hover { color: var(--redlt); }
 .btn-line:hover { background: #fff; color: var(--ink); }
 .btn-dark { background: var(--ink); border-color: var(--ink); box-shadow: 0 5px 0 #000; }
 
-/* hero: one deep charcoal base, a huge headline low on the screen, a workshop photo in a slanted panel cut by a red slash; photo drifts with pointer, touch and scroll */
-.hero { --px: 0; --py: 0; --zoom: 0; position: relative; overflow: hidden; isolation: isolate; background: var(--ink); color: #fff; min-height: calc(100svh - 126px); display: flex; }
-.hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 10px; z-index: 2; background: repeating-linear-gradient(-45deg, var(--red) 0 18px, var(--ink) 18px 36px); }
-.hero-panel { position: absolute; inset: 0; z-index: -2; clip-path: polygon(36% 0, 100% 0, 100% 100%, 16% 100%); }
-/* only one part of the stock photo may ever show: the box is a size container and the picture is scaled from it so its edges never reach the signs, fender covers or people in the frame */
-.hero-photo { position: absolute; inset: 0; overflow: hidden; container-type: size; transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -10px), 0) scale(calc(1.07 + var(--zoom) * .08)); transform-origin: 60% 60%; will-change: transform; animation: pass .95s cubic-bezier(.3,.7,.2,1) both; }
-.hero-photo img { --fw: .589; --fh: .633; --cx: .7055; --cy: .6835; --w: max(calc(100cqw / var(--fw)), calc(150cqh / var(--fh))); position: absolute; max-width: none; width: var(--w); height: calc(var(--w) / 1.5); left: calc(50cqw - var(--w) * var(--cx)); top: calc(50cqh - var(--w) / 1.5 * var(--cy)); }
-.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(var(--ink-rgb),.92) 18%, rgba(var(--ink-rgb),.62) 42%, rgba(var(--ink-rgb),.38) 72%, rgba(var(--ink-rgb),.6) 100%), linear-gradient(0deg, rgba(var(--ink-rgb),.92) 0%, rgba(var(--ink-rgb),.55) 34%, rgba(var(--ink-rgb),0) 62%); }
-.hero-slash { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: var(--red); clip-path: polygon(34.4% 0, 36% 0, 16% 100%, 14.4% 100%); transform: translate3d(calc(var(--px) * 12px), 0, 0); animation: slash .7s .15s cubic-bezier(.3,.7,.2,1) both; }
-@keyframes pass { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
-@keyframes slash { from { opacity: 0; translate: -60px 0; } }
-.hero-in { width: 100%; max-width: 1360px; margin: 0 auto; padding: clamp(24px, 4.5vh, 48px) 40px 46px; display: flex; flex-direction: column; align-items: flex-start; }
-.pill { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--ink-rgb),.72); border: 2px solid rgba(var(--card-rgb),.22); border-radius: 999px; padding: 7px 18px 7px 12px; font-weight: 700; margin: 0; }
-.pill i { width: 12px; height: 12px; border-radius: 50%; background: var(--redlt); box-shadow: 0 0 0 4px rgba(var(--redlt-rgb),.25); }
-h1 { margin: auto 0 clamp(22px, 4vh, 38px); padding-top: 28px; font-weight: 800; font-size: clamp(4.2rem, 9.8vw, 9.6rem); line-height: .84; letter-spacing: -.012em; text-shadow: 0 2px 30px rgba(0,0,0,.35); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 3px), 0); }
-h1 .ln { display: block; animation: up .8s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 90ms + 200ms); }
-@keyframes up { from { opacity: 0; transform: translate3d(-.25em, 0, 0); } }
-.actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.hero .btn-big { min-height: 66px; font-size: 1.25rem; padding: 0 34px; }
-.hero .btn-line { background: rgba(var(--ink-rgb),.75); }
-.hero .btn-line:hover { background: #fff; }
-/* the facts sit on a solid charcoal band that runs to the screen edges, so the photo and slash stop cleanly above it */
-.facts { list-style: none; margin: 34px 0 0; padding: 18px 0 0; width: 100%; border-top: 2px solid rgba(var(--card-rgb),.18); background: var(--ink); box-shadow: 0 0 0 100vmax var(--ink); clip-path: inset(0 -100vmax -100vmax); display: flex; flex-wrap: wrap; gap: 10px 34px; font-size: 1.05rem; color: var(--on-dark); }
-.facts li { display: flex; align-items: center; gap: 9px; }
-.facts .ic { color: var(--redlt); }
-.facts b { color: #fff; }
 
 .strip { overflow: hidden; background: var(--red); padding: 14px 0; }
 .track { display: flex; gap: 44px; width: max-content; animation: slide 30s linear infinite; font-family: var(--display); font-weight: 800; font-size: 1.4rem; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; color: #fff; }
@@ -96,82 +70,6 @@ h2 { font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: .98; 
 .sub { font-size: 1.25rem; color: var(--muted); max-width: 36em; margin: 0 0 40px; }
 .center { text-align: center; } .center .sub { margin-left: auto; margin-right: auto; }
 
-/* damage picker */
-.dmg { background: #fff; border-block: 2px solid var(--line); }
-.dgrid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
-.carbox { background: var(--paper); border: 2px solid var(--line); border-radius: 26px; padding: 18px; }
-.carbox svg { display: block; width: 100%; height: auto; }
-.carbox .zone { fill: var(--on-dark); stroke: #fff; stroke-width: 3; cursor: pointer; transition: fill .2s ease; }
-.carbox .zone:hover { fill: var(--zone-hover); }
-.carbox .zone.on { fill: var(--red); }
-.zones { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 18px; }
-.z { font: inherit; font-weight: 700; font-size: 1.05rem; text-align: left; padding: 12px 14px; min-height: 54px; border-radius: 14px; border: 3px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; display: flex; align-items: center; gap: 10px; transition: border-color .15s ease, background .15s ease; }
-.z::before { content: ""; width: 18px; height: 18px; border-radius: 5px; border: 3px solid var(--chrome); flex: none; background: #fff; }
-.z:hover { border-color: var(--red); }
-.z[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
-.z[aria-pressed="true"]::before { background: var(--red); border-color: var(--red); }
-.noted { background: var(--paper2); border: 3px dashed var(--line); border-radius: 18px; padding: 16px 18px; margin: 0 0 18px; font-size: 1.1rem; min-height: 3.6em; }
-.noted b { font-family: var(--display); text-transform: uppercase; font-size: 1.2rem; letter-spacing: .02em; }
-
-/* services */
-.svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.card { position: relative; background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 28px 26px; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
-.card::after { content: ""; position: absolute; right: -40px; top: -40px; width: 120px; height: 120px; border-radius: 50%; background: var(--paper2); }
-.card:hover { transform: translateY(-5px); box-shadow: 0 18px 36px rgba(var(--ink-rgb),.14); }
-.card .ico { position: relative; z-index: 1; width: 58px; height: 58px; border-radius: 16px; background: var(--ink); color: #fff; display: grid; place-items: center; margin: 0 0 18px; box-shadow: 0 5px 0 var(--red); }
-.card .ico .ic { width: 30px; height: 30px; }
-.card h3 { margin: 0 0 8px; font-size: 1.8rem; line-height: 1; }
-.card p { margin: 0; color: var(--muted); font-size: 1.1rem; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
-.stat { background: var(--ink); color: #fff; border-radius: 22px; padding: 24px 26px; border-left: 8px solid var(--red); }
-.stat b { display: block; font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; text-transform: uppercase; }
-.stat span { font-size: 1.1rem; color: var(--on-dark2); }
-
-/* quote */
-.quote { background: var(--ink); color: #fff; overflow: hidden; position: relative; }
-.quote::before { content: "\201C"; position: absolute; left: 4%; top: -60px; font-family: Georgia, serif; font-size: 22rem; line-height: 1; color: rgba(var(--red-rgb),.25); pointer-events: none; }
-.quote blockquote { position: relative; margin: 0 auto; max-width: 900px; text-align: center; }
-.quote blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.02; text-transform: uppercase; margin: 0 0 20px; }
-.quote blockquote p em { font-style: normal; color: var(--redlt); }
-.quote cite { font-style: normal; color: var(--on-dark2); font-size: 1.15rem; }
-
-/* steps */
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; margin-top: 12px; }
-.step { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 34px 26px 26px; }
-.step::before { counter-increment: s; content: counter(s); position: absolute; top: -24px; left: 24px; width: 48px; height: 48px; border-radius: 12px; background: var(--red); color: #fff; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.7rem; box-shadow: 0 5px 0 var(--red2); }
-.step h3 { margin: 0 0 6px; font-size: 1.6rem; }
-.step p { margin: 0; color: var(--muted); font-size: 1.1rem; }
-.step a { color: var(--ink); font-weight: 700; }
-
-.faq { max-width: 860px; }
-details { background: #fff; border: 2px solid var(--line); border-radius: 16px; margin-bottom: 12px; }
-details[open] { border-color: var(--red); }
-summary { list-style: none; cursor: pointer; padding: 20px 60px 20px 24px; position: relative; font-weight: 700; font-size: 1.2rem; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 1.9rem; line-height: 1; color: var(--red); }
-details[open] summary::after { content: "\2212"; }
-.ans { padding: 0 24px 20px; color: var(--muted); font-size: 1.12rem; }
-.ans p { margin: 0; }
-
-.contact { background: linear-gradient(180deg, var(--paper), var(--paper2)); }
-.cgrid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 48px; align-items: start; }
-.contact p.lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 8px; }
-.phone { display: inline-block; font-family: var(--display); font-weight: 800; font-size: clamp(2.8rem, 6vw, 4rem); color: var(--ink); text-decoration: none; margin: 0 0 18px; }
-.loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 18px 20px; }
-.loc h3 { margin: 0 0 2px; font-size: 1.4rem; }
-.loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
-.loc .btn { min-height: 48px; padding: 0 18px; font-size: 1rem; }
-.form { background: #fff; border: 2px solid var(--line); border-radius: 26px; padding: 30px; box-shadow: 0 22px 50px rgba(var(--ink-rgb),.12); border-top: 8px solid var(--red); }
-.form h3 { margin: 0 0 4px; font-size: 2rem; }
-.form > p { margin: 0; color: var(--muted); }
-.form label { display: block; font-weight: 700; margin: 16px 0 6px; }
-.form input, .form textarea { width: 100%; min-height: 54px; padding: 12px 16px; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--field); border-radius: 12px; }
-.form textarea { min-height: 110px; resize: vertical; }
-.form ::placeholder { color: var(--muted); opacity: 1; }
-.form input:focus, .form textarea:focus { outline: none; border-color: var(--red); background: #fff; }
-.form .btn { width: 100%; margin-top: 22px; }
-.msg { margin: 16px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--msg); border: 2px solid var(--msg-line); font-size: 1.05rem; }
-
 footer { background: var(--ink); color: var(--on-dark2); padding: 28px 0 32px; text-align: center; font-size: 1.02rem; }
 footer a { color: #fff; }
 .callbar { display: none; }
@@ -179,35 +77,12 @@ footer a { color: #fff; }
 .js .rev.in { opacity: 1; transform: none; }
 
 @media (max-width: 1080px) { nav.links { display: none; } }
-@media (max-width: 800px) {
-  .hero-panel { clip-path: none; }
-  .hero-photo img { --fw: .3333; --fh: .85; --cx: .5777; --cy: .575; }
-  .hero-shade { background: linear-gradient(180deg, rgba(var(--ink-rgb),.5) 0%, rgba(var(--ink-rgb),.72) 38%, rgba(var(--ink-rgb),.93) 70%, rgba(var(--ink-rgb),.97) 100%); }
-  .hero-slash { clip-path: polygon(0 30%, 100% 17%, 100% 19%, 0 32%); transform: translate3d(0, calc(var(--py) * 8px), 0); }
-}
-@media (max-width: 1020px) {
-  .dgrid, .cgrid { grid-template-columns: 1fr; gap: 44px; }
-  .svc { grid-template-columns: 1fr 1fr; }
-  .steps, .stats { grid-template-columns: 1fr; gap: 34px 18px; }
-  .stats { gap: 14px; }
-}
 @media (max-width: 640px) {
   html { font-size: 106.25%; }
   section.block { padding: 56px 0; }
   .hide-m { display: none; }
-  .hero { min-height: calc(100svh - 151px); }
-  .hero-in { padding: 18px 22px 34px; }
-  .pill { font-size: .92rem; padding: 6px 14px 6px 10px; white-space: nowrap; }
-  h1 { font-size: min(19vw, 5.6rem); line-height: .86; margin-bottom: 22px; }
-  .hero .btn-big { min-height: 62px; }
-  .facts { flex-direction: column; margin-top: 24px; font-size: 1rem; gap: 8px; }
   .logo b { font-size: 1.35rem; } .logo svg { width: 38px; height: 38px; }
   .logo small { font-size: .66rem; letter-spacing: .14em; white-space: nowrap; }
-  .actions .btn { width: 100%; }
-  .svc { grid-template-columns: 1fr; }
-  .zones { grid-template-columns: 1fr 1fr; gap: 8px; } .z { font-size: .98rem; padding: 10px; }
-  .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
-  .form { padding: 24px 20px; }
   .callbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(var(--ink-rgb),.97); border-top: 3px solid var(--red); }
   .callbar .btn { flex: 1; min-width: 0; padding: 0 12px; }
   .callbar { transition: transform .25s ease, visibility .25s; }
@@ -218,8 +93,7 @@ footer a { color: #fff; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, .hero-photo, .hero-slash, h1 .ln { animation: none; }
-  .hero-photo { transform: scale(1.07); will-change: auto; }
+  .track { animation: none; }
   .js .rev { opacity: 1; transform: none; transition: none; }
   .btn, .z, .card, .carbox .zone, .callbar { transition: none; }
 }
@@ -227,48 +101,235 @@ footer a { color: #fff; }
 .logo svg rect { fill: var(--red); }
 .logo svg circle { fill: var(--ink); }
 .logo svg path[stroke] { stroke: var(--ink); }
+/* ---- hero v2: header, one cut-out car, type around it ---- */
+.hx-hdr { background: var(--hb); border-bottom: 1px solid var(--hl); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.hx-bar { display: flex; align-items: center; gap: 30px; min-height: 66px; padding: 0 40px; }
+.hx-hdr .logo { color: var(--hf); gap: 10px; }
+.hx-hdr .logo svg { width: 36px; height: 36px; }
+.hx-hdr .logo b { font-size: 1.3rem; }
+.hx-hdr .logo small { font-size: .62rem; color: var(--hm); margin-top: 3px; }
+.hx-hdr nav.links { gap: 30px; font-size: .72rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.hx-hdr nav.links a { color: var(--hf); padding: 10px 0; }
+.hx-hdr nav.links a:hover { color: var(--hf); text-decoration: underline; text-underline-offset: .5em; }
+.hx-call { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; padding: 0 18px; margin-left: auto; background: var(--cb); color: var(--cf); font-weight: 700; font-size: .95rem; text-decoration: none; border-radius: 2px; white-space: nowrap; }
+nav.links + .hx-call { margin-left: 0; }
+.hx { position: relative; overflow: hidden; isolation: isolate; min-height: calc(100svh - 108px); display: flex; flex-direction: column; background: var(--bg); color: var(--fg); }
+.hx p { margin: 0; }
+.lbl { font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; line-height: 1.7; }
+.hx .n { font-family: var(--display); font-weight: 800; font-size: 1.1em; letter-spacing: .06em; margin-right: .9em; }
+.hx-btn { display: inline-flex; align-items: center; justify-content: center; gap: .55em; min-height: 58px; padding: 0 28px; background: var(--cb); color: var(--cf); font-weight: 700; font-size: 1.05rem; text-decoration: none; border-radius: 2px; white-space: nowrap; transition: transform .15s ease; }
+.hx-btn:active { transform: scale(.97); }
+.hx-link { display: inline-flex; align-items: center; gap: .4em; min-height: 44px; color: var(--fg); font-weight: 700; font-size: 1rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .35em; }
+.hx-link span { transition: transform .2s ease; }
+.hx-link:hover span { transform: translateX(4px); }
+.st { color: var(--acc); margin-right: .5em; }
+.car-wrap { position: relative; isolation: isolate; }
+.car { position: relative; aspect-ratio: 883 / 262; will-change: transform; }
+.car-img { display: block; width: 100%; height: auto; }
+.car-shadow { position: absolute; z-index: -1; left: 7%; right: 5%; bottom: 1%; height: 9%; border-radius: 50%; background: var(--shadow); filter: blur(10px); }
+.js .car-wrap { animation: carin 1.1s cubic-bezier(.2,.8,.2,1) .1s both; }
+@keyframes carin { from { opacity: 0; transform: translateX(60px); } }
+.car-float { animation: carfloat 6s ease-in-out infinite alternate; }
+@keyframes carfloat { from { transform: translateY(-3px); } to { transform: translateY(4px); } }
+@media (max-width: 640px) {
+  .hx-bar { padding: 0 16px; gap: 12px; min-height: 60px; }
+  .hx-hdr .logo b { font-size: 1.2rem; }
+  .hx { min-height: calc(100svh - 128px); }
+  .hx-btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .car-wrap, .car-float { animation: none; }
+  .hx-btn, .hx-link span { transition: none; }
+}
+
+.hx-hdr { --hb: #15171C; --hf: #FFFFFF; --hm: #A9AFB8; --hl: rgba(255,255,255,.12); --cb: #C8102E; --cf: #FFFFFF; }
+.hx-a { --bg: #15171C; --fg: #FFFFFF; --mut: #A9AFB8; --acc: #FF4D5E; --cb: #C8102E; --cf: #FFFFFF; --shadow: rgba(0,0,0,.7); --gw: min(26.4vw, 42svh); }
+.hx-corners { display: flex; justify-content: space-between; gap: 24px; padding: 22px 40px 0; }
+.hx-a .lbl { color: var(--mut); }
+.hx-a .n { color: var(--acc); }
+.hx-stage { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px 0 0; }
+.hx-word { margin: 0; font-family: var(--display); font-size: var(--gw); font-weight: 800; line-height: .78; letter-spacing: -.01em; text-transform: uppercase; color: #C8102E; white-space: nowrap; }
+.hx-a .car-wrap { z-index: 1; width: calc(var(--gw) * 2.6); max-width: 94vw; margin-top: calc(var(--gw) * -.36); }
+.hx-foot { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 20px 40px; padding: 20px 40px 32px; }
+.hx-a h1 { margin: 0 0 16px; font-size: clamp(1.9rem, 2.6vw, 2.5rem); font-weight: 800; line-height: .95; color: var(--fg); }
+.hx-cta { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
+.hx-proof { text-align: right; }
+.hx-proof p + p { margin-top: 4px; }
+@media (max-width: 640px) {
+  .hx-a { --gw: 47vw; }
+  .hx-word span { display: block; }
+  .hx-corners { padding: 16px 20px 0; }
+  .hx-corners .hx-tl { display: none; }
+  .hx-stage { padding-top: 18px; }
+  .hx-a .car-wrap { width: 96vw; margin-top: calc(var(--gw) * -.26); }
+  .hx-foot { grid-template-columns: 1fr; gap: 18px; padding: 22px 20px 26px; }
+  .hx-a h1 { font-size: 2.1rem; margin-bottom: 14px; }
+  .hx-cta { flex-direction: column; align-items: stretch; gap: 6px; }
+  .hx-cta .hx-link { justify-content: center; }
+  .hx-proof { text-align: left; }
+}
+/* ---- final hero (2026-12-17) ---- */
+.tr-m, .pr-m { display: none; }
+.hx-a .car-shadow { left: 10%; right: 8%; bottom: 0; height: 7%; background: rgba(0,0,0,.75); }
+@media (max-width: 640px) {
+  .hx-corners .tr-d, .hx-proof .pr-d { display: none; }
+  .hx-corners .tr-m, .hx-proof .pr-m { display: inline; }
+  .hx-corners .hx-tr { color: #FFFFFF; line-height: 1.8; }
+  .hx-a { --gw: 41vw; }
+  .hx-a { min-height: calc(100svh - 220px); }  /* draft line + header + Call/Quote bar: the hero's own Call and estimate link end above the bar */
+  .hx-corners { padding-top: 12px; }
+  .hx-stage { padding-top: 4px; }
+  .hx-a h1 { font-size: 1.95rem; margin-bottom: 12px; }
+  .hx-foot { gap: 12px; padding: 10px 20px 24px; }
+  .hx-cta { gap: 0; }
+}
+
+/* ---- final lower sections (2026-12-17): flat color, hairlines, numbers, huge vs tiny, square corners ---- */
+.btn { border-radius: 2px; border-width: 2px; box-shadow: none; }
+.btn:hover { transform: none; box-shadow: none; background: var(--red2); border-color: var(--red2); }
+.btn-line { box-shadow: none; }
+.btn-line:hover { background: #fff; color: var(--ink); border-color: #fff; }
+.btn-dark { box-shadow: none; }
+.btn-dark:hover { background: #000; border-color: #000; }
+.strip { padding: 14px 20px; }
+.track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 6px 26px; font-size: 1.1rem; letter-spacing: .14em; white-space: normal; }
+.track span { white-space: nowrap; }
+.track span::before { width: 7px; height: 7px; margin-right: 26px; }
+.track span:first-child::before { display: none; }
+.callbar { background: var(--ink); }
+.callbar .btn-line { background: var(--ink); color: #fff; }
+.hx-hdr .logo small { font-size: max(12px, .7rem); letter-spacing: .12em; }
+.sec { padding: 104px 0; }
+.sec + .sec { border-top: 1px solid var(--line); }
+.sh { display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 24px; margin: 0 0 56px; }
+.sn { grid-row: 1 / span 2; align-self: start; padding-top: 12px; border-top: 2px solid var(--ink); font-family: var(--display); font-weight: 800; font-size: 1.15rem; line-height: 1; color: var(--red2); }
+.sh h2 { grid-column: 2; margin: 0; font-size: clamp(2.8rem, 6.4vw, 5.6rem); line-height: .88; letter-spacing: -.01em; }
+.sh .sub { grid-column: 2; margin: 20px 0 0; font-size: 1.15rem; max-width: 34em; }
+.dmg { background: #fff; }
+.dgrid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; align-items: start; }
+.carbox { background: var(--paper); padding: 28px; }
+.carbox svg { display: block; width: 100%; height: auto; }
+.carbox .zone { fill: var(--on-dark); stroke: var(--paper); stroke-width: 3; cursor: pointer; transition: fill .2s ease; }
+.carbox .zone:hover { fill: var(--zone-hover); }
+.carbox .zone.on { fill: var(--red); }
+.zones { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 26px; border-top: 1px solid var(--ink); }
+.z { font: inherit; font-weight: 600; font-size: 1.05rem; text-align: left; min-height: 56px; padding: 12px 12px 12px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; color: var(--ink); cursor: pointer; display: flex; align-items: center; gap: 12px; transition: color .15s ease; }
+.z:nth-child(even) { padding-left: 16px; border-left: 1px solid var(--line); }
+.z::before { content: ""; width: 16px; height: 16px; flex: none; border: 2px solid var(--ink); background: #fff; }
+.z:hover { color: var(--red2); }
+.z[aria-pressed="true"] { font-weight: 700; }
+.z[aria-pressed="true"]::before { background: var(--red); border-color: var(--red); }
+.noted { margin: 0 0 26px; min-height: 3.4em; font-size: 1.05rem; }
+.noted b { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 1.15rem; letter-spacing: .03em; margin-right: .2em; }
+.rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.rows li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 10px 48px; align-items: baseline; padding: 30px 0; border-bottom: 1px solid var(--line); }
+.rows h3 { margin: 0; font-size: clamp(2rem, 3.6vw, 3.1rem); line-height: .95; }
+.rows p { margin: 0; font-size: 1.15rem; color: var(--muted); max-width: 32em; }
+.figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 72px; }
+.figs div { padding: 0 28px; border-left: 1px solid var(--line); }
+.figs div:first-child { padding-left: 0; border-left: 0; }
+.figs b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(3rem, 6vw, 5.2rem); line-height: .9; text-transform: uppercase; }
+.figs span { display: block; margin-top: 12px; font-size: .74rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.quote { background: var(--ink); color: #fff; padding: 116px 0; }
+.quote blockquote { margin: 0; max-width: 1040px; }
+.quote blockquote p { font-family: var(--display); font-weight: 800; font-size: clamp(2.4rem, 5.4vw, 4.9rem); line-height: .92; text-transform: uppercase; margin: 0 0 30px; }
+.quote blockquote p em { font-style: normal; color: var(--redlt); }
+.quote cite { font-style: normal; font-size: .74rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--on-dark2); }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.steps li { border-top: 1px solid var(--ink); padding-top: 22px; }
+.steps .k { display: block; font-family: var(--display); font-weight: 800; font-size: 4.6rem; line-height: .8; color: var(--red); margin-bottom: 28px; }
+.steps h3 { margin: 0 0 8px; font-size: 1.8rem; line-height: 1; }
+.steps p { margin: 0; color: var(--muted); font-size: 1.1rem; }
+.steps a { color: var(--ink); font-weight: 700; }
+.faq-list { max-width: 940px; border-top: 1px solid var(--ink); }
+details { border-bottom: 1px solid var(--line); }
+summary { list-style: none; cursor: pointer; position: relative; padding: 24px 60px 24px 0; font-weight: 600; font-size: 1.25rem; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: 1.9rem; line-height: 1; color: var(--red); }
+details[open] summary::after { content: "\2212"; }
+.ans { padding: 0 60px 26px 0; color: var(--muted); font-size: 1.12rem; }
+.ans p { margin: 0; }
+.contact { background: var(--paper2); }
+.contact .sh { grid-template-columns: 56px minmax(0, 1fr); margin-bottom: 28px; }
+.cgrid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 72px; align-items: start; }
+.contact p.lede { font-size: 1.15rem; color: var(--muted); margin: 0 0 6px; }
+.phone { display: inline-block; white-space: nowrap; font-family: var(--display); font-weight: 800; font-size: clamp(2.8rem, 4.6vw, 4.4rem); line-height: 1; color: var(--ink); text-decoration: none; margin: 0 0 30px; }
+.loc { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+.loc h3 { margin: 0 0 2px; font-size: 1.4rem; }
+.loc address { font-style: normal; color: var(--muted); font-size: 1.05rem; }
+.loc .btn { min-height: 48px; padding: 0 20px; font-size: 1rem; }
+.form { background: #fff; padding: 38px; }
+.form h3 { margin: 0 0 4px; font-size: 2.2rem; line-height: 1; }
+.form > p { margin: 0; color: var(--muted); }
+.form label { display: block; font-weight: 700; margin: 18px 0 6px; }
+.form input, .form textarea { width: 100%; min-height: 54px; padding: 12px 14px; font: inherit; color: var(--ink); background: var(--paper); border: 0; border-bottom: 2px solid var(--field); border-radius: 0; }
+.form textarea { min-height: 110px; resize: vertical; }
+.form ::placeholder { color: var(--muted); opacity: 1; }
+.form input:focus, .form textarea:focus { outline: none; border-color: var(--red); background: #fff; }
+.form .btn { width: 100%; margin-top: 24px; }
+.msg { margin: 16px 0 0; padding: 14px 16px; background: var(--msg); border-top: 2px solid var(--red); font-size: 1.05rem; }
+@media (max-width: 1020px) {
+  .dgrid, .cgrid { grid-template-columns: 1fr; gap: 48px; }
+  .steps { grid-template-columns: 1fr; gap: 36px; }
+  .figs { grid-template-columns: 1fr; margin-top: 48px; }
+  .figs div { padding: 18px 0; border-left: 0; border-top: 1px solid var(--line); }
+  .figs div:first-child { padding-top: 0; border-top: 0; }
+}
+@media (max-width: 640px) {
+  .sec { padding: 72px 0; }
+  .sh, .contact .sh { grid-template-columns: 1fr; margin-bottom: 36px; }
+  .sn { grid-row: auto; margin-bottom: 18px; padding-top: 10px; }
+  .sh h2, .sh .sub { grid-column: 1; }
+  .sh h2 { font-size: 3rem; }
+  .carbox { padding: 14px; }
+  .z { font-size: .98rem; }
+  .rows li { grid-template-columns: 1fr; padding: 24px 0; }
+  .rows h3 { font-size: 2.2rem; }
+  .quote { padding: 80px 0; }
+  .steps .k { font-size: 3.6rem; margin-bottom: 18px; }
+  .loc { flex-direction: column; align-items: flex-start; } .loc .btn { width: 100%; }
+  .form { padding: 28px 20px; }
+  .phone { font-size: 3.2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .z, .carbox .zone { transition: none; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#damage">Skip to the estimate tool</a>
 <div class="draft">Draft design made for Mike Skora&rsquo;s Collision. Not published.</div>
 
-<header class="hdr"><div class="wrap bar">
+<header class="hdr hx-hdr"><div class="hx-bar">
   <a class="logo" href="#top">
     <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#C8102E"/><path d="M7 27l4-7c1-2 3-3 5-3h11c2 0 4 1 5.5 2.5L37 24c2 .5 3 2 3 3.5V30H7z" fill="#fff"/><circle cx="14" cy="30.5" r="3.6" fill="#15171C" stroke="#fff" stroke-width="2"/><circle cx="31" cy="30.5" r="3.6" fill="#15171C" stroke="#fff" stroke-width="2"/><path d="M5 12h14" stroke="#15171C" stroke-width="3" stroke-linecap="round"/></svg>
     <span><b>Mike Skora&rsquo;s</b><small>Collision &middot; Blasdell</small></span>
   </a>
   <nav class="links" aria-label="Page sections"><a href="#damage">Estimate</a><a href="#services">What we do</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="tel:+17168255117"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 825-5117</span></a>
+  <a class="hx-call" href="tel:+17168255117"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call <span class="hide-m">(716) 825-5117</span></a>
 </div></header>
 
 <main id="top">
 
-<section class="hero">
-  <div class="hero-panel" aria-hidden="true"><div class="hero-photo"><picture><source media="(min-width: 801px)" srcset="images/hero-photo-1800.jpg"><img src="images/hero-photo-800.jpg" width="800" height="533" alt="" fetchpriority="high" decoding="async"></picture><div class="hero-shade"></div></div></div>
-  <div class="hero-slash" aria-hidden="true"></div>
-  <div class="hero-in">
-    <p class="pill"><i aria-hidden="true"></i>Auto body shop &middot; South Park Ave</p>
-    <h1><span class="ln" style="--i:0">Auto body</span> <span class="ln" style="--i:1">&amp; paint in</span> <span class="ln" style="--i:2">Blasdell.</span></h1>
-    <div class="actions">
-      <a class="btn btn-big" href="tel:+17168255117">Call (716) 825-5117</a>
-      <a class="btn btn-big btn-line" href="#damage">Request an estimate</a>
-    </div>
-    <ul class="facts">
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.5C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>3918 South Park Ave, Blasdell, NY 14219</span></li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2 6.4 20.2l1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span><b>4.5</b> from 14 reviews on Google and Superpages</span></li>
-      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>NYS DMV registered body shop</span></li>
-    </ul>
+<section class="hx hx-a" aria-labelledby="hx-h">
+  <div class="hx-corners">
+    <p class="lbl hx-tl">Auto body shop &middot; Collision &middot; Paint</p>
+    <p class="lbl hx-tr"><span class="tr-d">3918 South Park Ave &middot; Blasdell, NY</span><span class="tr-m"><span class="st" aria-hidden="true">&#9733;</span>4.5 from 14 reviews<br>NYS DMV registered body shop</span></p>
+  </div>
+  <div class="hx-stage">
+    <p class="hx-word" aria-hidden="true"><span>Blas</span><span>dell</span></p>
+    <div class="car-wrap"><div class="car-shadow" aria-hidden="true"></div><div class="car-float"><div class="car" aria-hidden="true"><picture><source media="(min-width: 801px)" srcset="images/car-final.webp"><img class="car-img" src="images/car-final-800.webp" width="883" height="262" alt="" fetchpriority="high" decoding="async"></picture></div></div></div>
+  </div>
+  <div class="hx-foot">
+    <div class="hx-bl"><h1 id="hx-h">Auto body &amp; paint in Blasdell.</h1><div class="hx-cta"><a class="hx-btn" href="tel:+17168255117"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (716) 825-5117</a><a class="hx-link" href="#damage">Request an estimate <span aria-hidden="true">&rarr;</span></a></div></div>
+    <div class="hx-proof"><p class="lbl pr-d"><span class="st" aria-hidden="true">&#9733;</span>4.5 from 14 reviews on Google and Superpages</p><p class="lbl pr-d">NYS DMV registered body shop</p><p class="lbl pr-m">3918 South Park Ave, Blasdell, NY 14219</p></div>
   </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div class="track"><span>Collision repair</span><span>Body work</span><span>Painting</span><span>Estimates</span><span>Blasdell, NY</span><span>Collision repair</span><span>Body work</span><span>Painting</span><span>Estimates</span><span>Blasdell, NY</span></div></div>
+<div class="strip" aria-hidden="true"><div class="track"><span>Collision repair</span><span>Body work</span><span>Painting</span><span>Estimates</span><span>Blasdell, NY</span></div></div>
 
-<section class="block dmg" id="damage"><div class="wrap dgrid">
-  <div class="rev">
-    <h2>Where&rsquo;s the damage?</h2>
-    <p class="sub">Tap every spot that got hit. We add it to your estimate request, so the shop knows what it is looking at before you call.</p>
-    <div class="carbox">
+<section class="sec dmg" id="damage"><div class="wrap">
+  <div class="sh rev"><span class="sn" aria-hidden="true">01</span><h2>Where&rsquo;s the damage?</h2><p class="sub">Tap every spot that got hit. We add it to your estimate request, so the shop knows what it is looking at before you call.</p></div>
+  <div class="dgrid">
+    <div class="carbox rev">
       <svg viewBox="0 0 600 300" role="img" aria-label="Car seen from above with clickable panels">
         <rect x="40" y="40" width="520" height="220" rx="90" fill="#B9C0C8"/>
         <path class="zone" data-z="front" d="M470 60c50 10 80 40 80 90s-30 80-80 90z"/>
@@ -283,8 +344,7 @@ footer a { color: #fff; }
         <g font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="20" fill="#15171C" text-anchor="middle" pointer-events="none"><text x="510" y="156">FRONT</text><text x="88" y="156">REAR</text></g>
       </svg>
     </div>
-  </div>
-  <div class="rev">
+    <div class="rev">
     <div class="zones" id="zones">
       <button class="z" type="button" data-z="front" aria-pressed="false">Front bumper</button>
       <button class="z" type="button" data-z="hood" aria-pressed="false">Hood</button>
@@ -296,49 +356,50 @@ footer a { color: #fff; }
     </div>
     <p class="noted" id="noted" aria-live="polite"><b>Damage noted:</b> nothing picked yet.</p>
     <a class="btn btn-big btn-dark" href="#contact" style="width:100%">Add the rest and send</a>
+    </div>
   </div>
 </div></section>
 
-<section class="block" id="services"><div class="wrap">
-  <div class="rev"><h2>What we do</h2>
-  <p class="sub">An auto body shop for repairing and painting, registered with the New York State DMV.</p></div>
-  <div class="svc">
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15l2-5c.4-1 1.3-2 2.6-2h8.8c1.3 0 2.2 1 2.6 2l2 5v3H3z"/><circle cx="7.5" cy="18" r="1.8"/><circle cx="16.5" cy="18" r="1.8"/><path d="M12 3v3M8 4l1 2M16 4l-1 2"/></svg></div><h3>Collision repair</h3><p>After an accident, bring the car to a body shop that does this every day.</p></article>
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Body repair</h3><p>Body work on damaged panels, done in the shop on South Park Avenue.</p></article>
-    <article class="card rev"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h10v6H4z"/><path d="M14 7h3v4h-6v3"/><path d="M11 14h2v7h-2z"/><path d="M19 4l2-1M19 7h2.5M19 10l2 1"/></svg></div><h3>Painting</h3><p>Auto body painting. One customer called it the best paint work they had ever seen.</p></article>
-  </div>
-  <div class="stats rev">
-    <div class="stat"><b>4.5&#9733;</b><span>from 14 reviews on Google and Superpages</span></div>
-    <div class="stat"><b>NYS DMV</b><span>registered auto body repair shop</span></div>
-    <div class="stat"><b>Blasdell</b><span>on South Park Avenue</span></div>
+<section class="sec" id="services"><div class="wrap">
+  <div class="sh rev"><span class="sn" aria-hidden="true">02</span><h2>What we do</h2><p class="sub">An auto body shop for repairing and painting, registered with the New York State DMV.</p></div>
+  <ul class="rows">
+    <li class="rev"><h3>Collision repair</h3><p>After an accident, bring the car to a body shop that does this every day.</p></li>
+    <li class="rev"><h3>Body repair</h3><p>Body work on damaged panels, done in the shop on South Park Avenue.</p></li>
+    <li class="rev"><h3>Painting</h3><p>Auto body painting. One customer called it the best paint work they had ever seen.</p></li>
+  </ul>
+  <div class="figs rev">
+    <div><b>4.5&#9733;</b><span>from 14 reviews on Google and Superpages</span></div>
+    <div><b>NYS DMV</b><span>registered auto body repair shop</span></div>
+    <div><b>Blasdell</b><span>on South Park Avenue</span></div>
   </div>
 </div></section>
 
-<section class="block quote"><div class="wrap">
+<section class="quote"><div class="wrap">
   <blockquote class="rev"><p>&ldquo;Best auto body shop in all of Western New York. <em>Their painter does the best work I have ever seen.</em>&rdquo;</p><cite>TT, Orchard Park, NY &middot; review on Superpages</cite></blockquote>
 </div></section>
 
-<section class="block"><div class="wrap">
-  <div class="rev center"><h2>Getting an estimate</h2>
-  <p class="sub">Three steps from the phone call to knowing what the repair involves.</p></div>
-  <div class="steps">
-    <div class="step rev"><h3>Call or send the form</h3><p><a href="tel:+17168255117">(716) 825-5117</a>, or mark the damage above and send it.</p></div>
-    <div class="step rev"><h3>Bring the car by</h3><p>3918 South Park Ave in Blasdell, so the shop can see the damage.</p></div>
-    <div class="step rev"><h3>Talk through the repair</h3><p>Find out what the body work and paint will involve before it starts.</p></div>
-  </div>
+<section class="sec"><div class="wrap">
+  <div class="sh rev"><span class="sn" aria-hidden="true">03</span><h2>Getting an estimate</h2><p class="sub">Three steps from the phone call to knowing what the repair involves.</p></div>
+  <ol class="steps">
+    <li class="rev"><span class="k" aria-hidden="true">01</span><h3>Call or send the form</h3><p><a href="tel:+17168255117">(716) 825-5117</a>, or mark the damage above and send it.</p></li>
+    <li class="rev"><span class="k" aria-hidden="true">02</span><h3>Bring the car by</h3><p>3918 South Park Ave in Blasdell, so the shop can see the damage.</p></li>
+    <li class="rev"><span class="k" aria-hidden="true">03</span><h3>Talk through the repair</h3><p>Find out what the body work and paint will involve before it starts.</p></li>
+  </ol>
 </div></section>
 
-<section class="block" id="faq" style="padding-top:0"><div class="wrap faq">
-  <h2 class="rev">Questions</h2>
+<section class="sec" id="faq"><div class="wrap">
+  <div class="sh rev"><span class="sn" aria-hidden="true">04</span><h2>Questions</h2></div>
+  <div class="faq-list">
   <details><summary>What kind of work does the shop do?</summary><div class="ans"><p>Auto body repairing and painting, including collision repair after an accident.</p></div></details>
   <details><summary>Is the shop registered with the DMV?</summary><div class="ans"><p>Yes. Mike Skora&rsquo;s Collision is registered with the New York State DMV as an auto body repair shop.</p></div></details>
   <details><summary>How do I get an estimate?</summary><div class="ans"><p>Call (716) 825-5117, or use the form on this page to tell us where the damage is.</p></div></details>
   <details><summary>Where is the shop?</summary><div class="ans"><p>3918 South Park Ave, Blasdell, NY 14219.</p></div></details>
+  </div>
 </div></section>
 
-<section class="block contact" id="contact"><div class="wrap cgrid">
+<section class="sec contact" id="contact"><div class="wrap cgrid">
   <div class="rev">
-    <h2>Call the shop</h2>
+    <div class="sh"><span class="sn" aria-hidden="true">05</span><h2>Call the shop</h2></div>
     <p class="lede">Call the number below, or send the estimate request.</p>
     <a class="phone" href="tel:+17168255117">(716) 825-5117</a>
     <div class="loc"><div><h3>The shop</h3><address>3918 South Park Ave<br>Blasdell, NY 14219</address></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=3918+South+Park+Ave%2C+Blasdell%2C+NY+14219" target="_blank" rel="noopener">Directions</a></div>
@@ -393,34 +454,28 @@ footer a { color: #fff; }
 })();
 </script>
 <script>
-/* Hero photo: drifts with the mouse; on phones it follows touch and zooms slowly as you scroll. Still when reduced motion is on. */
+/* Hero car: drifts with the pointer in front of the still word; scrolling rolls it forward and up across the letters. Still when reduced motion is on. */
 (function () {
-  var hero = document.querySelector('.hero');
+  var hero = document.querySelector('.hx');
   if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var car = hero.querySelector('.car'), sh = hero.querySelector('.car-shadow');
   var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var cur = { x: 0, y: 0, z: 0 }, to = { x: 0, y: 0, z: 0 }, running = false;
-  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  var cur = { x: 0, y: 0, s: 0 }, to = { x: 0, y: 0, s: 0 }, run = false, W = car.offsetWidth;
+  addEventListener('resize', function () { W = car.offsetWidth; });
   function frame() {
-    cur.x += (to.x - cur.x) * .07; cur.y += (to.y - cur.y) * .07; cur.z += (to.z - cur.z) * .07;
-    hero.style.setProperty('--px', cur.x.toFixed(3));
-    hero.style.setProperty('--py', cur.y.toFixed(3));
-    hero.style.setProperty('--zoom', cur.z.toFixed(3));
-    running = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.z - cur.z) > .003;
-    if (running) requestAnimationFrame(frame);
+    cur.x += (to.x - cur.x) * .06; cur.y += (to.y - cur.y) * .06; cur.s += (to.s - cur.s) * .12;
+    var dx = cur.x * Math.min(36, W * .04) + cur.s * W * .12, dy = cur.y * 8 - cur.s * 40;
+    car.style.transform = 'translate3d(' + dx.toFixed(2) + 'px,' + dy.toFixed(2) + 'px,0) rotate(' + (cur.x * -.4).toFixed(3) + 'deg)';
+    sh.style.transform = 'translate3d(' + dx.toFixed(2) + 'px,' + (cur.s * -40).toFixed(2) + 'px,0)';
+    run = Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.s - cur.s) > .002;
+    if (run) requestAnimationFrame(frame);
   }
-  function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
-  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  function go() { if (!run) { run = true; requestAnimationFrame(frame); } }
   if (fine) {
-    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
+    hero.addEventListener('pointermove', function (e) { var r = hero.getBoundingClientRect(); to.x = (e.clientX - r.left) / r.width * 2 - 1; to.y = (e.clientY - r.top) / r.height * 2 - 1; go(); });
     hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); });
-  } else {
-    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
-    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
   }
-  addEventListener('scroll', function () {
-    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
-    to.z = Math.min(1, scrollY / h); if (!fine) to.y = -to.z; go();
-  }, { passive: true });
+  addEventListener('scroll', function () { var h = hero.offsetHeight; if (scrollY > h * 1.5) return; to.s = Math.min(1, scrollY / h); go(); }, { passive: true });
 })();
 </script>
 </body>
