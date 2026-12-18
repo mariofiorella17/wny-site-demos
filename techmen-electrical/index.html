@@ -13,7 +13,6 @@
 <meta property="og:url" content="https://mariofiorella17.github.io/wny-site-demos/techmen-electrical/">
 <meta property="og:image" content="https://mariofiorella17.github.io/wny-site-demos/techmen-electrical/images/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -32,18 +31,18 @@ a { color: var(--yel); }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.7rem; letter-spacing: .02em; text-transform: uppercase; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 10px; }
 .logo svg { width: 30px; height: 30px; color: var(--yel); }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 54px; padding: 0 26px; border-radius: 6px; font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: var(--yel); color: var(--dark); border: 2px solid var(--yel); white-space: nowrap; transition: transform .12s ease, box-shadow .12s ease; clip-path: polygon(0 0, 100% 0, 100% 70%, 94% 100%, 0 100%); }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(var(--acc-rgb),.3); }
+.btn:hover { transform: translateY(-2px); }
 .btn-big { min-height: 62px; padding: 0 32px; font-size: 1.45rem; }
 .btn-ghost { background: transparent; color: #fff; border-color: #fff; }
 .tag { display: inline-block; font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--yel); border: 1px solid var(--yel); padding: 6px 14px; margin: 0 0 22px; letter-spacing: .06em; }
 .lead { font-size: 1.3rem; color: var(--soft); max-width: 32em; margin: 0 0 30px; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.panel { background: rgba(24,33,44,.9); border: 1px solid var(--line); border-radius: 14px; padding: 22px; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
+.panel { background: rgba(24,33,44,.9); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
 .panel .panel-title { font-family: var(--mono); font-weight: 600; font-size: 1.05rem; color: var(--muted); margin: 0 0 14px; letter-spacing: .06em; text-transform: uppercase; }
 .breakers { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
 .sw { aspect-ratio: 1 / 1.7; border-radius: 6px; background: #0B1017; border: 1px solid var(--line); position: relative; }
 .sw::after { content: ""; position: absolute; left: 22%; right: 22%; top: 12%; bottom: 52%; border-radius: 4px; background: #3A4757; transition: all .25s ease; }
-.sw.on::after { top: 52%; bottom: 12%; background: var(--yel); box-shadow: 0 0 14px rgba(var(--acc-rgb),.7); }
+.sw.on::after { top: 52%; bottom: 12%; background: var(--yel); }
 .sw:hover::after { background: #fff; }
 .readout { display: flex; justify-content: space-between; margin-top: 16px; font-family: var(--mono); font-size: 1.05rem; color: var(--muted); }
 .readout b { color: var(--yel); font-weight: 600; }
@@ -53,7 +52,7 @@ h2 { font-family: var(--display); font-weight: 700; text-transform: uppercase; f
 h2 em { font-style: normal; color: var(--yel); }
 .sub { font-size: 1.25rem; color: var(--muted); max-width: 36em; margin: 0 0 40px; }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.step { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--yel); border-radius: 10px; padding: 28px 26px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 28px 26px; }
 .step .n { color: var(--yel); margin-right: .15em; }
 .step h3 { font-family: var(--display); text-transform: uppercase; font-size: 2.3rem; line-height: 1; margin: 0 0 10px; }
 .step p { margin: 0; color: var(--muted); font-size: 1.15rem; }
@@ -65,7 +64,7 @@ h2 em { font-style: normal; color: var(--yel); }
 .cat ul { margin: 0; padding-left: 1.2em; font-size: 1.12rem; }
 .cat li { margin: 6px 0; }
 .rev { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items: stretch; }
-.quote { background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--yel); border-radius: 10px; padding: 32px 30px; }
+.quote { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 32px 30px; }
 .quote p { margin: 0 0 16px; font-size: 1.35rem; line-height: 1.45; }
 .quote b { font-family: var(--mono); font-weight: 600; color: var(--yel); font-size: 1.05rem; }
 .score { background: var(--yel); color: var(--dark); border-radius: 10px; padding: 30px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
@@ -83,7 +82,7 @@ details[open] summary::after { content: "\2212"; }
 .cg { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
 .cg p { font-size: 1.25rem; color: var(--muted); margin: 0 0 18px; }
 .phone { display: inline-block; font-family: var(--display); font-weight: 700; font-size: clamp(3rem, 7vw, 5rem); line-height: 1; color: var(--yel); text-decoration: none; margin: 0 0 24px; letter-spacing: .01em; }
-.info { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 26px; }
+.info { color: #101A26; }
 .info ul { list-style: none; margin: 0; padding: 0; font-size: 1.15rem; }
 .info li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .info li:last-child { border-bottom: 0; }
@@ -94,51 +93,6 @@ footer { padding: 26px 0 30px; text-align: center; color: var(--muted); font-siz
 @media (max-width: 640px) { section.block { padding: 56px 0; } .hide-m { display: none; } .actions .btn { width: 100%; } .logo { font-size: 1.35rem; }
   .callbar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--bg); border-top: 2px solid var(--yel); } .callbar .btn { width: 100%; } body { padding-bottom: 84px; } }
 @media (prefers-reduced-motion: reduce) { .sw::after, .btn, .cat { transition: none; } }
-/* hero: one deep navy base, a huge headline, the panel photo lit by a work lamp that follows the pointer, touch or scroll */
-.hero { --base: rgb(var(--base-rgb)); --px: 0; --py: 0; --zoom: 0; --lx: 72%; --ly: 44%; position: relative; overflow: hidden; isolation: isolate; background: var(--base); min-height: calc(100svh - 120px); display: flex; }
-.hero-photo { position: absolute; inset: -3% -3% -3% 30%; z-index: -3; transform: translate3d(calc(var(--px) * -16px), calc(var(--py) * -10px), 0) scale(calc(1.04 + var(--zoom) * .08)); will-change: transform; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; display: block; }
-.hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(100deg, rgba(var(--base-rgb),.98) 0%, rgba(var(--base-rgb),.95) 38%, rgba(var(--base-rgb),var(--sh-d58)) 58%, rgba(var(--base-rgb),.42) 80%, rgba(var(--base-rgb),.55) 100%), linear-gradient(0deg, rgba(var(--base-rgb),.9) 0%, rgba(var(--base-rgb),0) 34%); -webkit-mask-image: radial-gradient(circle 320px at var(--lx) var(--ly), rgba(0,0,0,.45) 0%, #000 100%); mask-image: radial-gradient(circle 320px at var(--lx) var(--ly), rgba(0,0,0,.45) 0%, #000 100%); }
-.hero-lamp { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(circle 360px at var(--lx) var(--ly), rgba(var(--acc-rgb),.16), rgba(var(--acc-rgb),0) 70%); mix-blend-mode: screen; }
-.hero-grid { position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent 62%); mask-image: linear-gradient(90deg, #000 30%, transparent 62%); }
-.hero-in { width: 100%; max-width: 1160px; margin: 0 auto; padding: clamp(28px, 6vh, 64px) 24px 36px; display: flex; flex-direction: column; align-items: flex-start; }
-.hero .tag { background: rgba(var(--base-rgb),var(--tag-a)); margin: 0 0 clamp(16px, 3vh, 26px); }
-.hero h1 { font-family: var(--display); font-weight: 700; text-transform: uppercase; color: #fff; font-size: clamp(4rem, 9.6vw, 9.4rem); line-height: .84; letter-spacing: -.005em; margin: 0 0 clamp(24px, 4.5vh, 42px); text-shadow: 0 2px 30px rgba(var(--base-rgb),.55); transform: translate3d(calc(var(--px) * 6px), calc(var(--py) * 4px), 0); }
-.hero h1 .ln { display: block; animation: wire .8s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(var(--i) * 90ms); }
-.hero h1 .bolt { color: var(--yel); }
-@keyframes wire { from { clip-path: inset(0 100% 0 0); transform: translateX(-.08em); } to { clip-path: inset(0 0 0 0); transform: none; } }
-.hero .btn-big { min-height: 66px; font-size: 1.55rem; padding: 0 34px; }
-.hero .btn-ghost { background: rgba(var(--base-rgb),.85); }
-.hero-foot { margin-top: auto; padding-top: 36px; width: 100%; max-width: 900px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; }
-.hero-foot p { margin: 0; padding-top: 16px; border-top: 2px solid rgba(var(--acc-rgb),.45); font-size: 1.1rem; line-height: 1.5; color: var(--soft); }
-.hero-foot .meter { font-family: var(--mono); font-size: 1rem; color: var(--muted); display: grid; gap: 4px; }
-.hero-foot .meter span { display: flex; justify-content: space-between; gap: 14px; }
-.hero-foot .meter b { color: var(--yel); font-weight: 600; }
-@media (max-width: 920px) {
-  .hero-photo { inset: -3%; }
-  .hero-shade { background: linear-gradient(180deg, rgba(var(--base-rgb),.45) 0%, rgba(var(--base-rgb),.5) 22%, rgba(var(--base-rgb),.88) 46%, rgba(var(--base-rgb),.95) 100%); }
-  .hero-grid { -webkit-mask-image: linear-gradient(180deg, transparent 30%, #000 60%); mask-image: linear-gradient(180deg, transparent 30%, #000 60%); }
-  .hero-in { justify-content: flex-end; }
-}
-@media (max-width: 640px) {
-  .hero { --lx: 46%; --ly: 10%; min-height: calc(100svh - 146px); }
-  .hero-shade { background: linear-gradient(180deg, rgba(var(--base-rgb),var(--sh-m0)) 0%, rgba(var(--base-rgb),var(--sh-m24)) 24%, rgba(var(--base-rgb),var(--sh-m52)) 52%, rgba(var(--base-rgb),var(--sh-m74)) 74%, rgba(var(--base-rgb),.93) 88%, rgba(var(--base-rgb),.96) 100%); }
-  .logo { white-space: nowrap; }
-  .hero-in { padding: 24px 20px 26px; }
-  .hero-photo img { object-position: 22% 40%; }
-  .hero .tag { font-size: .9rem; padding: 5px 12px; }
-  .hero h1 { font-size: min(15.4vw, 5.2rem); line-height: .86; }
-  .hero .btn-big { min-height: 62px; font-size: 1.45rem; }
-  .hero-foot { grid-template-columns: 1fr; gap: 12px; padding-top: 24px; }
-  .hero-foot p { font-size: 1rem; }
-  .hero-foot .lead-m, .hero-foot .what { display: none; }
-}
-@media (max-width: 400px) { .logo { font-size: 1.2rem; gap: 6px; } .logo svg { width: 24px; height: 24px; } }
-@media (prefers-reduced-motion: reduce) {
-  .hero h1 .ln { animation: none; }
-  .hero-photo { transform: scale(1.04); will-change: auto; }
-  .hero h1 { transform: none; }
-}
 /*fx-start*/
 button.btn { cursor: pointer; }
 .btn:focus-visible, summary:focus-visible, .phone:focus-visible, .logo:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; clip-path: none; }
@@ -166,7 +120,7 @@ body.q-lock { overflow: hidden; }
 #qdlg .bad .err { display: block; }
 #qdlg .q-send { width: 100%; min-height: 58px; }
 #qdlg .q-send[disabled] { opacity: .7; cursor: wait; }
-#qdlg .q-msg { display: none; margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--yel); background: var(--panel); border-radius: 0 8px 8px 0; font-weight: 600; }
+#qdlg .q-msg { display: none; margin: 14px 0 0; padding: 12px 16px; border: 1px solid var(--yel); background: var(--panel); border-radius: 8px; font-weight: 600; }
 #qdlg .q-msg.show { display: block; }
 .copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: -10px 0 22px; }
 .copy-row[hidden] { display: none; }
@@ -203,7 +157,7 @@ body.rp-lock { overflow: hidden; }
 #rpdlg .rv .rp-st { display: block; margin: 0 0 6px; }
 #rpdlg .rv p { margin: 0; font-size: 1.1rem; white-space: pre-line; color: var(--ink); }
 #rpdlg .rv .none { color: var(--muted); font-style: italic; }
-#rpdlg .reply { margin: 14px 0 0; padding: 12px 16px; border-left: 6px solid var(--ac); background: var(--rbg); border-radius: 0 14px 14px 0; }
+#rpdlg .reply { margin: 14px 0 0; padding: 12px 16px; border: 1px solid var(--ac); background: var(--rbg); border-radius: 14px; }
 #rpdlg .reply b { display: block; font-size: 1.05rem; margin: 0 0 4px; }
 #rpdlg .reply p { font-size: 1.05rem; }
 #rpdlg .rp-foot { margin: 6px 0 0; font-size: 1.05rem; color: var(--muted); }
@@ -215,65 +169,211 @@ body.rp-lock { overflow: hidden; }
 .rp-btn:hover { filter: brightness(1.1); }
 @media (max-width: 640px) { #rpdlg { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; } #rpdlg .rp-sum { grid-template-columns: 1fr; gap: 16px; } }
 /*rp-end*/[data-q][hidden] { display: none !important; }
+
+/* hero v2: one flat ground per variant, the object is an original drawing */
+.hh, .hv { --gut: clamp(20px, 3.2vw, 46px); --bg: #101A26; --fg: #EEF2F6; --soft: #AAB6C4; --rule: rgba(238,242,246,.2); --btn: #FFD21F; --btn-ink: #101A26; --logo: #FFD21F; }
+.hh { position: sticky; top: 0; z-index: 20; background: var(--bg); color: var(--fg); border-bottom: 1px solid var(--rule); }
+.hh-in { max-width: 1440px; margin: 0 auto; padding: 0 var(--gut); min-height: 68px; display: flex; align-items: center; gap: 30px; }
+.hh-logo { font-family: var(--display); font-weight: 700; font-size: 1.5rem; letter-spacing: .02em; text-transform: uppercase; color: var(--fg); text-decoration: none; display: flex; align-items: center; gap: 8px; white-space: nowrap; margin-right: auto; }
+.hh-logo svg { width: 24px; height: 24px; color: var(--logo); }
+.hh-nav { display: flex; gap: 28px; }
+.hh-nav a, .hh-nav button { font: inherit; font-family: var(--mono); font-size: .74rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--fg); text-decoration: none; background: none; border: 0; padding: 10px 0; cursor: pointer; }
+.hh-nav a:hover, .hh-nav button:hover { text-decoration: underline; text-underline-offset: 5px; }
+.hh-call, .hv-call { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 46px; padding: 0 20px; background: var(--btn); color: var(--btn-ink); font-family: var(--display); font-weight: 700; font-size: 1.2rem; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; white-space: nowrap; clip-path: polygon(0 0, 100% 0, 100% 70%, 94% 100%, 0 100%); transition: transform .15s ease-out; }
+.hh-call:active, .hv-call:active { transform: scale(.97); }
+.hv-call { min-height: 62px; padding: 0 30px; font-size: 1.45rem; }
+.hv-call:hover { transform: translateY(-2px); }
+.hv-more { font: inherit; font-weight: 600; color: var(--fg); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; background: none; border: 0; padding: 12px 2px; cursor: pointer; white-space: nowrap; }
+.hv-more::after { content: " \2192"; }
+.hv { position: relative; overflow: hidden; overflow: clip; isolation: isolate; background: var(--bg); color: var(--fg); min-height: calc(100svh - 115px); }
+.hv p { margin: 0; }
+.hv .lbl, .hv-rate { font-family: var(--mono); font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; line-height: 1.6; color: var(--soft); }
+.hv-rate { background: none; border: 0; padding: 6px 0; cursor: pointer; text-align: inherit; color: var(--fg); text-decoration: underline; text-underline-offset: 4px; }
+.hh :focus-visible, .hv :focus-visible { outline: 3px solid var(--fg) !important; outline-offset: 3px; clip-path: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.obj svg { display: block; width: 100%; height: auto; overflow: visible; }
+@media (max-width: 900px) { .hh-nav { display: none; } }
+@media (max-width: 640px) { .hh-in { min-height: 62px; gap: 12px; } .hh-logo { font-size: 1.25rem; } .hh-logo svg { width: 20px; height: 20px; } .hh-call { min-height: 46px; padding: 0 16px; } .hv { min-height: auto; } .hv-call { width: 100%; } }
+
+.draft { background: #101A26; color: #fff; }
+.hv-a, .hh-a { --bg: #FFD21F; --fg: #101A26; --soft: #101A26; --rule: rgba(16,26,38,.3); --btn: #101A26; --btn-ink: #FFD21F; --logo: #101A26; }
+.hv-a { display: flex; flex-direction: column; padding: 0 var(--gut); --F: min(26.5vw, 44svh); --W: min(29vw, 45svh); }
+.hv-a .row { display: flex; justify-content: space-between; gap: 24px; }
+.hv-a .row-top { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.hv-a h1 { display: flex; flex-direction: column; align-items: center; margin: clamp(18px, 3.6vh, 36px) 0 0; font-weight: 400; }
+.hv-a .pre { order: -1; font-family: var(--body); font-weight: 500; font-size: clamp(1.05rem, 1.6vw, 1.4rem); letter-spacing: 0; margin-bottom: .2em; text-align: center; }
+.hv-a .giant { font-family: var(--display); font-weight: 700; text-transform: uppercase; font-size: var(--F); line-height: .8; letter-spacing: -.01em; padding-top: .06em; }
+.hv-a .obj { position: absolute; z-index: 2; left: 50%; top: calc(130px + var(--F) * .55); width: var(--W); margin-left: calc(var(--W) / -2); }
+.hv-a .bob { animation: bobA 7s ease-in-out infinite 1.4s; }
+.hv-a .tilt { transform: perspective(1100px) rotateY(calc(var(--px, 0) * 14deg)) rotateX(calc(var(--py, 0) * -10deg)) translateY(calc(var(--sc, 0) * 60px)) rotate(calc(-3deg + var(--sc, 0) * -8deg)); will-change: transform; animation: inA 1.1s cubic-bezier(.2,.8,.2,1) both .1s; }
+.hv-a .obj svg { filter: drop-shadow(0 22px 22px rgba(16,26,38,.28)); }
+.hv-a .lev { transform-box: view-box; transform-origin: 128px 235px; animation: flip .32s cubic-bezier(.5,0,.25,1.35) both 1.15s; }
+@keyframes flip { from { transform: scaleY(-1); } }
+@keyframes inA { from { transform: perspective(1100px) translateY(14%) rotateX(38deg) rotate(-3deg); opacity: 0; } 50% { opacity: 1; } }
+@keyframes bobA { 50% { transform: translateY(-10px); } }
+.hv-a .row-bot { margin-top: auto; padding: 22px 0 30px; align-items: flex-end; }
+.hv-a .cta { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
+.hv-a .facts { text-align: right; }
+@media (max-width: 1100px) {
+  .hv-a { --F: 27.4vw; --W: min(64vw, 420px); }
+  .hv-a .row-top { display: none; }
+  .hv-a h1 { margin-top: 22px; }
+  .hv-a .obj { position: relative; left: auto; top: auto; margin: calc(var(--F) * -.2) auto 0; }
+  .hv-a .row-bot { margin-top: 0; flex-direction: column; align-items: stretch; gap: 12px; padding: 22px 0 26px; }
+  .hv-a .cta { flex-direction: column; align-items: stretch; gap: 2px; } .hv-a .cta .hv-more { align-self: center; }
+  .hv-a .facts { text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .hv-a .bob, .hv-a .tilt, .hv-a .lev { animation: none; } .hv-a .tilt { transform: rotate(-3deg); } }
+/* ===== final polish (2026-12-18): one language top to bottom: flat color, huge vs tiny type, hairlines ===== */
+::selection { background: #FFD21F; color: #101A26; }
+body { background-image: none; }
+.hazard { display: none; }
+.hv-a .lm { display: none; }
+/* hero: Call and Get a quote stack on the left, so the plate has clear space */
+.hv-a .cta { flex-direction: column; align-items: flex-start; gap: 4px; }
+.hv-a .cta .hv-more { padding: 10px 2px 2px; }
+
+/* buttons: flat, no glow */
+.btn:hover { transform: none; }
+.rp-btn { border-radius: 0; clip-path: polygon(0 0, 100% 0, 100% 70%, 94% 100%, 0 100%); font-size: 1.3rem; text-transform: uppercase; letter-spacing: .04em; margin: 36px 0 0; }
+.rp-btn:hover { filter: none; background: #fff; border-color: #fff; }
+
+/* sections */
+section.block { padding: clamp(64px, 10vw, 128px) 0; }
+.wrap { max-width: 1280px; padding: 0 var(--gut, 24px); }
+h2 { font-size: clamp(2.6rem, 6.4vw, 5.6rem); line-height: .9; margin: 0; }
+.sec-head { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px 56px; align-items: end; margin-bottom: clamp(30px, 4vw, 52px); }
+.sec-head .sub { margin: 0; max-width: 28em; font-size: 1.15rem; }
+
+/* diagnose, explain, fix: the numbers stay, as type */
+.steps { gap: 0 clamp(24px, 4vw, 56px); }
+.step { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 22px 0 0; }
+.step h3 { display: flex; flex-direction: column; gap: 14px; font-size: 2.1rem; }
+.step .n { font-size: clamp(4.4rem, 8vw, 7rem); line-height: .8; margin: 0; }
+
+/* who we work for: ruled columns, icon leads the name */
+.cats { gap: 0 clamp(24px, 4vw, 56px); }
+.cat { background: none; border: 0; border-top: 1px solid var(--yel); border-radius: 0; padding: 24px 0 0; }
+.cat:hover { transform: none; }
+.cat h3 { display: flex; align-items: center; gap: 12px; font-size: 2.3rem; }
+.cat-ic { display: inline; width: 30px; height: 30px; padding: 0; margin: 0; border: 0; border-radius: 0; }
+.cat ul { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.cat li { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); }
+
+/* reviews: no boxes, first quote large, the rating as type */
+.rev { grid-template-columns: 1.5fr 1fr; gap: 0 clamp(28px, 5vw, 72px); align-items: start; }
+.quote { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 24px 0 0; }
+.rev .quote p { font-size: clamp(1.45rem, 2.3vw, 2rem); line-height: 1.35; }
+.quote[style] { margin-top: 36px !important; max-width: 46em; }
+.score { background: none; color: var(--ink); border: 0; border-top: 1px solid var(--yel); border-radius: 0; padding: 24px 0 0; text-align: left; display: block; }
+.score b { display: block; color: var(--yel); font-size: clamp(6rem, 11vw, 9.5rem); line-height: .8; margin-bottom: 14px; }
+.score span { font-size: 1.15rem; }
+.score .rp-hint { display: block; width: fit-content; margin: 12px 0 0; color: var(--yel); }
+
+/* questions: heading left, ruled rows right */
+.faq { display: grid; grid-template-columns: 1fr 1.7fr; gap: 0 clamp(32px, 6vw, 96px); align-items: start; }
+.faq > h2 { grid-row: span 3; }
+details { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; margin: 0; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+details[open] { border-color: var(--line); }
+summary { padding: 22px 52px 22px 0; }
+summary::after { right: 4px; }
+.ans { padding: 0 52px 22px 0; }
+
+/* contact: the hero's yellow closes the page */
+.contact { background: var(--yel); color: #101A26; border: 0; }
+.contact h2, .contact h2 em { color: #101A26; }
+.cg { align-items: start; }
+.cg p { color: #101A26; margin-top: 22px; }
+.contact .phone { color: #101A26; }
+.contact .btn { background: #101A26; border-color: #101A26; color: #FFD21F; }
+.contact .copy-btn { border-color: #101A26; color: #101A26; }
+.contact .copy-msg { color: #101A26; }
+.contact .btn:focus-visible, .contact .phone:focus-visible, .contact .copy-btn:focus-visible { outline-color: #101A26; }
+.info ul { border-top: 1px solid #101A26; }
+.info li { border-bottom: 1px solid rgba(16,26,38,.35); padding: 14px 0; }
+.info li:last-child { border-bottom: 1px solid rgba(16,26,38,.35); }
+.info li span { color: #101A26; }
+footer { text-align: left; }
+
+@media (max-width: 920px) {
+  .sec-head, .rev, .faq { grid-template-columns: 1fr; }
+  .faq > h2 { grid-row: auto; margin-bottom: 24px; }
+  .steps, .cats { gap: 40px; }
+}
+@media (max-width: 640px) {
+  .hv-a .li { display: none; } .hv-a .lm { display: inline; }
+  .hv-a { --W: min(64vw, max(130px, calc(100svh - 530px))); }
+  .hv-a h1 { margin-top: 18px; }
+  .hv-a .pre { font-size: 1.05rem; margin-bottom: .35em; }
+  .hv-a .obj { margin-top: calc(var(--F) * .04); }
+  .hv-a .row-bot { padding: 14px 0 18px; gap: 6px; }
+  .hv-a .cta { align-items: stretch; gap: 0; } .hv-a .cta .hv-more { align-self: center; padding: 10px 2px; }
+  .hv-a .facts .lbl { letter-spacing: .06em; }
+  .hv-a .facts .hv-rate { padding: 2px 0; }
+  .step h3 { flex-direction: row; align-items: baseline; }
+  .step .n { font-size: 4rem; }
+  .info li { flex-direction: column; gap: 2px; }
+}
+/* short phones: the Call + Quote bar already offers the quote, so the hero keeps Call and the plate */
+@media (max-width: 640px) and (max-height: 720px) {
+  .hv-a { --W: min(64vw, max(130px, calc(100svh - 512px))); }
+  .hv-a .cta .hv-more { display: none !important; }
+}
 </style>
 </head>
 <body>
 <div class="draft">Draft design made for Techmen Electrical Services. Not published.</div>
-<header class="hdr"><div class="wrap bar">
-  <a class="logo" href="#top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>Techmen Electrical</a>
-  <a class="btn" href="tel:+17168643049">Call <span class="hide-m">(716) 864-3049</span></a>
+<header class="hh hh-a"><div class="hh-in">
+  <a class="hh-logo" href="#top"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>Techmen Electrical</a>
+  <nav class="hh-nav" aria-label="On this page"><a href="#work">Services</a><button type="button" class="rate">Reviews</button><a href="#contact">Contact</a></nav>
+  <a class="hh-call" href="tel:+17168643049"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call <span class="hide-m">(716) 864-3049</span></a>
 </div></header>
 <main id="top">
-<section class="hero">
-  <div class="hero-photo" aria-hidden="true"><img src="images/hero.jpg" width="1600" height="1200" alt="" fetchpriority="high" decoding="async"></div>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-lamp" aria-hidden="true"></div>
-  <div class="hero-grid" aria-hidden="true"></div>
-  <div class="hero-in">
-    <p class="tag">Licensed &amp; insured</p>
-    <h1><span class="ln" style="--i:0">Master</span> <span class="ln" style="--i:1">electricians,</span> <span class="ln" style="--i:2">Western NY<span class="bolt">.</span></span></h1>
-    <div class="actions"><a class="btn btn-big" href="tel:+17168643049">Call (716) 864-3049</a><button type="button" class="btn btn-big btn-ghost" data-q hidden>Get a quote</button></div>
-    <div class="hero-foot">
-      <p class="what">Residential, commercial and industrial electrical work. We find the problem, explain it, then fix it.</p>
-      <p class="meter"><span>Experience <b>25+ years</b></span><span>Google <b>4.6 from 28 reviews</b></span><span class="lead-m">Based in <b>Orchard Park</b></span></p>
-    </div>
+<section class="hv hv-a" aria-labelledby="hvh">
+  <div class="row row-top"><p class="lbl">Residential &middot; Commercial &middot; Industrial</p><p class="lbl">35 Meadowlawn Rd &middot; Orchard Park, NY 14127</p></div>
+  <h1 id="hvh"><span class="giant">Techmen</span><span class="sr"> Electrical Services: </span><span class="pre"><span class="li">Licensed and insured master</span><span class="lm">Master</span> electricians in Orchard Park</span></h1>
+  <div class="obj" aria-hidden="true"><div class="bob"><div class="tilt"><svg viewBox="0 0 480 470" focusable="false"><defs><clipPath id="pl"><rect x="8" y="6" width="464" height="458" rx="22"/></clipPath></defs><g clip-path="url(#pl)"><path d="M8,6 H472 L452,26 H28Z" fill="#FCFAF5"/><path d="M8,6 L28,26 V444 L8,464Z" fill="#EFEBE2"/><path d="M472,6 V464 L452,444 V26Z" fill="#D9D2C4"/><path d="M8,464 H472 L452,444 H28Z" fill="#CBC3B3"/><rect x="28" y="26" width="424" height="418" rx="6" fill="#F6F3EC"/></g><rect x="8" y="6" width="464" height="458" rx="22" fill="none" stroke="#B9B09F" stroke-width="1.5"/><rect x="105" y="186" width="46" height="98" rx="5" fill="#D6CEBF"/><rect x="105" y="186" width="46" height="9" rx="4" fill="#BDB3A1"/><g class="lev"><path d="M121,240 L125,178 Q127,170 137,172 L145,240Z" fill="rgba(70,58,38,.18)"/><path d="M113,238 L117,176 Q118,166 128,166 Q138,166 139,176 L143,238Z" fill="#F1EDE4"/><path d="M131,238 L134,174 Q137,168 139,176 L143,238Z" fill="#D8D0C1"/><path d="M118,182 L115.6,230" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="128" cy="170" rx="11" ry="5.5" fill="#FBF9F4" stroke="#C9C0AF" stroke-width="1"/></g><g transform="translate(128 92)"><circle r="12" fill="#ECE7DC" stroke="#B5AC9B" stroke-width="1.4"/><path d="M-7.5,-3 A9,9 0 0,1 4,-8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/><path d="M-8,0 H8" transform="rotate(24)" stroke="#857C6C" stroke-width="3.4" stroke-linecap="round"/></g><g transform="translate(128 378)"><circle r="12" fill="#ECE7DC" stroke="#B5AC9B" stroke-width="1.4"/><path d="M-7.5,-3 A9,9 0 0,1 4,-8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/><path d="M-8,0 H8" transform="rotate(-38)" stroke="#857C6C" stroke-width="3.4" stroke-linecap="round"/></g><path d="M320.5,102.0 A66,66 0 0,0 320.5,218.0 H383.5 A66,66 0 0,0 383.5,102.0 Z" fill="#CFC6B5"/><path d="M323.6,106.0 A61,61 0 0,0 323.6,214.0 H380.4 A61,61 0 0,0 380.4,106.0 Z" fill="#F4F0E7" stroke="#C2B9A7" stroke-width="1.2"/><path d="M302,140 A58,58 0 0,1 336,110" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><rect x="321" y="128" width="8" height="32" rx="1.5" fill="#3A332A"/><rect x="375" y="132" width="8" height="25" rx="1.5" fill="#3A332A"/><path d="M342,194 V182 A9.5,9.5 0 0,1 361,182 V194 Z" fill="#3A332A"/><path d="M320.5,252.0 A66,66 0 0,0 320.5,368.0 H383.5 A66,66 0 0,0 383.5,252.0 Z" fill="#CFC6B5"/><path d="M323.6,256.0 A61,61 0 0,0 323.6,364.0 H380.4 A61,61 0 0,0 380.4,256.0 Z" fill="#F4F0E7" stroke="#C2B9A7" stroke-width="1.2"/><path d="M302,290 A58,58 0 0,1 336,260" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><rect x="321" y="278" width="8" height="32" rx="1.5" fill="#3A332A"/><rect x="375" y="282" width="8" height="25" rx="1.5" fill="#3A332A"/><path d="M342,344 V332 A9.5,9.5 0 0,1 361,332 V344 Z" fill="#3A332A"/><g transform="translate(352 235)"><circle r="12" fill="#ECE7DC" stroke="#B5AC9B" stroke-width="1.4"/><path d="M-7.5,-3 A9,9 0 0,1 4,-8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/><path d="M-8,0 H8" transform="rotate(58)" stroke="#857C6C" stroke-width="3.4" stroke-linecap="round"/></g></svg></div></div></div>
+  <div class="row row-bot">
+    <div class="cta"><a class="hv-call" href="tel:+17168643049"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call (716) 864-3049</a><button type="button" class="hv-more" data-q hidden>Get a quote</button></div>
+    <div class="facts"><button type="button" class="hv-rate rate">4.6 stars from 28 Google reviews</button><p class="lbl"><span class="lm">Licensed &amp; insured &middot; </span>Over 25 years<span class="li"> &middot; Western New York</span></p></div>
   </div>
 </section>
 <div class="hazard" aria-hidden="true"></div>
 <section class="block" id="how"><div class="wrap">
-  <h2>Diagnose. <em>Explain.</em> Fix.</h2>
-  <p class="sub">The way customers describe a Techmen visit on Google.</p>
+  <div class="sec-head"><h2>Diagnose. <em>Explain.</em> Fix.</h2>
+  <p class="sub">The way customers describe a Techmen visit on Google.</p></div>
   <div class="steps">
     <div class="step"><h3><span class="n">1</span> Diagnose</h3><p>We track down the real cause fast, not just the symptom.</p></div>
     <div class="step"><h3><span class="n">2</span> Explain</h3><p>You get a plain explanation of what went wrong and why.</p></div>
     <div class="step"><h3><span class="n">3</span> Fix</h3><p>The repair gets done and priced the way we quoted it.</p></div>
   </div>
 </div></section>
-<section class="block" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
-  <h2>Who we <em>work for</em></h2>
-  <p class="sub">Outlets and lighting at home, wiring for businesses, and power for industry.</p>
+<section class="block" id="work" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head"><h2>Who we <em>work for</em></h2>
+  <p class="sub">Outlets and lighting at home, wiring for businesses, and power for industry.</p></div>
   <div class="cats">
-    <div class="cat"><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><h3>Residential</h3><p>Electrical work for your home.</p><ul><li>Outlets, plugs and wiring</li><li>Lighting</li><li>Generators, pools and hot tubs</li></ul></div>
-    <div class="cat"><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M12 6h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M16 6h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/><path d="M8 6h.01"/><path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><rect x="4" y="2" width="16" height="20" rx="2"/></svg><h3>Commercial</h3><p>Service for local businesses.</p><ul><li>Wiring and lighting</li><li>Service calls and upgrades</li></ul></div>
-    <div class="cat"><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16h.01"/><path d="M16 16h.01"/><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M8 16h.01"/></svg><h3>Industrial</h3><p>Electrical service for industrial clients.</p><ul><li>Industrial electrical work across Western New York</li></ul></div>
+    <div class="cat"><h3><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Residential</h3><p>Electrical work for your home.</p><ul><li>Outlets, plugs and wiring</li><li>Lighting</li><li>Generators, pools and hot tubs</li></ul></div>
+    <div class="cat"><h3><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M12 6h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M16 6h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/><path d="M8 6h.01"/><path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><rect x="4" y="2" width="16" height="20" rx="2"/></svg>Commercial</h3><p>Service for local businesses.</p><ul><li>Wiring and lighting</li><li>Service calls and upgrades</li></ul></div>
+    <div class="cat"><h3><svg class="cat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16h.01"/><path d="M16 16h.01"/><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M8 16h.01"/></svg>Industrial</h3><p>Electrical service for industrial clients.</p><ul><li>Industrial electrical work across Western New York</li></ul></div>
   </div>
 </div></section>
 <section class="block"><div class="wrap">
-  <h2>What customers <em>say</em></h2>
-  <p class="sub">Real Google reviews of Techmen Electrical.</p>
+  <div class="sec-head"><h2>What customers <em>say</em></h2>
+  <p class="sub">Real Google reviews of Techmen Electrical.</p></div>
   <div class="rev">
     <div class="quote"><p>Called midday Friday with a small emergency and he was here within a couple hours, exactly on time to what he quoted. Larry immediately diagnosed the issue, explained all the science behind the problem...</p><b>ELIZABETH D., GOOGLE REVIEW</b></div>
     <div class="score"><b>4.6</b><span>stars from 28 Google reviews</span></div>
   </div>
   <div class="quote" style="margin-top:24px"><p>They were at my house in less than an hour and the price was super reasonable.</p><b>GOOGLE REVIEW</b></div>
 </div></section>
-<section class="block" style="padding-top:0"><div class="wrap" style="max-width:860px">
+<section class="block faq-s"><div class="wrap faq">
   <h2>Questions</h2>
   <details><summary>Are you licensed and insured?</summary><div class="ans"><p>Yes. Techmen Electrical is run by licensed and insured master electricians.</p></div></details>
   <details><summary>Who do you work for?</summary><div class="ans"><p>We serve residential, commercial and industrial clients all over Western New York.</p></div></details>
   <details><summary>What jobs do you take?</summary><div class="ans"><p>Outlets, plugs, wiring, lighting, generators, pools, hot tubs and more. Call us to talk through yours.</p></div></details>
 </div></section>
-<section class="block contact"><div class="wrap cg">
+<section class="block contact" id="contact"><div class="wrap cg">
   <div>
     <h2>Need an <em>electrician?</em></h2>
     <p>Call and tell us about the job. Our Google listing shows the business open 24 hours.</p>
@@ -360,7 +460,7 @@ body.rp-lock { overflow: hidden; }
 <!--fx-end-->
 <!--rp-start-->
 <dialog id="rpdlg" aria-labelledby="rph">
-  <div class="rp-head"><h2 id="rph">Reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
+  <div class="rp-head"><h2 id="rph">Selected reviews</h2><button type="button" class="rp-x" id="rpx" aria-label="Close reviews">&times;</button></div>
   <div class="rp-body">
     <div class="rp-sum">
       <div class="rp-big"><b>4.6</b><span class="rp-st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="n">28 Google reviews</span></div>
@@ -393,7 +493,7 @@ body.rp-lock { overflow: hidden; }
   var a = document.createElement('a'); a.href = M.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'See all of them on Google'; foot.appendChild(a);
   function open(e) { if (e && e.preventDefault) e.preventDefault(); last = e && e.currentTarget; if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); } document.body.classList.add('rp-lock'); dlg.querySelector('.rp-body').scrollTop = 0; }
   function close() { if (dlg.close) { dlg.close(); } else { dlg.removeAttribute('open'); } }
-  var sels = ['.score'];
+  var sels = ['.score', '.rate'];
   sels.forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { if (el.getAttribute('data-rp')) return; el.setAttribute('data-rp', '1'); el.setAttribute('aria-haspopup', 'dialog'); if (!/^(A|BUTTON)$/.test(el.tagName)) { el.setAttribute('role', 'button'); el.setAttribute('tabindex', '0'); } el.addEventListener('click', open); el.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !/^(A|BUTTON)$/.test(el.tagName)) { open(e); } }); }); });
   var hint = document.querySelector('.score'); if (hint) { var h = document.createElement('span'); h.className = 'rp-hint'; h.textContent = 'See them'; hint.appendChild(h); }
   var after = document.querySelector('.rev'); if (after) { var bt = document.createElement('button'); bt.type = 'button'; bt.className = 'rp-btn'; bt.setAttribute('data-rp', '1'); bt.setAttribute('aria-haspopup', 'dialog'); bt.textContent = 'Read all 28 reviews'; bt.addEventListener('click', open); after.parentNode.insertBefore(bt, after.nextSibling); }
@@ -404,44 +504,28 @@ body.rp-lock { overflow: hidden; }
 </script>
 <!--rp-end-->
 <script>
-/* Hero: the photo drifts with the mouse and a work lamp follows it; on phones the lamp follows touch and slides down as you scroll. Still when reduced motion is on. */
+/* Hero v2: the drawn object reacts to the pointer (desktop), touch and scroll (phones); the text never moves. Still when reduced motion is on. */
 (function () {
-  var hero = document.querySelector('.hero');
+  var hero = document.querySelector('.hv');
   if (!hero || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var cs = getComputedStyle(hero);
-  var hx = parseFloat(cs.getPropertyValue('--lx')) / 100, hy = parseFloat(cs.getPropertyValue('--ly')) / 100;
-  var cur = { x: 0, y: 0, z: 0, lx: hx + .25, ly: hy }, to = { x: 0, y: 0, z: 0, lx: hx, ly: hy }, running = false;
-  function c(n, a, b) { return Math.max(a, Math.min(b, n)); }
+  var cur = { x: 0, y: 0, s: 0 }, to = { x: 0, y: 0, s: 0 }, running = false;
+  function c1(n) { return Math.max(-1, Math.min(1, n)); }
+  function aim(x, y) { var r = hero.getBoundingClientRect(); to.x = c1((x - r.left) / r.width * 2 - 1); to.y = c1((y - r.top) / r.height * 2 - 1); go(); }
+  if (fine) { hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); KICK(e.movementX || 0); }); hero.addEventListener('pointerleave', function () { to.x = to.y = 0; go(); }); }
+  else { hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true }); hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true }); }
+  var lastS = scrollY;
+  addEventListener('scroll', function () { var h = hero.offsetHeight; KICK((scrollY - lastS) * .5); lastS = scrollY; if (scrollY > h * 1.5) return; to.s = Math.min(1, scrollY / h); go(); }, { passive: true });
   function frame() {
-    for (var key in to) cur[key] += (to[key] - cur[key]) * .07;
-    hero.style.setProperty('--px', cur.x.toFixed(3));
-    hero.style.setProperty('--py', cur.y.toFixed(3));
-    hero.style.setProperty('--zoom', cur.z.toFixed(3));
-    hero.style.setProperty('--lx', (cur.lx * 100).toFixed(2) + '%');
-    hero.style.setProperty('--ly', (cur.ly * 100).toFixed(2) + '%');
-    var d = 0; for (var q in to) d += Math.abs(to[q] - cur[q]);
-    running = d > .002;
+    cur.x += (to.x - cur.x) * .07; cur.y += (to.y - cur.y) * .07; cur.s += (to.s - cur.s) * .1;
+    var more = STEP();
+    APPLY(cur);
+    running = more || Math.abs(to.x - cur.x) + Math.abs(to.y - cur.y) + Math.abs(to.s - cur.s) > .002;
     if (running) requestAnimationFrame(frame);
   }
   function go() { if (!running) { running = true; requestAnimationFrame(frame); } }
-  function aim(x, y) {
-    var r = hero.getBoundingClientRect(), u = (x - r.left) / r.width, v = (y - r.top) / r.height;
-    to.x = c(u * 2 - 1, -1, 1); to.y = c(v * 2 - 1, -1, 1);
-    /* on wide screens the lamp stays over the photo side, away from the headline */
-    to.lx = r.width > 920 ? c(u, .5, .95) : c(u, .05, .95); to.ly = c(v, .05, .95); go();
-  }
-  if (fine) {
-    hero.addEventListener('pointermove', function (e) { aim(e.clientX, e.clientY); });
-    hero.addEventListener('pointerleave', function () { to.x = to.y = 0; to.lx = hx; to.ly = hy; go(); });
-  } else {
-    hero.addEventListener('touchmove', function (e) { var t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, { passive: true });
-    hero.addEventListener('touchend', function () { to.x = to.y = 0; go(); }, { passive: true });
-  }
-  addEventListener('scroll', function () {
-    var h = hero.offsetHeight; if (scrollY > h * 1.5) return;
-    to.z = Math.min(1, scrollY / h); if (!fine) { to.y = -to.z; to.ly = hy + to.z * .4; to.lx = hx + to.z * .3; } go();
-  }, { passive: true });
+  function KICK() {} function STEP() { return false; }
+  function APPLY(c) { hero.style.setProperty('--px', c.x.toFixed(3)); hero.style.setProperty('--py', c.y.toFixed(3)); hero.style.setProperty('--sc', c.s.toFixed(3)); }
   go();
 })();
 </script>
